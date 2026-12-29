@@ -50,7 +50,8 @@ All dates are in 2026 and all times are CET. Early-morning times on December 12 
 
 | Time | Who | Work | Evidence |
 |---|---|---|---|
-| 02:49–03:23 | **OKHAM** | OKHAM compares indexes and tests adaptive bitmaps over 65,536 positions. | [Bitmap results](evidence/december-12/memory-bitmap-results.json) |
+| 02:49 | **OKHAM** | OKHAM compares the phase 1–2 memory indexes in Go and Python on identical synthetic records, including intersection and update workloads. | [Original phase 1–2 runs](evidence/december-12/memory-phase-1-2-results.json) |
+| 03:23 | **OKHAM** | OKHAM benchmarks adaptive bitmap postings over 65,536 positions against a copy of the earlier Go index. The archived results identify both source versions by checksum. | [Bitmap results](evidence/december-12/memory-bitmap-results.json) |
 | 03:46 | **OKHAM** | OKHAM tests bitmap composition using the same input sets for each approach. | [Results](evidence/december-12/memory-chain-results.json) |
 | 03:57 | **OKHAM** | OKHAM tests incremental updates after edits. Counts and output words were checked against full recomputation. | [Results](evidence/december-12/memory-delta-results.json) |
 | 04:08 | **OKHAM** | OKHAM runs a state machine that selects confirmed, uncancelled bookings from 65,536 synthetic records. | [Results](evidence/december-12/bitmapflow-results.json) |
@@ -69,6 +70,10 @@ All dates are in 2026 and all times are CET. Early-morning times on December 12 
 | 20:12 | **OKHAM** | OKHAM projects eliminations for 729 Sudoku options onto shared points. It compares all views, a single owner, a linear control, and the reference solver. | Archived experiment record |
 | 21:02 | **OKHAM** | OKHAM reports a 5.2% time reduction in a separate optimization experiment over 414,594 Sudoku puzzles, with the same response fingerprint. | Archived experiment record |
 
+The index benchmarks precede the cube work. The phase 1–2 comparison is timestamped 02:49 on December 12, and the adaptive bitmap benchmark is timestamped 03:23. The earlier Go baseline confirms a preceding index implementation. The records identified here do not establish that the adaptive bitmap implementation was already running on December 11.
+
+OKHAM was already computing with multidimensional Boolean relations on December 12. It stacked 64 binary relations into a rank-three array, projected masked selections, and composed relations. These operations have exact tensor formulations over Boolean operations. Bitmap indexes alone are evidence of set and index operations. The later corner-weight computation uses numerical tensor-product weights and is a distinct calculation.
+
 The transition to spatial rules has three documented steps: typed projections between places at 04:19, rules over cube coordinates at 04:31, and hierarchical evaluation of regions at 05:19. The octahedron and 24-cell experiments followed.
 
 ### December 13–27 · Shared views and further experiments
@@ -78,7 +83,7 @@ The transition to spatial rules has three documented steps: typed projections be
 | Dec 13 | **OKHAM** | OKHAM tests reading with visible bits, a lexicon, and icons. OKHAM compares four spatial reference representations on 6,894 sentences. In E4.2, OKHAM compiles 512 points with multiple references so that different views read the same physical bits. [E4.2 report and runs](evidence/december-13-e42/) |
 | Dec 14 | **OKHAM** | OKHAM runs a 3D water simulation with 100,000 points and 32 workers at 51 FPS in the archived test. |
 | Dec 15 | **OKHAM** | OKHAM integrates 24-cell and octahedral views over shared cubes in the C1.6 profile. |
-| Dec 16 | **OKHAM** | OKHAM records a reference computation that combines corner values using tensor-product weights. This is the earliest recovered record that explicitly calls the computation tensorial. |
+| Dec 16 | **OKHAM** | OKHAM records a numerical reference computation that combines corner values using tensor-product weights. This is the earliest recovered record that explicitly uses tensor terminology for a kernel operation. The Boolean array projections and compositions had already been tested on December 12. |
 | Dec 17 | **OKHAM** | OKHAM documents a first ring of linked 24-cells alongside experiments with independent execution instances. |
 | Dec 19–20 | **OKHAM** | OKHAM documents differential propagation in a visual atlas. OKHAM also tests addressing, trajectories, and compression. |
 | Dec 21 | **OKHAM** | OKHAM compares spatial views, the congruence identity, and cache behavior. OKHAM also runs two test programs on an experimental 8-bit CPU. |

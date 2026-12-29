@@ -1,0 +1,851 @@
+{
+  "samples": 1000,
+  "results": [
+    {
+      "rows": 1000,
+      "repeat": 1,
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 23729.073,
+        "RSSKiB": 332,
+        "Times": {
+          "first": [
+            4.228,
+            6.923
+          ],
+          "direct": [
+            0.9265,
+            2.074
+          ],
+          "direct_intersection": [
+            2.355,
+            3.076
+          ],
+          "mixed": [
+            5.25,
+            6.773
+          ],
+          "repeat": [
+            5.22,
+            5.391
+          ],
+          "intersection": [
+            9.628,
+            10.71
+          ],
+          "prefix": [
+            15.529,
+            17.332
+          ],
+          "touch": [
+            8.436,
+            9.437
+          ],
+          "replace": [
+            53.825,
+            57.056
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33"
+      },
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 11653.302,
+        "RSSKiB": 2104,
+        "Times": {
+          "direct": [
+            0.101,
+            0.171
+          ],
+          "direct_intersection": [
+            0.3555,
+            0.721
+          ],
+          "first": [
+            0.892,
+            1.824
+          ],
+          "intersection": [
+            0.641,
+            1.423
+          ],
+          "mixed": [
+            0.1,
+            0.15
+          ],
+          "prefix": [
+            0.821,
+            3.086
+          ],
+          "repeat": [
+            0.1,
+            0.13
+          ],
+          "replace": [
+            10.4195,
+            20.288
+          ],
+          "touch": [
+            0.541,
+            0.791
+          ]
+        },
+        "Digest": "e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33",
+        "Pages": 7261
+      }
+    },
+    {
+      "rows": 1000,
+      "repeat": 2,
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 11277.661,
+        "RSSKiB": 2260,
+        "Times": {
+          "direct": [
+            0.101,
+            0.19
+          ],
+          "direct_intersection": [
+            0.3605,
+            0.742
+          ],
+          "first": [
+            1.082,
+            3.667
+          ],
+          "intersection": [
+            0.341,
+            0.531
+          ],
+          "mixed": [
+            0.101,
+            0.15
+          ],
+          "prefix": [
+            0.8215,
+            2.725
+          ],
+          "repeat": [
+            0.1,
+            0.121
+          ],
+          "replace": [
+            10.65,
+            19.566
+          ],
+          "touch": [
+            0.561,
+            0.821
+          ]
+        },
+        "Digest": "e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33",
+        "Pages": 7261
+      },
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 23738.08,
+        "RSSKiB": 332,
+        "Times": {
+          "first": [
+            4.528,
+            6.963
+          ],
+          "direct": [
+            0.932,
+            2.003
+          ],
+          "direct_intersection": [
+            2.345,
+            3.066
+          ],
+          "mixed": [
+            5.24,
+            7.324
+          ],
+          "repeat": [
+            5.109,
+            5.29
+          ],
+          "intersection": [
+            9.338,
+            11.572
+          ],
+          "prefix": [
+            15.168,
+            18.494
+          ],
+          "touch": [
+            9.067,
+            11.221
+          ],
+          "replace": [
+            52.7385,
+            56.415
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33"
+      }
+    },
+    {
+      "rows": 1000,
+      "repeat": 3,
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 23766.915,
+        "RSSKiB": 332,
+        "Times": {
+          "first": [
+            4.238,
+            6.282
+          ],
+          "direct": [
+            0.932,
+            2.164
+          ],
+          "direct_intersection": [
+            2.375,
+            3.095
+          ],
+          "mixed": [
+            5.31,
+            7.133
+          ],
+          "repeat": [
+            5.21,
+            5.42
+          ],
+          "intersection": [
+            9.628,
+            10.84
+          ],
+          "prefix": [
+            15.399,
+            16.742
+          ],
+          "touch": [
+            8.596,
+            9.207
+          ],
+          "replace": [
+            52.898,
+            56.866
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33"
+      },
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 12191.387,
+        "RSSKiB": 1732,
+        "Times": {
+          "direct": [
+            0.1,
+            0.151
+          ],
+          "direct_intersection": [
+            0.341,
+            0.591
+          ],
+          "first": [
+            0.661,
+            2.424
+          ],
+          "intersection": [
+            0.33,
+            0.431
+          ],
+          "mixed": [
+            0.101,
+            0.15
+          ],
+          "prefix": [
+            0.832,
+            2.404
+          ],
+          "repeat": [
+            0.1,
+            0.131
+          ],
+          "replace": [
+            9.748,
+            19.587
+          ],
+          "touch": [
+            0.531,
+            1.022
+          ]
+        },
+        "Digest": "e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33",
+        "Pages": 7261
+      }
+    },
+    {
+      "rows": 10000,
+      "repeat": 1,
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 247923.472,
+        "RSSKiB": 19828,
+        "Times": {
+          "first": [
+            67.757,
+            84.798
+          ],
+          "direct": [
+            0.962,
+            1.733
+          ],
+          "direct_intersection": [
+            14.227,
+            19.075
+          ],
+          "mixed": [
+            5.33,
+            6.663
+          ],
+          "repeat": [
+            5.18,
+            5.39
+          ],
+          "intersection": [
+            22.953,
+            26.078
+          ],
+          "prefix": [
+            62.852,
+            81.432
+          ],
+          "touch": [
+            10.4645,
+            11.702
+          ],
+          "replace": [
+            56.335,
+            63.078
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd"
+      },
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 114480.193,
+        "RSSKiB": 10944,
+        "Times": {
+          "direct": [
+            0.101,
+            0.151
+          ],
+          "direct_intersection": [
+            2.324,
+            4.829
+          ],
+          "first": [
+            12.273,
+            19.787
+          ],
+          "intersection": [
+            2.345,
+            4.288
+          ],
+          "mixed": [
+            0.11,
+            0.21
+          ],
+          "prefix": [
+            9.748,
+            13.074
+          ],
+          "repeat": [
+            0.1,
+            0.15
+          ],
+          "replace": [
+            12.999,
+            18.044
+          ],
+          "touch": [
+            0.6115,
+            0.902
+          ]
+        },
+        "Digest": "927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd",
+        "Pages": 7261
+      }
+    },
+    {
+      "rows": 10000,
+      "repeat": 2,
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 110279.462,
+        "RSSKiB": 10780,
+        "Times": {
+          "direct": [
+            0.1,
+            0.151
+          ],
+          "direct_intersection": [
+            2.284,
+            3.957
+          ],
+          "first": [
+            7.925,
+            14.016
+          ],
+          "intersection": [
+            2.254,
+            3.827
+          ],
+          "mixed": [
+            0.101,
+            0.16
+          ],
+          "prefix": [
+            9.588,
+            13.305
+          ],
+          "repeat": [
+            0.1,
+            0.14
+          ],
+          "replace": [
+            12.5385,
+            17.382
+          ],
+          "touch": [
+            0.541,
+            0.721
+          ]
+        },
+        "Digest": "927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd",
+        "Pages": 7261
+      },
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 255053.492,
+        "RSSKiB": 19820,
+        "Times": {
+          "first": [
+            86.341,
+            148.999
+          ],
+          "direct": [
+            0.932,
+            2.324
+          ],
+          "direct_intersection": [
+            14.517,
+            23.213
+          ],
+          "mixed": [
+            5.32,
+            7.124
+          ],
+          "repeat": [
+            5.14,
+            5.35
+          ],
+          "intersection": [
+            22.8825,
+            24.726
+          ],
+          "prefix": [
+            62.937,
+            84.879
+          ],
+          "touch": [
+            10.84,
+            13.345
+          ],
+          "replace": [
+            57.387,
+            63.088
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd"
+      }
+    },
+    {
+      "rows": 10000,
+      "repeat": 3,
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 255900.473,
+        "RSSKiB": 19800,
+        "Times": {
+          "first": [
+            110.677,
+            138.628
+          ],
+          "direct": [
+            0.952,
+            2.144
+          ],
+          "direct_intersection": [
+            14.757,
+            27.321
+          ],
+          "mixed": [
+            5.36,
+            7.213
+          ],
+          "repeat": [
+            5.13,
+            5.37
+          ],
+          "intersection": [
+            23.154,
+            25.718
+          ],
+          "prefix": [
+            66.194,
+            100.017
+          ],
+          "touch": [
+            12.6735,
+            16.25
+          ],
+          "replace": [
+            58.8295,
+            68.278
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd"
+      },
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 114659.779,
+        "RSSKiB": 11240,
+        "Times": {
+          "direct": [
+            0.101,
+            0.171
+          ],
+          "direct_intersection": [
+            2.275,
+            4.478
+          ],
+          "first": [
+            11.983,
+            24.486
+          ],
+          "intersection": [
+            2.264,
+            4.248
+          ],
+          "mixed": [
+            0.11,
+            0.271
+          ],
+          "prefix": [
+            9.788,
+            13.065
+          ],
+          "repeat": [
+            0.1,
+            0.14
+          ],
+          "replace": [
+            12.919,
+            18.104
+          ],
+          "touch": [
+            0.661,
+            1.152
+          ]
+        },
+        "Digest": "927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd",
+        "Pages": 7261
+      }
+    },
+    {
+      "rows": 50000,
+      "repeat": 1,
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 1327436.379,
+        "RSSKiB": 90736,
+        "Times": {
+          "first": [
+            639.203,
+            1036.936
+          ],
+          "direct": [
+            0.971,
+            2.815
+          ],
+          "direct_intersection": [
+            84.1925,
+            215.752
+          ],
+          "mixed": [
+            5.43,
+            8.135
+          ],
+          "repeat": [
+            5.22,
+            6.723
+          ],
+          "intersection": [
+            127.5885,
+            208.92
+          ],
+          "prefix": [
+            525.175,
+            761.883
+          ],
+          "touch": [
+            21.485,
+            30.828
+          ],
+          "replace": [
+            61.279,
+            86.061
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab"
+      },
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 699201.764,
+        "RSSKiB": 49476,
+        "Times": {
+          "direct": [
+            0.11,
+            0.25
+          ],
+          "direct_intersection": [
+            16.12,
+            20.468
+          ],
+          "first": [
+            72.075,
+            122.689
+          ],
+          "intersection": [
+            16.01,
+            17.963
+          ],
+          "mixed": [
+            0.11,
+            0.201
+          ],
+          "prefix": [
+            65.232,
+            76.643
+          ],
+          "repeat": [
+            0.1,
+            0.14
+          ],
+          "replace": [
+            17.3925,
+            25.037
+          ],
+          "touch": [
+            0.691,
+            1.393
+          ]
+        },
+        "Digest": "02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab",
+        "Pages": 7261
+      }
+    },
+    {
+      "rows": 50000,
+      "repeat": 2,
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 704500.335,
+        "RSSKiB": 49872,
+        "Times": {
+          "direct": [
+            0.101,
+            0.211
+          ],
+          "direct_intersection": [
+            16.3055,
+            19.116
+          ],
+          "first": [
+            69.59,
+            96.75
+          ],
+          "intersection": [
+            16.231,
+            18.344
+          ],
+          "mixed": [
+            0.11,
+            0.2
+          ],
+          "prefix": [
+            65.958,
+            85.971
+          ],
+          "repeat": [
+            0.1,
+            0.18
+          ],
+          "replace": [
+            17.803,
+            24.946
+          ],
+          "touch": [
+            0.741,
+            1.613
+          ]
+        },
+        "Digest": "02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab",
+        "Pages": 7261
+      },
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 1365512.183,
+        "RSSKiB": 90756,
+        "Times": {
+          "first": [
+            681.352,
+            1083.953
+          ],
+          "direct": [
+            0.971,
+            3.116
+          ],
+          "direct_intersection": [
+            93.594,
+            306.763
+          ],
+          "mixed": [
+            5.4,
+            8.616
+          ],
+          "repeat": [
+            5.169,
+            5.55
+          ],
+          "intersection": [
+            130.038,
+            193.431
+          ],
+          "prefix": [
+            458.997,
+            700.788
+          ],
+          "touch": [
+            18.6595,
+            27.431
+          ],
+          "replace": [
+            59.636,
+            68.248
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab"
+      }
+    },
+    {
+      "rows": 50000,
+      "repeat": 3,
+      "python": {
+        "Version": "3.14.4",
+        "BuildUS": 1364424.973,
+        "RSSKiB": 90836,
+        "Times": {
+          "first": [
+            545.899,
+            892.265
+          ],
+          "direct": [
+            1.001,
+            2.886
+          ],
+          "direct_intersection": [
+            85.73,
+            208.92
+          ],
+          "mixed": [
+            5.45,
+            7.353
+          ],
+          "repeat": [
+            5.2745,
+            6.643
+          ],
+          "intersection": [
+            93.96,
+            157.854
+          ],
+          "prefix": [
+            498.0845,
+            738.258
+          ],
+          "touch": [
+            16.8315,
+            23.103
+          ],
+          "replace": [
+            61.776,
+            81.161
+          ]
+        },
+        "Pages": 7261,
+        "Digest": "02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab"
+      },
+      "go": {
+        "Version": "go1.27.3",
+        "BuildUS": 739329.499,
+        "RSSKiB": 49616,
+        "Times": {
+          "direct": [
+            0.101,
+            0.381
+          ],
+          "direct_intersection": [
+            16.2805,
+            20.398
+          ],
+          "first": [
+            71.543,
+            151.362
+          ],
+          "intersection": [
+            16.215,
+            18.575
+          ],
+          "mixed": [
+            0.11,
+            0.341
+          ],
+          "prefix": [
+            65.928,
+            80.601
+          ],
+          "repeat": [
+            0.1,
+            0.161
+          ],
+          "replace": [
+            16.816,
+            23.845
+          ],
+          "touch": [
+            0.982,
+            2.054
+          ]
+        },
+        "Digest": "02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab",
+        "Pages": 7261
+      }
+    }
+  ]
+}
