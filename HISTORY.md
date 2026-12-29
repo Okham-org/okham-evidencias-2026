@@ -20,7 +20,7 @@ OKHAM's December 12 report, *Sparse point indexing and three square sections in 
 
 The **06:43 CET** follow-up reuses the same shared points and compares canonical reads, maintained views, and selective caching. E4.2 on December 13 tests another implementation: compiled aliases access the same packed bits inside the solver, with private changes for each branch.
 
-The December 12 report, raw results, and follow-up are retained internally. The SHA-256 checksums identify the copies consulted for this chronology.
+The repository includes extracts from the [06:35 shared-view results](evidence/december-12/shared-views-0635.json) and the [06:43 caching follow-up](evidence/december-12/shared-views-0643.json). They retain archived measurements and derived incidence totals while omitting internal coordinate and address mappings. The SHA-256 checksums identify the original files.
 
 | Archived source | SHA-256 |
 |---|---|
