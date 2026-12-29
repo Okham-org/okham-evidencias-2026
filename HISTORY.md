@@ -58,9 +58,6 @@ The dated transcript records the start of each discussion or work turn. The time
 
 | Time (CET) | Who | Work and evidence |
 |---|---|---|
-| Dec 11 · 17:05–17:35 | **OKHAM** | OKHAM develops an illustrated booking example that separates responsibilities, interfaces, storage outcomes, architecture rules, and validation. |
-| Dec 11 · 18:50–20:10 | **OKHAM** | OKHAM tests presenting and annotating the architecture material. The example is extended to show how an agent retrieves interface agreements, checks what a change affects, verifies the result, and feeds the evidence into the next design iteration. |
-| Dec 11 · 21:58–22:07 | **OKHAM** | OKHAM tests references between contracts and finds that the existing component validator accepts a reference that the type linter would reject. The session records adding checks for embedded schemas and type references. |
 | Dec 11 · 22:36–23:25 | **OKHAM** | OKHAM works on direct symbol and reference indexes, compact JSON projections, inverse links, incremental updates to the project tree, and paginated responses with a context budget. The session reports a median of 11.25 ms before and 0.91 ms after for ten repeated tree lookups on the measured inventory. |
 | Dec 11 · 23:35–23:59 | **OKHAM** | OKHAM integrates lint into the development and verification flow and discusses the boundary between the native engine and a possible formal interpreter. The formal interpreter is recorded as a separate proposal. |
 | Dec 12 · 00:03–00:51 | **OKHAM** | OKHAM works on packaging, restoring document navigation, and a shared read-only view of documentation, the project tree, and design plans. |
