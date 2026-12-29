@@ -1,9 +1,9 @@
-"""Comprueba las rondas archivadas de E4.2 con la biblioteca estándar."""
+"""Check the archived E4.2 runs using the standard library."""
 import json
 from pathlib import Path
 from statistics import median
 
-ROOT = Path(__file__).resolve().parent / "evidencias" / "13-diciembre-e42"
+ROOT = Path(__file__).resolve().parent / "evidence" / "december-13-e42"
 
 
 def read(path):
@@ -31,19 +31,19 @@ def main():
         for label, recorded in report["rows"].items():
             rows = [run[label] for run in rounds]
             require(all(fingerprint(row) == fingerprint(reference[label]) for row in rows),
-                    f"Discrepancia en las respuestas de {mode}/{label}")
+                    f"Response count mismatch in {mode}/{label}")
             if label != "chess":
                 require(all(row["Hash"] == reference[label]["Hash"] for row in rows),
-                        f"Discrepancia en las huellas de {mode}/{label}")
+                        f"Response fingerprint mismatch in {mode}/{label}")
             samples = [row["NS"] / 1e6 for row in rows]
             require(samples == recorded["samples"][mode]
                     and median(samples) == recorded["ms"][mode],
-                    f"Discrepancia en los tiempos de {mode}/{label}")
+                    f"Timing mismatch in {mode}/{label}")
         totals = [sum(run[label]["NS"] for label in reference) / 1e6 for run in rounds]
         require(totals == report["total"]["samples"][mode]
                 and median(totals) == report["total"]["ms"][mode],
-                f"Discrepancia en los tiempos totales de {mode}")
-    print(f"24 rondas verificadas, {report['cases']} casos por ronda.")
+                f"Total timing mismatch in {mode}")
+    print(f"24 rounds verified, {report['cases']} cases per round.")
 
 
 if __name__ == "__main__":
