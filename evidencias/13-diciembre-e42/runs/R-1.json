@@ -1,0 +1,92 @@
+[
+  {
+    "Name": "sudoku",
+    "N": 414594,
+    "OK": 414594,
+    "Workers": 12,
+    "Repeats": 1,
+    "NS": 1159413958,
+    "Bytes": 623707584,
+    "Hash": "d16e50b61c133d7bad8c1e56bd3bdfd7a9e9b951b24c9e93a1cb5847eae77296"
+  },
+  {
+    "Name": "maze",
+    "N": 1000,
+    "OK": 1000,
+    "Workers": 12,
+    "Repeats": 32,
+    "NS": 860167,
+    "Bytes": 2071443,
+    "Hash": "cacc8b3bb8a556fee2a1645ff88b2b94066b9fbfc04b2066d7a7acea31d8e8f1"
+  },
+  {
+    "Name": "cube",
+    "N": 1000,
+    "OK": 1000,
+    "Workers": 12,
+    "Repeats": 1,
+    "NS": 81942533,
+    "Bytes": 2107440,
+    "Hash": "e8dfa8b94fb33edfb3961387d31add9ea0c4dbf6837bed66a77d6fd29668aa7a"
+  },
+  {
+    "Name": "chess",
+    "N": 150,
+    "OK": 150,
+    "Workers": 12,
+    "Repeats": 1,
+    "NS": 166961801,
+    "Bytes": 1155872,
+    "Hash": "2b2636b4e7e3d9321e2b0c37d835d284be19612e1778e872dbff464c568c738b"
+  },
+  {
+    "Name": "shifts",
+    "N": 65536,
+    "OK": 65536,
+    "Workers": 12,
+    "Repeats": 8,
+    "NS": 746597,
+    "Bytes": 604651,
+    "Hash": "125ecda05c71a0b68cb9725f3dc6ef92c05b6b127a2785de4b000cf2d504edac"
+  },
+  {
+    "Name": "memory",
+    "N": 4096,
+    "OK": 4096,
+    "Workers": 12,
+    "Repeats": 16,
+    "NS": 1515781,
+    "Bytes": 27809804,
+    "Hash": "99edf0d9e12f98faf2216e1e667a36d57b6f402f9256743858e560e297d45c1d"
+  },
+  {
+    "Name": "logic",
+    "N": 8192,
+    "OK": 8192,
+    "Workers": 12,
+    "Repeats": 128,
+    "NS": 81845,
+    "Bytes": 14470,
+    "Hash": "3213046f782d2e7bcb5b84f8b701efc7616a7e3ad4e0dfb0b0e0a5147740d4a5"
+  },
+  {
+    "Name": "restore",
+    "N": 96,
+    "OK": 96,
+    "Workers": 12,
+    "Repeats": 24,
+    "NS": 1489260,
+    "Bytes": 9454539,
+    "Hash": "c27d7ea97f1ee677eba2b4f75f4ee86352ea5f85a323ffa4b8ba538bc085a827"
+  },
+  {
+    "Name": "geometry",
+    "N": 65536,
+    "OK": 65536,
+    "Workers": 12,
+    "Repeats": 32,
+    "NS": 128282,
+    "Bytes": 16642,
+    "Hash": "0659e44a8983087db644c513b87efd8b4b3c725924477cea4151baf4fda65f62"
+  }
+]

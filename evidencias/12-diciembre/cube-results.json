@@ -1,0 +1,708 @@
+{
+  "command": "go test -run '^$' -bench '^Benchmark(Orientations|Stack|Join|Changes|MaskPair)$' -benchmem -cpu=1 -count=5 -benchtime=200ms -mod=readonly ./cube",
+  "go": "1.27.3",
+  "host": [
+    "goos: linux",
+    "goarch: amd64",
+    "pkg: okham.local/runtime/cube",
+    "cpu: AMD Ryzen 9 9950X3D 16-Core Processor"
+  ],
+  "source_sha256": {
+    "runtime/cube/bench_test.go": "227d38c6458a67ae3107f16ee4c0b866d9873b749ca5be4842736971ae030fe6",
+    "runtime/cube/chain.go": "2a53f50bdadbd068865df97557087648fc83942a3be95ccd32bfcf526874655e",
+    "runtime/cube/chain_test.go": "b437bf96b26a1aba214662548ea5e6cb4678a8d76602dae363135f936cae5aee",
+    "runtime/cube/cube.go": "dfa6cc351fe4f9f3dd8dd7e4185ed1e4d9ca4b7767ce237b21ea349c2d11ac0d",
+    "runtime/cube/cube_test.go": "e77ab5f1374d2060461e0d955f8fbb48635df5e617c828d158d6653832317697",
+    "runtime/pattern/relation.go": "47c14d0139f1d48fd7e4f7bb3a773b56c2e4ae8cf28be7649fa3d07c0616edb2"
+  },
+  "shape": [
+    64,
+    64,
+    64
+  ],
+  "selected_layers": [
+    [
+      4,
+      12,
+      20,
+      28
+    ],
+    [
+      4,
+      28,
+      44,
+      52
+    ]
+  ],
+  "statistics": "medians of five run means",
+  "samples": {
+    "BenchmarkOrientations/operations/layers": [
+      {
+        "ns/op": 56.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 4442271
+      },
+      {
+        "ns/op": 55.71,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 4320980
+      },
+      {
+        "ns/op": 56.19,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 4260382
+      },
+      {
+        "ns/op": 56.4,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 4175602
+      },
+      {
+        "ns/op": 56.62,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 4254678
+      }
+    ],
+    "BenchmarkOrientations/operations/cube": [
+      {
+        "ns/op": 3.683,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 65562986
+      },
+      {
+        "ns/op": 3.678,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 65615056
+      },
+      {
+        "ns/op": 3.688,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 65198061
+      },
+      {
+        "ns/op": 3.687,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 65377797
+      },
+      {
+        "ns/op": 3.697,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 65317887
+      }
+    ],
+    "BenchmarkOrientations/targets/layers": [
+      {
+        "ns/op": 2.031,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 100000000
+      },
+      {
+        "ns/op": 2.038,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 100000000
+      },
+      {
+        "ns/op": 2.049,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 100000000
+      },
+      {
+        "ns/op": 2.04,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 100000000
+      },
+      {
+        "ns/op": 2.045,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 100000000
+      }
+    ],
+    "BenchmarkOrientations/targets/cube": [
+      {
+        "ns/op": 3.779,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 63221198
+      },
+      {
+        "ns/op": 3.78,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 63609488
+      },
+      {
+        "ns/op": 3.799,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 62396022
+      },
+      {
+        "ns/op": 3.79,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 63690649
+      },
+      {
+        "ns/op": 3.78,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 63443372
+      }
+    ],
+    "BenchmarkOrientations/sources/layers": [
+      {
+        "ns/op": 24.66,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 9704564
+      },
+      {
+        "ns/op": 24.65,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 9744019
+      },
+      {
+        "ns/op": 24.74,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 9718033
+      },
+      {
+        "ns/op": 24.65,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 9720327
+      },
+      {
+        "ns/op": 24.66,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 9734792
+      }
+    ],
+    "BenchmarkOrientations/sources/cube": [
+      {
+        "ns/op": 3.793,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 64168188
+      },
+      {
+        "ns/op": 3.763,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 63387975
+      },
+      {
+        "ns/op": 3.796,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 63319959
+      },
+      {
+        "ns/op": 3.726,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 65071616
+      },
+      {
+        "ns/op": 3.757,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 64046215
+      }
+    ],
+    "BenchmarkOrientations/masked/layers": [
+      {
+        "ns/op": 132.3,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1840461
+      },
+      {
+        "ns/op": 130.1,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1836801
+      },
+      {
+        "ns/op": 129.5,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1843302
+      },
+      {
+        "ns/op": 130.8,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1824652
+      },
+      {
+        "ns/op": 129.7,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1855443
+      }
+    ],
+    "BenchmarkOrientations/masked/cube": [
+      {
+        "ns/op": 69.76,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 3410775
+      },
+      {
+        "ns/op": 69.5,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 3453054
+      },
+      {
+        "ns/op": 70.03,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 3448011
+      },
+      {
+        "ns/op": 70.02,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 3429567
+      },
+      {
+        "ns/op": 70.09,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 3402386
+      }
+    ],
+    "BenchmarkOrientations/all/layers": [
+      {
+        "ns/op": 2971.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 81553
+      },
+      {
+        "ns/op": 2975.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 81199
+      },
+      {
+        "ns/op": 2970.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 79035
+      },
+      {
+        "ns/op": 2992.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 81949
+      },
+      {
+        "ns/op": 2957.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 82672
+      }
+    ],
+    "BenchmarkOrientations/all/cube": [
+      {
+        "ns/op": 2897.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 83636
+      },
+      {
+        "ns/op": 2868.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 83620
+      },
+      {
+        "ns/op": 2872.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 83461
+      },
+      {
+        "ns/op": 2873.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 83302
+      },
+      {
+        "ns/op": 2870.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 83474
+      }
+    ],
+    "BenchmarkStack": [
+      {
+        "ns/op": 11766.0,
+        "B/op": 98304.0,
+        "allocs/op": 1.0,
+        "iterations": 20176
+      },
+      {
+        "ns/op": 11621.0,
+        "B/op": 98304.0,
+        "allocs/op": 1.0,
+        "iterations": 20626
+      },
+      {
+        "ns/op": 11658.0,
+        "B/op": 98304.0,
+        "allocs/op": 1.0,
+        "iterations": 20570
+      },
+      {
+        "ns/op": 11685.0,
+        "B/op": 98304.0,
+        "allocs/op": 1.0,
+        "iterations": 20493
+      },
+      {
+        "ns/op": 11629.0,
+        "B/op": 98304.0,
+        "allocs/op": 1.0,
+        "iterations": 20629
+      }
+    ],
+    "BenchmarkJoin/layers": [
+      {
+        "ns/op": 11.06,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 21769936
+      },
+      {
+        "ns/op": 11.04,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 21799297
+      },
+      {
+        "ns/op": 11.06,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 21671994
+      },
+      {
+        "ns/op": 11.03,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 21683883
+      },
+      {
+        "ns/op": 11.01,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 21816350
+      }
+    ],
+    "BenchmarkJoin/witnesses": [
+      {
+        "ns/op": 0.6049,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 397635493
+      },
+      {
+        "ns/op": 0.6056,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 397150694
+      },
+      {
+        "ns/op": 0.6053,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 395780628
+      },
+      {
+        "ns/op": 0.606,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 396986350
+      },
+      {
+        "ns/op": 0.6064,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 395582666
+      }
+    ],
+    "BenchmarkJoin/materialize": [
+      {
+        "ns/op": 11464.0,
+        "B/op": 303104.0,
+        "allocs/op": 1.0,
+        "iterations": 20695
+      },
+      {
+        "ns/op": 11422.0,
+        "B/op": 303104.0,
+        "allocs/op": 1.0,
+        "iterations": 20984
+      },
+      {
+        "ns/op": 11426.0,
+        "B/op": 303104.0,
+        "allocs/op": 1.0,
+        "iterations": 20991
+      },
+      {
+        "ns/op": 11359.0,
+        "B/op": 303104.0,
+        "allocs/op": 1.0,
+        "iterations": 21163
+      },
+      {
+        "ns/op": 11421.0,
+        "B/op": 303104.0,
+        "allocs/op": 1.0,
+        "iterations": 21100
+      }
+    ],
+    "BenchmarkChanges/full": [
+      {
+        "ns/op": 2453.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 98752
+      },
+      {
+        "ns/op": 2457.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 97528
+      },
+      {
+        "ns/op": 2438.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 98473
+      },
+      {
+        "ns/op": 2437.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 98443
+      },
+      {
+        "ns/op": 2428.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 98811
+      }
+    ],
+    "BenchmarkChanges/delta": [
+      {
+        "ns/op": 13.83,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 17120312
+      },
+      {
+        "ns/op": 13.74,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 17381982
+      },
+      {
+        "ns/op": 13.82,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 17359296
+      },
+      {
+        "ns/op": 13.73,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 17449352
+      },
+      {
+        "ns/op": 13.81,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 17394465
+      }
+    ],
+    "BenchmarkMaskPair/prepare": [
+      {
+        "ns/op": 231.4,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1000000
+      },
+      {
+        "ns/op": 232.2,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1000000
+      },
+      {
+        "ns/op": 232.1,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1000000
+      },
+      {
+        "ns/op": 232.8,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1000000
+      },
+      {
+        "ns/op": 230.7,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 1000000
+      }
+    ],
+    "BenchmarkMaskPair/lookup": [
+      {
+        "ns/op": 0.4689,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 512997748
+      },
+      {
+        "ns/op": 0.4763,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 506601930
+      },
+      {
+        "ns/op": 0.4732,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 496396255
+      },
+      {
+        "ns/op": 0.4768,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 512826966
+      },
+      {
+        "ns/op": 0.4691,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 510390085
+      }
+    ]
+  },
+  "medians": {
+    "BenchmarkOrientations/operations/layers": {
+      "ns/op": 56.19,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/operations/cube": {
+      "ns/op": 3.687,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/targets/layers": {
+      "ns/op": 2.04,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/targets/cube": {
+      "ns/op": 3.78,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/sources/layers": {
+      "ns/op": 24.66,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/sources/cube": {
+      "ns/op": 3.763,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/masked/layers": {
+      "ns/op": 130.1,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/masked/cube": {
+      "ns/op": 70.02,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/all/layers": {
+      "ns/op": 2971.0,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkOrientations/all/cube": {
+      "ns/op": 2872.0,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkStack": {
+      "ns/op": 11658.0,
+      "B/op": 98304.0,
+      "allocs/op": 1.0
+    },
+    "BenchmarkJoin/layers": {
+      "ns/op": 11.04,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkJoin/witnesses": {
+      "ns/op": 0.6056,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkJoin/materialize": {
+      "ns/op": 11422.0,
+      "B/op": 303104.0,
+      "allocs/op": 1.0
+    },
+    "BenchmarkChanges/full": {
+      "ns/op": 2438.0,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkChanges/delta": {
+      "ns/op": 13.81,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkMaskPair/prepare": {
+      "ns/op": 232.1,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkMaskPair/lookup": {
+      "ns/op": 0.4732,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    }
+  }
+}

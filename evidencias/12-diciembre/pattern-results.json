@@ -1,0 +1,1191 @@
+{
+  "command": "go test -run '^$' -bench '^Benchmark(Decisions|Setup|Images)$' -benchmem -cpu=1 -count=5 -benchtime=200ms -mod=readonly ./pattern",
+  "go": "1.27.3",
+  "host": [
+    "goos: linux",
+    "goarch: amd64",
+    "pkg: okham.local/runtime/pattern",
+    "cpu: AMD Ryzen 9 9950X3D 16-Core Processor"
+  ],
+  "source_sha256": {
+    "runtime/bitmapflow/flow.go": "c2d2e7e301c50205df29df4d7ed1102082324c09f9266b7317a16d825fe20bc4",
+    "runtime/bitmapflow/plan.go": "0f33b21ab651ec2c665b8e6a18bd54328a6d74c9e996495f85dcaf6d3a8f9567",
+    "runtime/contract/contract.go": "24088dab279c8da5b7838b7e95a01c67d2235cc2574dc2264abf13f13d73c0da",
+    "runtime/contract/embedded.go": "9d1694c2a2a73b125762db64965caf99d856cf59605ded79b4859e3b8a7526e0",
+    "runtime/contract/normative.go": "5a351b7501fca20f0877b8dfef97f757ce286a2d325845201d8b1514b600d47e",
+    "runtime/contract/selection.go": "eaee1044e9f7dea2d1052d51a7821d41a8af80288d96a079be5db02aa7ad3496",
+    "runtime/memory/bitmap.go": "d59b6a40b0f6282eb92c82e5fa3bd4436f10040bc8cf26c69a006ea9a34fda69",
+    "runtime/memory/chain.go": "3187bc826e86bcf3358a3e64cc1bbb9e19cc294c533528e1cfcc4cfe8df5dc65",
+    "runtime/memory/delta.go": "f57bec13347c56855517ace3951adb780e9f917f7f0fe7452104ed30a0552ea2",
+    "runtime/memory/fields.go": "20ff1a21254d32d7ae0eb48c8942a9319c207724938857c77da49886615502a1",
+    "runtime/memory/index.go": "38a05403398d516f130d9b7ea14d74d2a359b751ee1845042996f93b7a4c6f69",
+    "runtime/memory/project.go": "204853e12d008f124d0c43156fd21616940d690526833f9ad8d11abb695ee4e5",
+    "runtime/memory/ranked.go": "0a76b38d5853657fe4a6eb58641a1250a4116c9803a111f4ddcddba3c32af655",
+    "runtime/memory/recount.go": "9ed8d724d6725abf283fb1703b51a6f47e988dfeced643c43518e1d9b4499b22",
+    "runtime/memory/search.go": "96059a34bfb96d06735818a0cb07856e6d807c7bb1b1dabe85ee0203cdf89b9c",
+    "runtime/memory/views.go": "a847f9e153e412b0f684fb378260cfeaceeaf10403edaf5d41d0e94ae926cc21",
+    "runtime/obc/obc.go": "d2a6d1405797e3da3f62bea20823070902207bc94fbc6448e3670574c71baf62",
+    "runtime/obc/transition.go": "2811cc5d9d782a4a2089e67e4885381b2e2df2cb478d2c738f06bd22e832bcac",
+    "runtime/opc/authorization.go": "852684415b939c8b195a174bd808d8f5cd87713b6c15e61202eaedc1e6dc3fa0",
+    "runtime/opc/opc.go": "70e8376de8b443f5348e69154650f7cf2758d39f392a7fa4bb8627a5347a46d0",
+    "runtime/pattern/bench_test.go": "aeac45fc68c8b7108766fc7ad22538151fffc06ea05f7e1d848a2422fac7620b",
+    "runtime/pattern/compare_test.go": "3436e79e7d31b8be5e81dfe65393c44cd372b36e54f994d8d84290f815d4aae9",
+    "runtime/pattern/machine.go": "2928da400481cd0163d8e472f10e466497cb9205e0ceca564537688236b2aeef",
+    "runtime/pattern/machine_test.go": "3879837ca62d2008001de0c0fc93f5801c48eac167a519ba115d205707c52e37",
+    "runtime/pattern/relation.go": "47c14d0139f1d48fd7e4f7bb3a773b56c2e4ae8cf28be7649fa3d07c0616edb2"
+  },
+  "rows": 65536,
+  "actions": 2,
+  "statistics": "medians of five run means",
+  "samples": {
+    "BenchmarkDecisions/3/direct/editfalse": [
+      {
+        "ns/op": 44.17,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5286849
+      },
+      {
+        "ns/op": 43.69,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5478860
+      },
+      {
+        "ns/op": 43.83,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5497495
+      },
+      {
+        "ns/op": 43.62,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5515560
+      },
+      {
+        "ns/op": 43.64,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5509434
+      }
+    ],
+    "BenchmarkDecisions/3/direct/edittrue": [
+      {
+        "ns/op": 1474.0,
+        "B/op": 688.0,
+        "allocs/op": 13.0,
+        "iterations": 172663
+      },
+      {
+        "ns/op": 1469.0,
+        "B/op": 688.0,
+        "allocs/op": 13.0,
+        "iterations": 196532
+      },
+      {
+        "ns/op": 1492.0,
+        "B/op": 688.0,
+        "allocs/op": 13.0,
+        "iterations": 198802
+      },
+      {
+        "ns/op": 1510.0,
+        "B/op": 688.0,
+        "allocs/op": 13.0,
+        "iterations": 194978
+      },
+      {
+        "ns/op": 1513.0,
+        "B/op": 688.0,
+        "allocs/op": 13.0,
+        "iterations": 183673
+      }
+    ],
+    "BenchmarkDecisions/3/prepared/editfalse": [
+      {
+        "ns/op": 3398.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 82648
+      },
+      {
+        "ns/op": 3502.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 73274
+      },
+      {
+        "ns/op": 3353.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 80428
+      },
+      {
+        "ns/op": 3776.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 69144
+      },
+      {
+        "ns/op": 3562.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 78783
+      }
+    ],
+    "BenchmarkDecisions/3/prepared/edittrue": [
+      {
+        "ns/op": 5326.0,
+        "B/op": 4368.0,
+        "allocs/op": 76.0,
+        "iterations": 42586
+      },
+      {
+        "ns/op": 5195.0,
+        "B/op": 4368.0,
+        "allocs/op": 76.0,
+        "iterations": 42330
+      },
+      {
+        "ns/op": 5082.0,
+        "B/op": 4368.0,
+        "allocs/op": 76.0,
+        "iterations": 42937
+      },
+      {
+        "ns/op": 5080.0,
+        "B/op": 4368.0,
+        "allocs/op": 76.0,
+        "iterations": 43470
+      },
+      {
+        "ns/op": 4920.0,
+        "B/op": 4368.0,
+        "allocs/op": 76.0,
+        "iterations": 46713
+      }
+    ],
+    "BenchmarkDecisions/3/obc/editfalse": [
+      {
+        "ns/op": 208158.0,
+        "B/op": 157448.0,
+        "allocs/op": 3072.0,
+        "iterations": 1176
+      },
+      {
+        "ns/op": 194027.0,
+        "B/op": 157438.0,
+        "allocs/op": 3072.0,
+        "iterations": 1418
+      },
+      {
+        "ns/op": 197095.0,
+        "B/op": 157437.0,
+        "allocs/op": 3072.0,
+        "iterations": 1369
+      },
+      {
+        "ns/op": 198970.0,
+        "B/op": 157441.0,
+        "allocs/op": 3072.0,
+        "iterations": 1376
+      },
+      {
+        "ns/op": 193966.0,
+        "B/op": 157438.0,
+        "allocs/op": 3072.0,
+        "iterations": 1306
+      }
+    ],
+    "BenchmarkDecisions/3/obc/edittrue": [
+      {
+        "ns/op": 192063.0,
+        "B/op": 158129.0,
+        "allocs/op": 3085.0,
+        "iterations": 1478
+      },
+      {
+        "ns/op": 212184.0,
+        "B/op": 158131.0,
+        "allocs/op": 3085.0,
+        "iterations": 1390
+      },
+      {
+        "ns/op": 217795.0,
+        "B/op": 158136.0,
+        "allocs/op": 3085.0,
+        "iterations": 1256
+      },
+      {
+        "ns/op": 210532.0,
+        "B/op": 158129.0,
+        "allocs/op": 3085.0,
+        "iterations": 1336
+      },
+      {
+        "ns/op": 200282.0,
+        "B/op": 158131.0,
+        "allocs/op": 3085.0,
+        "iterations": 1418
+      }
+    ],
+    "BenchmarkDecisions/32/direct/editfalse": [
+      {
+        "ns/op": 43.81,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5384295
+      },
+      {
+        "ns/op": 43.7,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5490446
+      },
+      {
+        "ns/op": 43.65,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5505195
+      },
+      {
+        "ns/op": 43.72,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5434886
+      },
+      {
+        "ns/op": 43.59,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5499902
+      }
+    ],
+    "BenchmarkDecisions/32/direct/edittrue": [
+      {
+        "ns/op": 6911.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 36493
+      },
+      {
+        "ns/op": 6963.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 36397
+      },
+      {
+        "ns/op": 6739.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 36390
+      },
+      {
+        "ns/op": 6662.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 37364
+      },
+      {
+        "ns/op": 6806.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 36660
+      }
+    ],
+    "BenchmarkDecisions/32/prepared/editfalse": [
+      {
+        "ns/op": 3516.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 85202
+      },
+      {
+        "ns/op": 3453.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 82327
+      },
+      {
+        "ns/op": 3418.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 80130
+      },
+      {
+        "ns/op": 3498.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 75982
+      },
+      {
+        "ns/op": 3511.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 75088
+      }
+    ],
+    "BenchmarkDecisions/32/prepared/edittrue": [
+      {
+        "ns/op": 11097.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 22189
+      },
+      {
+        "ns/op": 10949.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 21754
+      },
+      {
+        "ns/op": 10698.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 22045
+      },
+      {
+        "ns/op": 10727.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 23121
+      },
+      {
+        "ns/op": 10901.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 21885
+      }
+    ],
+    "BenchmarkDecisions/32/obc/editfalse": [
+      {
+        "ns/op": 202531.0,
+        "B/op": 157440.0,
+        "allocs/op": 3072.0,
+        "iterations": 1395
+      },
+      {
+        "ns/op": 202898.0,
+        "B/op": 157436.0,
+        "allocs/op": 3072.0,
+        "iterations": 1640
+      },
+      {
+        "ns/op": 212657.0,
+        "B/op": 157440.0,
+        "allocs/op": 3072.0,
+        "iterations": 1746
+      },
+      {
+        "ns/op": 218256.0,
+        "B/op": 157440.0,
+        "allocs/op": 3072.0,
+        "iterations": 1384
+      },
+      {
+        "ns/op": 213500.0,
+        "B/op": 157439.0,
+        "allocs/op": 3072.0,
+        "iterations": 1428
+      }
+    ],
+    "BenchmarkDecisions/32/obc/edittrue": [
+      {
+        "ns/op": 232855.0,
+        "B/op": 158530.0,
+        "allocs/op": 3089.0,
+        "iterations": 1443
+      },
+      {
+        "ns/op": 232397.0,
+        "B/op": 158528.0,
+        "allocs/op": 3089.0,
+        "iterations": 1347
+      },
+      {
+        "ns/op": 221202.0,
+        "B/op": 158533.0,
+        "allocs/op": 3089.0,
+        "iterations": 1345
+      },
+      {
+        "ns/op": 216214.0,
+        "B/op": 158522.0,
+        "allocs/op": 3089.0,
+        "iterations": 1329
+      },
+      {
+        "ns/op": 209783.0,
+        "B/op": 158529.0,
+        "allocs/op": 3089.0,
+        "iterations": 1598
+      }
+    ],
+    "BenchmarkDecisions/1000/direct/editfalse": [
+      {
+        "ns/op": 43.8,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5397982
+      },
+      {
+        "ns/op": 43.68,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5496462
+      },
+      {
+        "ns/op": 43.75,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5420875
+      },
+      {
+        "ns/op": 43.6,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5506887
+      },
+      {
+        "ns/op": 43.66,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 5501329
+      }
+    ],
+    "BenchmarkDecisions/1000/direct/edittrue": [
+      {
+        "ns/op": 94151.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 2418
+      },
+      {
+        "ns/op": 93500.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 2572
+      },
+      {
+        "ns/op": 92809.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 2504
+      },
+      {
+        "ns/op": 93718.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 2569
+      },
+      {
+        "ns/op": 94595.0,
+        "B/op": 1084.0,
+        "allocs/op": 17.0,
+        "iterations": 2576
+      }
+    ],
+    "BenchmarkDecisions/1000/prepared/editfalse": [
+      {
+        "ns/op": 3410.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 72318
+      },
+      {
+        "ns/op": 3654.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 77388
+      },
+      {
+        "ns/op": 3279.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 80482
+      },
+      {
+        "ns/op": 3784.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 71631
+      },
+      {
+        "ns/op": 3656.0,
+        "B/op": 3680.0,
+        "allocs/op": 63.0,
+        "iterations": 66514
+      }
+    ],
+    "BenchmarkDecisions/1000/prepared/edittrue": [
+      {
+        "ns/op": 100665.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 2127
+      },
+      {
+        "ns/op": 98013.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 2384
+      },
+      {
+        "ns/op": 98714.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 2264
+      },
+      {
+        "ns/op": 95283.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 2484
+      },
+      {
+        "ns/op": 96914.0,
+        "B/op": 4764.0,
+        "allocs/op": 80.0,
+        "iterations": 2414
+      }
+    ],
+    "BenchmarkDecisions/1000/obc/editfalse": [
+      {
+        "ns/op": 196978.0,
+        "B/op": 157433.0,
+        "allocs/op": 3072.0,
+        "iterations": 1372
+      },
+      {
+        "ns/op": 188780.0,
+        "B/op": 157436.0,
+        "allocs/op": 3072.0,
+        "iterations": 1504
+      },
+      {
+        "ns/op": 191994.0,
+        "B/op": 157439.0,
+        "allocs/op": 3072.0,
+        "iterations": 1594
+      },
+      {
+        "ns/op": 181090.0,
+        "B/op": 157437.0,
+        "allocs/op": 3072.0,
+        "iterations": 1551
+      },
+      {
+        "ns/op": 184131.0,
+        "B/op": 157435.0,
+        "allocs/op": 3072.0,
+        "iterations": 1695
+      }
+    ],
+    "BenchmarkDecisions/1000/obc/edittrue": [
+      {
+        "ns/op": 317562.0,
+        "B/op": 158520.0,
+        "allocs/op": 3089.0,
+        "iterations": 820
+      },
+      {
+        "ns/op": 317210.0,
+        "B/op": 158530.0,
+        "allocs/op": 3089.0,
+        "iterations": 808
+      },
+      {
+        "ns/op": 323388.0,
+        "B/op": 158529.0,
+        "allocs/op": 3089.0,
+        "iterations": 775
+      },
+      {
+        "ns/op": 324411.0,
+        "B/op": 158517.0,
+        "allocs/op": 3089.0,
+        "iterations": 823
+      },
+      {
+        "ns/op": 319023.0,
+        "B/op": 158526.0,
+        "allocs/op": 3089.0,
+        "iterations": 801
+      }
+    ],
+    "BenchmarkSetup/3/direct": [
+      {
+        "ns/op": 21250.0,
+        "B/op": 52216.0,
+        "allocs/op": 30.0,
+        "iterations": 10000
+      },
+      {
+        "ns/op": 19355.0,
+        "B/op": 52216.0,
+        "allocs/op": 30.0,
+        "iterations": 12414
+      },
+      {
+        "ns/op": 18649.0,
+        "B/op": 52216.0,
+        "allocs/op": 30.0,
+        "iterations": 12870
+      },
+      {
+        "ns/op": 19934.0,
+        "B/op": 52216.0,
+        "allocs/op": 30.0,
+        "iterations": 12109
+      },
+      {
+        "ns/op": 20781.0,
+        "B/op": 52216.0,
+        "allocs/op": 30.0,
+        "iterations": 10000
+      }
+    ],
+    "BenchmarkSetup/3/prepared": [
+      {
+        "ns/op": 66187.0,
+        "B/op": 94276.0,
+        "allocs/op": 841.0,
+        "iterations": 5856
+      },
+      {
+        "ns/op": 66588.0,
+        "B/op": 94276.0,
+        "allocs/op": 841.0,
+        "iterations": 5871
+      },
+      {
+        "ns/op": 75805.0,
+        "B/op": 94276.0,
+        "allocs/op": 841.0,
+        "iterations": 4795
+      },
+      {
+        "ns/op": 73081.0,
+        "B/op": 94277.0,
+        "allocs/op": 841.0,
+        "iterations": 4968
+      },
+      {
+        "ns/op": 74617.0,
+        "B/op": 94277.0,
+        "allocs/op": 841.0,
+        "iterations": 5774
+      }
+    ],
+    "BenchmarkSetup/3/obc": [
+      {
+        "ns/op": 305863.0,
+        "B/op": 243207.0,
+        "allocs/op": 3608.0,
+        "iterations": 824
+      },
+      {
+        "ns/op": 307035.0,
+        "B/op": 243189.0,
+        "allocs/op": 3608.0,
+        "iterations": 763
+      },
+      {
+        "ns/op": 282286.0,
+        "B/op": 243206.0,
+        "allocs/op": 3608.0,
+        "iterations": 784
+      },
+      {
+        "ns/op": 262721.0,
+        "B/op": 243191.0,
+        "allocs/op": 3608.0,
+        "iterations": 940
+      },
+      {
+        "ns/op": 307814.0,
+        "B/op": 243187.0,
+        "allocs/op": 3608.0,
+        "iterations": 805
+      }
+    ],
+    "BenchmarkSetup/32/direct": [
+      {
+        "ns/op": 264372.0,
+        "B/op": 531712.0,
+        "allocs/op": 33.0,
+        "iterations": 886
+      },
+      {
+        "ns/op": 252772.0,
+        "B/op": 531712.0,
+        "allocs/op": 33.0,
+        "iterations": 986
+      },
+      {
+        "ns/op": 254437.0,
+        "B/op": 531712.0,
+        "allocs/op": 33.0,
+        "iterations": 922
+      },
+      {
+        "ns/op": 249115.0,
+        "B/op": 531712.0,
+        "allocs/op": 33.0,
+        "iterations": 969
+      },
+      {
+        "ns/op": 236647.0,
+        "B/op": 531712.0,
+        "allocs/op": 33.0,
+        "iterations": 958
+      }
+    ],
+    "BenchmarkSetup/32/prepared": [
+      {
+        "ns/op": 264178.0,
+        "B/op": 573783.0,
+        "allocs/op": 844.0,
+        "iterations": 877
+      },
+      {
+        "ns/op": 271727.0,
+        "B/op": 573782.0,
+        "allocs/op": 844.0,
+        "iterations": 808
+      },
+      {
+        "ns/op": 298697.0,
+        "B/op": 573787.0,
+        "allocs/op": 844.0,
+        "iterations": 902
+      },
+      {
+        "ns/op": 299327.0,
+        "B/op": 573782.0,
+        "allocs/op": 844.0,
+        "iterations": 796
+      },
+      {
+        "ns/op": 286335.0,
+        "B/op": 573782.0,
+        "allocs/op": 844.0,
+        "iterations": 850
+      }
+    ],
+    "BenchmarkSetup/32/obc": [
+      {
+        "ns/op": 690378.0,
+        "B/op": 846492.0,
+        "allocs/op": 5230.0,
+        "iterations": 342
+      },
+      {
+        "ns/op": 664969.0,
+        "B/op": 846456.0,
+        "allocs/op": 5230.0,
+        "iterations": 356
+      },
+      {
+        "ns/op": 664781.0,
+        "B/op": 846447.0,
+        "allocs/op": 5230.0,
+        "iterations": 360
+      },
+      {
+        "ns/op": 671447.0,
+        "B/op": 846450.0,
+        "allocs/op": 5230.0,
+        "iterations": 355
+      },
+      {
+        "ns/op": 663094.0,
+        "B/op": 846452.0,
+        "allocs/op": 5230.0,
+        "iterations": 328
+      }
+    ],
+    "BenchmarkSetup/1000/direct": [
+      {
+        "ns/op": 8376452.0,
+        "B/op": 16544256.0,
+        "allocs/op": 38.0,
+        "iterations": 38
+      },
+      {
+        "ns/op": 6565158.0,
+        "B/op": 16544256.0,
+        "allocs/op": 38.0,
+        "iterations": 52
+      },
+      {
+        "ns/op": 7490804.0,
+        "B/op": 16544256.0,
+        "allocs/op": 38.0,
+        "iterations": 64
+      },
+      {
+        "ns/op": 8557621.0,
+        "B/op": 16544256.0,
+        "allocs/op": 38.0,
+        "iterations": 39
+      },
+      {
+        "ns/op": 8196866.0,
+        "B/op": 16544256.0,
+        "allocs/op": 38.0,
+        "iterations": 42
+      }
+    ],
+    "BenchmarkSetup/1000/prepared": [
+      {
+        "ns/op": 8651794.0,
+        "B/op": 16586639.0,
+        "allocs/op": 852.0,
+        "iterations": 33
+      },
+      {
+        "ns/op": 8827622.0,
+        "B/op": 16586570.0,
+        "allocs/op": 852.0,
+        "iterations": 39
+      },
+      {
+        "ns/op": 8801860.0,
+        "B/op": 16586599.0,
+        "allocs/op": 852.0,
+        "iterations": 39
+      },
+      {
+        "ns/op": 9037560.0,
+        "B/op": 16586585.0,
+        "allocs/op": 852.0,
+        "iterations": 34
+      },
+      {
+        "ns/op": 7826738.0,
+        "B/op": 16586575.0,
+        "allocs/op": 852.0,
+        "iterations": 44
+      }
+    ],
+    "BenchmarkSetup/1000/obc": [
+      {
+        "ns/op": 13484403.0,
+        "B/op": 21157753.0,
+        "allocs/op": 54809.0,
+        "iterations": 19
+      },
+      {
+        "ns/op": 11930693.0,
+        "B/op": 21154750.0,
+        "allocs/op": 54807.0,
+        "iterations": 30
+      },
+      {
+        "ns/op": 13350990.0,
+        "B/op": 21154622.0,
+        "allocs/op": 54806.0,
+        "iterations": 25
+      },
+      {
+        "ns/op": 12136285.0,
+        "B/op": 21154560.0,
+        "allocs/op": 54807.0,
+        "iterations": 22
+      },
+      {
+        "ns/op": 12239994.0,
+        "B/op": 21155851.0,
+        "allocs/op": 54807.0,
+        "iterations": 31
+      }
+    ],
+    "BenchmarkImages/scan": [
+      {
+        "ns/op": 12753.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 18730
+      },
+      {
+        "ns/op": 12757.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 18747
+      },
+      {
+        "ns/op": 12781.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 18727
+      },
+      {
+        "ns/op": 12754.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 18782
+      },
+      {
+        "ns/op": 12758.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 18804
+      }
+    ],
+    "BenchmarkImages/bitmap": [
+      {
+        "ns/op": 21231.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 10000
+      },
+      {
+        "ns/op": 21239.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 10000
+      },
+      {
+        "ns/op": 21253.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 10000
+      },
+      {
+        "ns/op": 21222.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 10000
+      },
+      {
+        "ns/op": 21349.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 10000
+      }
+    ],
+    "BenchmarkImages/forward": [
+      {
+        "ns/op": 2167.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 107637
+      },
+      {
+        "ns/op": 2155.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 111384
+      },
+      {
+        "ns/op": 2158.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 111022
+      },
+      {
+        "ns/op": 2152.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 111177
+      },
+      {
+        "ns/op": 2167.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 111937
+      }
+    ],
+    "BenchmarkImages/build": [
+      {
+        "ns/op": 113398.0,
+        "B/op": 524336.0,
+        "allocs/op": 2.0,
+        "iterations": 1797
+      },
+      {
+        "ns/op": 110991.0,
+        "B/op": 524336.0,
+        "allocs/op": 2.0,
+        "iterations": 2154
+      },
+      {
+        "ns/op": 113553.0,
+        "B/op": 524336.0,
+        "allocs/op": 2.0,
+        "iterations": 2161
+      },
+      {
+        "ns/op": 111507.0,
+        "B/op": 524336.0,
+        "allocs/op": 2.0,
+        "iterations": 2154
+      },
+      {
+        "ns/op": 111568.0,
+        "B/op": 524336.0,
+        "allocs/op": 2.0,
+        "iterations": 2154
+      }
+    ]
+  },
+  "medians": {
+    "BenchmarkDecisions/3/direct/editfalse": {
+      "ns/op": 43.69,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkDecisions/3/direct/edittrue": {
+      "ns/op": 1492.0,
+      "B/op": 688.0,
+      "allocs/op": 13.0
+    },
+    "BenchmarkDecisions/3/prepared/editfalse": {
+      "ns/op": 3502.0,
+      "B/op": 3680.0,
+      "allocs/op": 63.0
+    },
+    "BenchmarkDecisions/3/prepared/edittrue": {
+      "ns/op": 5082.0,
+      "B/op": 4368.0,
+      "allocs/op": 76.0
+    },
+    "BenchmarkDecisions/3/obc/editfalse": {
+      "ns/op": 197095.0,
+      "B/op": 157438.0,
+      "allocs/op": 3072.0
+    },
+    "BenchmarkDecisions/3/obc/edittrue": {
+      "ns/op": 210532.0,
+      "B/op": 158131.0,
+      "allocs/op": 3085.0
+    },
+    "BenchmarkDecisions/32/direct/editfalse": {
+      "ns/op": 43.7,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkDecisions/32/direct/edittrue": {
+      "ns/op": 6806.0,
+      "B/op": 1084.0,
+      "allocs/op": 17.0
+    },
+    "BenchmarkDecisions/32/prepared/editfalse": {
+      "ns/op": 3498.0,
+      "B/op": 3680.0,
+      "allocs/op": 63.0
+    },
+    "BenchmarkDecisions/32/prepared/edittrue": {
+      "ns/op": 10901.0,
+      "B/op": 4764.0,
+      "allocs/op": 80.0
+    },
+    "BenchmarkDecisions/32/obc/editfalse": {
+      "ns/op": 212657.0,
+      "B/op": 157440.0,
+      "allocs/op": 3072.0
+    },
+    "BenchmarkDecisions/32/obc/edittrue": {
+      "ns/op": 221202.0,
+      "B/op": 158529.0,
+      "allocs/op": 3089.0
+    },
+    "BenchmarkDecisions/1000/direct/editfalse": {
+      "ns/op": 43.68,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkDecisions/1000/direct/edittrue": {
+      "ns/op": 93718.0,
+      "B/op": 1084.0,
+      "allocs/op": 17.0
+    },
+    "BenchmarkDecisions/1000/prepared/editfalse": {
+      "ns/op": 3654.0,
+      "B/op": 3680.0,
+      "allocs/op": 63.0
+    },
+    "BenchmarkDecisions/1000/prepared/edittrue": {
+      "ns/op": 98013.0,
+      "B/op": 4764.0,
+      "allocs/op": 80.0
+    },
+    "BenchmarkDecisions/1000/obc/editfalse": {
+      "ns/op": 188780.0,
+      "B/op": 157436.0,
+      "allocs/op": 3072.0
+    },
+    "BenchmarkDecisions/1000/obc/edittrue": {
+      "ns/op": 319023.0,
+      "B/op": 158526.0,
+      "allocs/op": 3089.0
+    },
+    "BenchmarkSetup/3/direct": {
+      "ns/op": 19934.0,
+      "B/op": 52216.0,
+      "allocs/op": 30.0
+    },
+    "BenchmarkSetup/3/prepared": {
+      "ns/op": 73081.0,
+      "B/op": 94276.0,
+      "allocs/op": 841.0
+    },
+    "BenchmarkSetup/3/obc": {
+      "ns/op": 305863.0,
+      "B/op": 243191.0,
+      "allocs/op": 3608.0
+    },
+    "BenchmarkSetup/32/direct": {
+      "ns/op": 252772.0,
+      "B/op": 531712.0,
+      "allocs/op": 33.0
+    },
+    "BenchmarkSetup/32/prepared": {
+      "ns/op": 286335.0,
+      "B/op": 573782.0,
+      "allocs/op": 844.0
+    },
+    "BenchmarkSetup/32/obc": {
+      "ns/op": 664969.0,
+      "B/op": 846452.0,
+      "allocs/op": 5230.0
+    },
+    "BenchmarkSetup/1000/direct": {
+      "ns/op": 8196866.0,
+      "B/op": 16544256.0,
+      "allocs/op": 38.0
+    },
+    "BenchmarkSetup/1000/prepared": {
+      "ns/op": 8801860.0,
+      "B/op": 16586585.0,
+      "allocs/op": 852.0
+    },
+    "BenchmarkSetup/1000/obc": {
+      "ns/op": 12239994.0,
+      "B/op": 21154750.0,
+      "allocs/op": 54807.0
+    },
+    "BenchmarkImages/scan": {
+      "ns/op": 12757.0,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkImages/bitmap": {
+      "ns/op": 21239.0,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkImages/forward": {
+      "ns/op": 2158.0,
+      "B/op": 0.0,
+      "allocs/op": 0.0
+    },
+    "BenchmarkImages/build": {
+      "ns/op": 111568.0,
+      "B/op": 524336.0,
+      "allocs/op": 2.0
+    }
+  }
+}

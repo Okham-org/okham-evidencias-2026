@@ -1,0 +1,463 @@
+{
+  "command": "go test -run '^$' -bench '^BenchmarkDeltaPlan$' -benchmem -cpu=1 -count=5 -benchtime=180ms -mod=readonly ./memory",
+  "go": "1.27.3",
+  "host": [
+    "goos: linux",
+    "goarch: amd64",
+    "pkg: okham.local/runtime/memory",
+    "cpu: AMD Ryzen 9 9950X3D 16-Core Processor"
+  ],
+  "source_sha256": {
+    "benchmark_test.go": "2b9110e972d799c397b0b56e7a84f30b3409ba0ac631869d0fbc7ff1f73e9ad1",
+    "bitmap.go": "d59b6a40b0f6282eb92c82e5fa3bd4436f10040bc8cf26c69a006ea9a34fda69",
+    "bitmap_test.go": "258a00be8a0ba319cb6c369ee02d71dd40fccf646fcde362bbf6d94d4ada332f",
+    "chain.go": "3187bc826e86bcf3358a3e64cc1bbb9e19cc294c533528e1cfcc4cfe8df5dc65",
+    "chain_bench_test.go": "5d22aeece9f1bc510bc3eb59bfe34756138eaac282fe8aa8359f85d0d0d3dc5e",
+    "chain_test.go": "bf3e7ae584077f0c200b703c09498ef28548cb33d7bceb6ad6374423c407a378",
+    "delta.go": "f57bec13347c56855517ace3951adb780e9f917f7f0fe7452104ed30a0552ea2",
+    "delta_bench_test.go": "d96662060049a1d6f7bf4f57d5e2b0d9a75745fe4d35af755ebf36b0ea17ccd2",
+    "delta_test.go": "c47b196275c23944e443a9ec9b64f70256c8c107685535b2b65e9f2fc5177ad7",
+    "fields.go": "20ff1a21254d32d7ae0eb48c8942a9319c207724938857c77da49886615502a1",
+    "index.go": "38a05403398d516f130d9b7ea14d74d2a359b751ee1845042996f93b7a4c6f69",
+    "index_test.go": "7bfaf03b3fccb84ed2edb885dad9489cee4980f6959404c0e12dfd379cbd66c8",
+    "ranked.go": "0a76b38d5853657fe4a6eb58641a1250a4116c9803a111f4ddcddba3c32af655",
+    "search.go": "96059a34bfb96d06735818a0cb07856e6d807c7bb1b1dabe85ee0203cdf89b9c",
+    "views.go": "a847f9e153e412b0f684fb378260cfeaceeaf10403edaf5d41d0e94ae926cc21"
+  },
+  "rows": 65536,
+  "block_size": 4096,
+  "samples": {
+    "BenchmarkDeltaPlan/one/full": [
+      {
+        "ns/op": 12337.0,
+        "read-ns/op": 9272.0,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 18386
+      },
+      {
+        "ns/op": 12440.0,
+        "read-ns/op": 8981.0,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 18270
+      },
+      {
+        "ns/op": 12371.0,
+        "read-ns/op": 9303.0,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 18400
+      },
+      {
+        "ns/op": 12385.0,
+        "read-ns/op": 9334.0,
+        "B/op": 2151.0,
+        "allocs/op": 21.0,
+        "iterations": 18253
+      },
+      {
+        "ns/op": 12193.0,
+        "read-ns/op": 8930.0,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 18504
+      }
+    ],
+    "BenchmarkDeltaPlan/one/delta": [
+      {
+        "ns/op": 3811.0,
+        "read-ns/op": 437.1,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 68295
+      },
+      {
+        "ns/op": 3865.0,
+        "read-ns/op": 489.2,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 66213
+      },
+      {
+        "ns/op": 3782.0,
+        "read-ns/op": 504.7,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 69193
+      },
+      {
+        "ns/op": 3745.0,
+        "read-ns/op": 494.9,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 70311
+      },
+      {
+        "ns/op": 3800.0,
+        "read-ns/op": 417.8,
+        "B/op": 2152.0,
+        "allocs/op": 21.0,
+        "iterations": 65574
+      }
+    ],
+    "BenchmarkDeltaPlan/masked/full": [
+      {
+        "ns/op": 9911.0,
+        "read-ns/op": 8844.0,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 21735
+      },
+      {
+        "ns/op": 9952.0,
+        "read-ns/op": 8857.0,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 21621
+      },
+      {
+        "ns/op": 9889.0,
+        "read-ns/op": 8828.0,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 21894
+      },
+      {
+        "ns/op": 9870.0,
+        "read-ns/op": 8813.0,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 21880
+      },
+      {
+        "ns/op": 9926.0,
+        "read-ns/op": 8836.0,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 21672
+      }
+    ],
+    "BenchmarkDeltaPlan/masked/delta": [
+      {
+        "ns/op": 1564.0,
+        "read-ns/op": 355.4,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 161185
+      },
+      {
+        "ns/op": 1516.0,
+        "read-ns/op": 316.4,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 170461
+      },
+      {
+        "ns/op": 1516.0,
+        "read-ns/op": 327.5,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 168075
+      },
+      {
+        "ns/op": 1582.0,
+        "read-ns/op": 336.2,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 153090
+      },
+      {
+        "ns/op": 1555.0,
+        "read-ns/op": 338.9,
+        "B/op": 684.0,
+        "allocs/op": 13.0,
+        "iterations": 156062
+      }
+    ],
+    "BenchmarkDeltaPlan/local16/full": [
+      {
+        "ns/op": 44772.0,
+        "read-ns/op": 9030.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 5656
+      },
+      {
+        "ns/op": 45450.0,
+        "read-ns/op": 9236.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 5852
+      },
+      {
+        "ns/op": 45402.0,
+        "read-ns/op": 9223.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 5578
+      },
+      {
+        "ns/op": 45664.0,
+        "read-ns/op": 9902.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 5696
+      },
+      {
+        "ns/op": 45749.0,
+        "read-ns/op": 9705.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 5722
+      }
+    ],
+    "BenchmarkDeltaPlan/local16/delta": [
+      {
+        "ns/op": 37349.0,
+        "read-ns/op": 431.8,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 7548
+      },
+      {
+        "ns/op": 38153.0,
+        "read-ns/op": 438.3,
+        "B/op": 21711.0,
+        "allocs/op": 298.0,
+        "iterations": 7171
+      },
+      {
+        "ns/op": 37295.0,
+        "read-ns/op": 439.1,
+        "B/op": 21711.0,
+        "allocs/op": 298.0,
+        "iterations": 7231
+      },
+      {
+        "ns/op": 37082.0,
+        "read-ns/op": 432.7,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 7828
+      },
+      {
+        "ns/op": 37447.0,
+        "read-ns/op": 428.2,
+        "B/op": 21711.0,
+        "allocs/op": 298.0,
+        "iterations": 6505
+      }
+    ],
+    "BenchmarkDeltaPlan/spread16/full": [
+      {
+        "ns/op": 46200.0,
+        "read-ns/op": 10631.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 5695
+      },
+      {
+        "ns/op": 45612.0,
+        "read-ns/op": 9663.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 5529
+      },
+      {
+        "ns/op": 47662.0,
+        "read-ns/op": 9226.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 5383
+      },
+      {
+        "ns/op": 46791.0,
+        "read-ns/op": 9039.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 5515
+      },
+      {
+        "ns/op": 46271.0,
+        "read-ns/op": 9239.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 5710
+      }
+    ],
+    "BenchmarkDeltaPlan/spread16/delta": [
+      {
+        "ns/op": 40958.0,
+        "read-ns/op": 4346.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 6649
+      },
+      {
+        "ns/op": 39846.0,
+        "read-ns/op": 4170.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6626
+      },
+      {
+        "ns/op": 39910.0,
+        "read-ns/op": 4213.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6330
+      },
+      {
+        "ns/op": 44544.0,
+        "read-ns/op": 4376.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6380
+      },
+      {
+        "ns/op": 42197.0,
+        "read-ns/op": 4204.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 6249
+      }
+    ],
+    "BenchmarkDeltaPlan/short16/full": [
+      {
+        "ns/op": 41675.0,
+        "read-ns/op": 3372.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 5887
+      },
+      {
+        "ns/op": 41501.0,
+        "read-ns/op": 2982.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 6087
+      },
+      {
+        "ns/op": 39918.0,
+        "read-ns/op": 2756.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 6741
+      },
+      {
+        "ns/op": 40041.0,
+        "read-ns/op": 2715.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6744
+      },
+      {
+        "ns/op": 41761.0,
+        "read-ns/op": 2744.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 5899
+      }
+    ],
+    "BenchmarkDeltaPlan/short16/delta": [
+      {
+        "ns/op": 40338.0,
+        "read-ns/op": 2785.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6222
+      },
+      {
+        "ns/op": 38471.0,
+        "read-ns/op": 3285.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6836
+      },
+      {
+        "ns/op": 40508.0,
+        "read-ns/op": 2907.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6804
+      },
+      {
+        "ns/op": 39496.0,
+        "read-ns/op": 2797.0,
+        "B/op": 21711.0,
+        "allocs/op": 299.0,
+        "iterations": 6795
+      },
+      {
+        "ns/op": 39742.0,
+        "read-ns/op": 2770.0,
+        "B/op": 21712.0,
+        "allocs/op": 299.0,
+        "iterations": 6722
+      }
+    ]
+  },
+  "medians": {
+    "BenchmarkDeltaPlan/one/full": {
+      "ns/op": 12371.0,
+      "read-ns/op": 9272.0,
+      "B/op": 2152.0,
+      "allocs/op": 21.0
+    },
+    "BenchmarkDeltaPlan/one/delta": {
+      "ns/op": 3800.0,
+      "read-ns/op": 489.2,
+      "B/op": 2152.0,
+      "allocs/op": 21.0
+    },
+    "BenchmarkDeltaPlan/masked/full": {
+      "ns/op": 9911.0,
+      "read-ns/op": 8836.0,
+      "B/op": 684.0,
+      "allocs/op": 13.0
+    },
+    "BenchmarkDeltaPlan/masked/delta": {
+      "ns/op": 1555.0,
+      "read-ns/op": 336.2,
+      "B/op": 684.0,
+      "allocs/op": 13.0
+    },
+    "BenchmarkDeltaPlan/local16/full": {
+      "ns/op": 45450.0,
+      "read-ns/op": 9236.0,
+      "B/op": 21712.0,
+      "allocs/op": 299.0
+    },
+    "BenchmarkDeltaPlan/local16/delta": {
+      "ns/op": 37349.0,
+      "read-ns/op": 432.7,
+      "B/op": 21711.0,
+      "allocs/op": 298.0
+    },
+    "BenchmarkDeltaPlan/spread16/full": {
+      "ns/op": 46271.0,
+      "read-ns/op": 9239.0,
+      "B/op": 21711.0,
+      "allocs/op": 299.0
+    },
+    "BenchmarkDeltaPlan/spread16/delta": {
+      "ns/op": 40958.0,
+      "read-ns/op": 4213.0,
+      "B/op": 21712.0,
+      "allocs/op": 299.0
+    },
+    "BenchmarkDeltaPlan/short16/full": {
+      "ns/op": 41501.0,
+      "read-ns/op": 2756.0,
+      "B/op": 21711.0,
+      "allocs/op": 299.0
+    },
+    "BenchmarkDeltaPlan/short16/delta": {
+      "ns/op": 39742.0,
+      "read-ns/op": 2797.0,
+      "B/op": 21712.0,
+      "allocs/op": 299.0
+    }
+  }
+}

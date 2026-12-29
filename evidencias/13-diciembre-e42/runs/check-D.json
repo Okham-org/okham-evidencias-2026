@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "sudoku",
+    "N": 414594,
+    "OK": 414594,
+    "Workers": 12,
+    "Repeats": 1,
+    "NS": 4297364158,
+    "Bytes": 623652880,
+    "Hash": "d16e50b61c133d7bad8c1e56bd3bdfd7a9e9b951b24c9e93a1cb5847eae77296"
+  },
+  {
+    "Name": "shifts",
+    "N": 65536,
+    "OK": 65536,
+    "Workers": 12,
+    "Repeats": 8,
+    "NS": 993942,
+    "Bytes": 605878,
+    "Hash": "125ecda05c71a0b68cb9725f3dc6ef92c05b6b127a2785de4b000cf2d504edac"
+  }
+]

@@ -1,0 +1,573 @@
+{
+  "command": "go test -run '^$' -bench '^Benchmark(BitmapChain|BitmapBoundary)$' -benchmem -cpu=1 -count=5 -benchtime=150ms -mod=readonly ./memory",
+  "go": "1.27.3",
+  "host": [
+    "goos: linux",
+    "goarch: amd64",
+    "pkg: okham.local/runtime/memory",
+    "cpu: AMD Ryzen 9 9950X3D 16-Core Processor          "
+  ],
+  "source_sha256": {
+    "benchmark_test.go": "2b9110e972d799c397b0b56e7a84f30b3409ba0ac631869d0fbc7ff1f73e9ad1",
+    "bitmap.go": "d59b6a40b0f6282eb92c82e5fa3bd4436f10040bc8cf26c69a006ea9a34fda69",
+    "bitmap_test.go": "258a00be8a0ba319cb6c369ee02d71dd40fccf646fcde362bbf6d94d4ada332f",
+    "chain.go": "3187bc826e86bcf3358a3e64cc1bbb9e19cc294c533528e1cfcc4cfe8df5dc65",
+    "chain_bench_test.go": "5d22aeece9f1bc510bc3eb59bfe34756138eaac282fe8aa8359f85d0d0d3dc5e",
+    "chain_test.go": "bf3e7ae584077f0c200b703c09498ef28548cb33d7bceb6ad6374423c407a378",
+    "fields.go": "20ff1a21254d32d7ae0eb48c8942a9319c207724938857c77da49886615502a1",
+    "index.go": "c5686ac8d2e0cff5675ede1dc5f5455dfddb25b6dde1b914d16dfbea2db8b4ae",
+    "index_test.go": "7bfaf03b3fccb84ed2edb885dad9489cee4980f6959404c0e12dfd379cbd66c8",
+    "ranked.go": "0a76b38d5853657fe4a6eb58641a1250a4116c9803a111f4ddcddba3c32af655",
+    "search.go": "96059a34bfb96d06735818a0cb07856e6d807c7bb1b1dabe85ee0203cdf89b9c",
+    "views.go": "a847f9e153e412b0f684fb378260cfeaceeaf10403edaf5d41d0e94ae926cc21"
+  },
+  "universe": 65536,
+  "operations": [
+    "AND",
+    "OR",
+    "XOR",
+    "AND NOT"
+  ],
+  "masks": 32,
+  "seed": [
+    251,
+    42
+  ],
+  "samples": {
+    "BenchmarkBitmapChain/10/count": [
+      {
+        "ns/op": 2961.0,
+        "slots": 36682.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 60955
+      },
+      {
+        "ns/op": 2919.0,
+        "slots": 36682.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 61623
+      },
+      {
+        "ns/op": 2918.0,
+        "slots": 36682.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 61528
+      },
+      {
+        "ns/op": 2908.0,
+        "slots": 36682.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 62060
+      },
+      {
+        "ns/op": 2915.0,
+        "slots": 36682.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 61290
+      }
+    ],
+    "BenchmarkBitmapChain/10/last": [
+      {
+        "ns/op": 20781.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 8794
+      },
+      {
+        "ns/op": 20925.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 8816
+      },
+      {
+        "ns/op": 20475.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 8720
+      },
+      {
+        "ns/op": 20609.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 8880
+      },
+      {
+        "ns/op": 20546.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 8760
+      }
+    ],
+    "BenchmarkBitmapChain/10/each": [
+      {
+        "ns/op": 114597.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 1558
+      },
+      {
+        "ns/op": 113624.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 1592
+      },
+      {
+        "ns/op": 115652.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 1597
+      },
+      {
+        "ns/op": 113959.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 1573
+      },
+      {
+        "ns/op": 114132.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 1599
+      }
+    ],
+    "BenchmarkBitmapChain/100/count": [
+      {
+        "ns/op": 26660.0,
+        "slots": 16670.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 6710
+      },
+      {
+        "ns/op": 27057.0,
+        "slots": 16670.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 6891
+      },
+      {
+        "ns/op": 26978.0,
+        "slots": 16670.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 6990
+      },
+      {
+        "ns/op": 27041.0,
+        "slots": 16670.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 6621
+      },
+      {
+        "ns/op": 26859.0,
+        "slots": 16670.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 6925
+      }
+    ],
+    "BenchmarkBitmapChain/100/last": [
+      {
+        "ns/op": 32620.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 5671
+      },
+      {
+        "ns/op": 31966.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 5631
+      },
+      {
+        "ns/op": 32050.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 5546
+      },
+      {
+        "ns/op": 31754.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 5724
+      },
+      {
+        "ns/op": 32006.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 5756
+      }
+    ],
+    "BenchmarkBitmapChain/100/each": [
+      {
+        "ns/op": 1416470.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 126
+      },
+      {
+        "ns/op": 1414007.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 127
+      },
+      {
+        "ns/op": 1418976.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 126
+      },
+      {
+        "ns/op": 1424800.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 126
+      },
+      {
+        "ns/op": 1413432.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 127
+      }
+    ],
+    "BenchmarkBitmapChain/1000/count": [
+      {
+        "ns/op": 215401.0,
+        "slots": 16471.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 841
+      },
+      {
+        "ns/op": 213291.0,
+        "slots": 16471.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 837
+      },
+      {
+        "ns/op": 215484.0,
+        "slots": 16471.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 813
+      },
+      {
+        "ns/op": 214023.0,
+        "slots": 16471.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 835
+      },
+      {
+        "ns/op": 213906.0,
+        "slots": 16471.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 843
+      }
+    ],
+    "BenchmarkBitmapChain/1000/last": [
+      {
+        "ns/op": 220420.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 806
+      },
+      {
+        "ns/op": 222320.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 777
+      },
+      {
+        "ns/op": 220191.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 816
+      },
+      {
+        "ns/op": 219914.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 817
+      },
+      {
+        "ns/op": 222625.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 789
+      }
+    ],
+    "BenchmarkBitmapChain/1000/each": [
+      {
+        "ns/op": 14068947.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 12
+      },
+      {
+        "ns/op": 13993284.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 12
+      },
+      {
+        "ns/op": 14043553.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 12
+      },
+      {
+        "ns/op": 14028715.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 12
+      },
+      {
+        "ns/op": 14051050.0,
+        "B/op": 8192.0,
+        "allocs/op": 1.0,
+        "iterations": 12
+      }
+    ],
+    "BenchmarkBitmapBoundary/step257/count": [
+      {
+        "ns/op": 249.6,
+        "slots": 64.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 798573
+      },
+      {
+        "ns/op": 247.3,
+        "slots": 64.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 788778
+      },
+      {
+        "ns/op": 247.6,
+        "slots": 64.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 794755
+      },
+      {
+        "ns/op": 244.0,
+        "slots": 64.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 706267
+      },
+      {
+        "ns/op": 234.9,
+        "slots": 64.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 791554
+      }
+    ],
+    "BenchmarkBitmapBoundary/step257/decode": [
+      {
+        "ns/op": 463.1,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 389634
+      },
+      {
+        "ns/op": 464.7,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 391129
+      },
+      {
+        "ns/op": 464.7,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 392016
+      },
+      {
+        "ns/op": 462.9,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 389839
+      },
+      {
+        "ns/op": 464.2,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 389118
+      }
+    ],
+    "BenchmarkBitmapBoundary/step3/count": [
+      {
+        "ns/op": 241.9,
+        "slots": 5462.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 782426
+      },
+      {
+        "ns/op": 243.6,
+        "slots": 5462.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 806379
+      },
+      {
+        "ns/op": 239.8,
+        "slots": 5462.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 793424
+      },
+      {
+        "ns/op": 239.5,
+        "slots": 5462.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 679230
+      },
+      {
+        "ns/op": 240.2,
+        "slots": 5462.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 728478
+      }
+    ],
+    "BenchmarkBitmapBoundary/step3/decode": [
+      {
+        "ns/op": 2266.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 79738
+      },
+      {
+        "ns/op": 2256.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 81099
+      },
+      {
+        "ns/op": 2257.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 80472
+      },
+      {
+        "ns/op": 2253.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 79836
+      },
+      {
+        "ns/op": 2249.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 80272
+      }
+    ],
+    "BenchmarkBitmapBoundary/step1/count": [
+      {
+        "ns/op": 248.7,
+        "slots": 65536.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 653817
+      },
+      {
+        "ns/op": 238.6,
+        "slots": 65536.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 794678
+      },
+      {
+        "ns/op": 244.0,
+        "slots": 65536.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 791624
+      },
+      {
+        "ns/op": 240.6,
+        "slots": 65536.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 747249
+      },
+      {
+        "ns/op": 240.7,
+        "slots": 65536.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 793214
+      }
+    ],
+    "BenchmarkBitmapBoundary/step1/decode": [
+      {
+        "ns/op": 24061.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 7348
+      },
+      {
+        "ns/op": 24073.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 7407
+      },
+      {
+        "ns/op": 23974.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 7480
+      },
+      {
+        "ns/op": 24012.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 7510
+      },
+      {
+        "ns/op": 24045.0,
+        "B/op": 0.0,
+        "allocs/op": 0.0,
+        "iterations": 7536
+      }
+    ]
+  },
+  "medians_ns": {
+    "BenchmarkBitmapChain/10/count": 2918.0,
+    "BenchmarkBitmapChain/10/last": 20609.0,
+    "BenchmarkBitmapChain/10/each": 114132.0,
+    "BenchmarkBitmapChain/100/count": 26978.0,
+    "BenchmarkBitmapChain/100/last": 32006.0,
+    "BenchmarkBitmapChain/100/each": 1416470.0,
+    "BenchmarkBitmapChain/1000/count": 214023.0,
+    "BenchmarkBitmapChain/1000/last": 220420.0,
+    "BenchmarkBitmapChain/1000/each": 14043553.0,
+    "BenchmarkBitmapBoundary/step257/count": 247.3,
+    "BenchmarkBitmapBoundary/step257/decode": 464.2,
+    "BenchmarkBitmapBoundary/step3/count": 240.2,
+    "BenchmarkBitmapBoundary/step3/decode": 2256.0,
+    "BenchmarkBitmapBoundary/step1/count": 240.7,
+    "BenchmarkBitmapBoundary/step1/decode": 24045.0
+  },
+  "final_slots": {
+    "BenchmarkBitmapChain/10": 36682,
+    "BenchmarkBitmapChain/100": 16670,
+    "BenchmarkBitmapChain/1000": 16471,
+    "BenchmarkBitmapBoundary/step257": 64,
+    "BenchmarkBitmapBoundary/step3": 5462,
+    "BenchmarkBitmapBoundary/step1": 65536
+  }
+}
