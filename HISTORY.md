@@ -46,6 +46,24 @@ All dates are in 2026 and all times are CET. Early-morning times on December 12 
 | Dec 1 | **OKHAM** | OKHAM runs a state machine that queries native memory and a SPARQL source. A policy decides whether to continue, ask for more evidence, or stop. Thirteen runs of the final version were archived. |
 | Dec 2–3 | **OKHAM** | OKHAM documents how contracts and remote operations extend the workflow, alongside private Linux pilots and a technical reference. The date of the earliest spatial work in this interval remains open. |
 
+### December 11 afternoon through early December 12 · From dependency lookup to execution
+
+The dated transcript records the start of each discussion or work turn. The times below identify when these topics appear in that record. The original benchmark outputs from the overnight study are linked separately.
+
+| Time (CET) | Who | Work and evidence |
+|---|---|---|
+| Dec 11 · 17:05–17:35 | **OKHAM** | OKHAM develops an illustrated booking example that separates responsibilities, interfaces, storage outcomes, architecture rules, and validation. |
+| Dec 11 · 18:50–20:10 | **OKHAM** | OKHAM tests presenting and annotating the architecture material. The example is extended to show how an agent retrieves interface agreements, checks what a change affects, verifies the result, and feeds the evidence into the next design iteration. |
+| Dec 11 · 21:58–22:07 | **OKHAM** | OKHAM tests references between contracts and finds that the existing component validator accepts a reference that the type linter would reject. The session records adding checks for embedded schemas and type references. |
+| Dec 11 · 22:36–23:25 | **OKHAM** | OKHAM works on direct symbol and reference indexes, compact JSON projections, inverse links, incremental updates to the project tree, and paginated responses with a context budget. The session reports a median of 11.25 ms before and 0.91 ms after for ten repeated tree lookups on the measured inventory. |
+| Dec 11 · 23:35–23:59 | **OKHAM** | OKHAM integrates lint into the development and verification flow and discusses the boundary between the native engine and a possible formal interpreter. The formal interpreter is recorded as a separate proposal. |
+| Dec 12 · 00:03–00:51 | **OKHAM** | OKHAM works on packaging, restoring document navigation, and a shared read-only view of documentation, the project tree, and design plans. |
+| Dec 12 · 01:00–01:26 | **OKHAM** | OKHAM works on native batch queries, prefix search, incremental index changes, assisted repair of moved references, selective cache invalidation, and declarative indexes over schema and JSON paths. |
+| Dec 12 · 01:27–01:50 | **OKHAM** | OKHAM tests key-based and inverse lookups and evaluates preselecting candidate transitions by state. On a static inventory, indexed candidate lookup preserves the results and reduces median latency from 253.55 µs to 91.05 µs. A temporary state-machine variant matches decisions in 105 synthetic scenarios and checks policy denial. The archived full-flow medians are 117.678 µs and 109.234 µs with simulated operations. [Original index output](evidence/december-11-12/reverse-index-benchmark.txt) · [Original state-machine output](evidence/december-11-12/state-machine-routing-benchmark.txt) |
+| Dec 12 · 01:54 | **OKHAM** | OKHAM tests ordered views of stable record references. The prototype matches all 2,000 synthetic pages checked after insertions, deletions, and updates. [Original ordered-view output](evidence/december-11-12/ordered-reference-views-benchmark.txt) |
+
+The sequence documents an engineering progression from retrieving the records affected by a change to preparing the candidate rules and transitions in advance. The earliest recovered dated bitmap benchmark in this sequence is the adaptive-posting experiment at 03:23 on December 12.
+
 ### December 12 · From bitmaps to spatial rules
 
 | Time | Who | Work | Evidence |

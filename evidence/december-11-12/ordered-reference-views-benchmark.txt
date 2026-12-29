@@ -1,0 +1,12 @@
+real records 285 visible 283 groups 7 heap bytes 21696
+full pages and metadata same for all groups
+note 244 current, specialized view us p50/p95 [(71.18, 74.39), (19.39, 20.24)]
+task 17 current, specialized view us p50/p95 [(21.37, 21.98), (15.81, 16.35)]
+random inserts/deletes/moves/updates with ties: 2000 equal pages
+synthetic 1000 bytes 27400 build/re-sort/page/update us 149.31 141.73 0.42 0.75
+synthetic 10000 bytes 661528 build/re-sort/page/update us 2017.89 2110.94 0.41 1.66
+changes 1 incremental/rebuild us 3.92 2109.49
+changes 100 incremental/rebuild us 159.41 2122.52
+changes 1000 incremental/rebuild us 1519.11 2190.26
+changes 5000 incremental/rebuild us 7500.87 2473.01
+synthetic 50000 bytes 3516600 build/re-sort/page/update us 11722.12 12650.03 0.4 5.29

@@ -1,0 +1,12 @@
+files 145 distinct registered names 181
+build_ms 8.55 entries 1041
+differences 0 []
+n 905 median_us 254.96 p95_us 1333.27 total_ms 333.0
+n 905 median_us 90.97 p95_us 333.43 total_ms 140.9
+three-way medians. Static inventory, latency for warm reads only
+original
+n 1267 median_us 253.55 p95_us 1332.43 total_ms 463.3
+only_paths
+n 1267 median_us 176.84 p95_us 383.6 total_ms 313.3
+indexed
+n 1267 median_us 91.05 p95_us 331.07 total_ms 195.6

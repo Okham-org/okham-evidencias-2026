@@ -40,3 +40,6 @@ cb380a070dffeaccee97c18579bca63ddb87586b1d360881d9c0415d6f2dabf3  evidence/decem
 2ff2cb8862f89101a5142a7e811f9b2082aa0c9db7b3eb48b888784a3ee699c0  evidence/december-12/shared-views-0635.json
 4f5fbfeaf79bf50f5c99b4df2b424718f28c27701d8aa66ffed8b9bfab4c1504  evidence/december-12/shared-views-0643.json
 6c37a7efcd7a91db9f9f0fcaa4a5c02de95b6b7707164235a6e3c4b5f69bc3c6  evidence/december-12/memory-phase-1-2-results.json
+b2600111059ee28facc5aca90f5057b167448649de7a4a03f7d03ed28867fd78  evidence/december-11-12/reverse-index-benchmark.txt
+e18e3edfa78c16b7b9b1dc3f1aaadd670d48c73dac61ef56baeb377ec2be0903  evidence/december-11-12/state-machine-routing-benchmark.txt
+bec3ebf856f5351bbb60b2803f782c845e8a30776a0a4e929e317810638e97e7  evidence/december-11-12/ordered-reference-views-benchmark.txt
