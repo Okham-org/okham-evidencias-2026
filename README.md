@@ -2,8 +2,9 @@
 
 This repository preserves dated results from experiments in memory, rule evaluation, and spatial projection, alongside a timeline and a technical comparison with OpenAI's tensor geometry work.
 
-- [Explore manuscript dates and Lean source history](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline viewer and ten CSV files](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
+- [Explore manuscript dates and Lean source history](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline viewer and CSV files](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
 - [December 12 timeline and timestamps](HISTORY.md#december-12-timestamps)
+- [LaTeX and PDF dates for the 12 December manuscripts](HISTORY.md#december-12-release--latex-dates-and-pdf-metadata) · [Open the table in the viewer](https://okham-org.github.io/okham-evidencias-2026/#december-12-pdfs)
 - [English X thread](timeline/okham-atg-x-thread-en.txt)
 - [Mathematical correspondences](HISTORY.md#mathematical-correspondences)
 - [Full chronology and sources](HISTORY.md#chronology)
