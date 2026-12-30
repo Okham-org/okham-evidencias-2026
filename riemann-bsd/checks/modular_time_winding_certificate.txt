@@ -1,0 +1,4 @@
+p=97, conductor=971, first coefficients=(0, 97, 3147), quadratic residue=43
+p=97, conductor=1553, first coefficients=(0, -194, -10317), quadratic residue=62
+p=97, conductor=1747, first coefficients=(0, 0, 2490), quadratic residue=65
+p=389, conductor=9337, first coefficients=(0, 1167, 126470), quadratic residue=45

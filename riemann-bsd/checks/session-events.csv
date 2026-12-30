@@ -1,0 +1,30 @@
+date,time_cet,turn,event,evidence
+2026-12-28,15:31:01,1,request,Study BSD with the pendulum
+2026-12-28,15:38:56,4,search,First located main-session search including 389a1
+2026-12-28,16:01:11,5,source_received,First two of 22 complete Lean files
+2026-12-28,16:01:22,5,source_received,Interpolation/Calibration.lean among the responses
+2026-12-28,16:04:00,5,source_received,Last group in the 22-file inventory
+2026-12-28,16:07:13,5,statement,Intermediate arithmetic comparison used
+2026-12-28,16:35:36,6,request,Seek an independent argument
+2026-12-28,17:17:49,11,statement,Gaussian weighting discussed
+2026-12-28,17:49:50,13,statement,Recovery of relative leading coefficient discussed
+2026-12-28,18:29:41,17,statement,OpenAI example identified and interval comparison reported
+2026-12-28,19:59:03,,zenodo_created,10.5281/zenodo.25726753
+2026-12-28,20:23:42,22,request,Independent control of the degree-97 coefficient
+2026-12-28,20:26:10,22,statement,Analytic recovery in the trivial component
+2026-12-28,20:27:34,,zenodo_created,10.5281/zenodo.25727719
+2026-12-28,20:30:28,22,coordination,Combination of levels 971 and 1553
+2026-12-28,20:30:53,22,aborted_before_dispatch,Attempted note on Selmer control at 97
+2026-12-28,20:31:00,22,invalid_prompt,No final response
+2026-12-28,20:34:15,23,interrupted,Distinct status from the three failed turns
+2026-12-28,20:40:27,24,statement,Normalized coefficient recovered and real comparison open
+2026-12-28,20:40:46,25,request,Seek the real regulator using levels 971 and 1553
+2026-12-28,20:44:22,25,statement,Finite determinant comparison reported modulo 97
+2026-12-28,20:49:18,25,aborted_before_dispatch,First attempt at joint height note
+2026-12-28,20:49:46,25,aborted_before_dispatch,Second attempt at joint height note with 3773-byte file payload
+2026-12-28,20:50:02,25,invalid_prompt,No final response
+2026-12-28,21:42:53,26,request,Report on modular time and remaining work
+2026-12-28,21:43:07,26,statement,Mixed term checked and real comparison open
+2026-12-28,21:43:44,26,write_succeeded,Identical retry of 3773-byte file payload
+2026-12-28,21:44:28,26,file_not_found,Incorrect filename in a subsequent edit on Euler factors
+2026-12-28,21:44:46,26,invalid_prompt,No final response

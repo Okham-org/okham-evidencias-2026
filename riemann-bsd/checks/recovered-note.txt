@@ -1,0 +1,33 @@
+# Two-level tame heights and the real Mellin coefficient
+
+Follow-up to [the time-dependent winding family](trivial-component-modular-time-20261228.md). The arithmetic comparison below is an exact calculation in the degree-two part of a group ring over \(\mathbb F_{97}\). Write \(A=L''(389\mathrm a1,1)/2\), and use the full Néron period \(\Omega\), with \(P=(0,0)\), \(Q=(1,0)\) as the saturated basis. The real equality \(A/\Omega=\operatorname{Reg}(E)\) remains open in this approach.
+
+## The finite regulator in both directions
+
+Use the real degree-97 quotients of conductors \(\ell=971\) and \(q=1553\). Write \(T=g-1\), \(U=j-1\) for the classes of the primitive roots \(6\bmod\ell\) and \(3\bmod q\), respectively. The joint winding is the projection at conductor \(\ell q\) to \(C_{97}\times C_{97}\), using the full Néron period. Our [certificate](two_level_height_certificate.py) reconstructs the exact Manin symbols, pairs \(a\) with \(-a\) in the joint winding sum, and checks both projections on all 97 coefficients. The initial class in augmentation degree two is
+\[
+ [\Theta_{\ell q}]_2=15T^2+95TU+89U^2\qquad(\bmod 97).
+\]
+Its constant term vanishes and both linear coefficients in the canonical polynomial are multiples of 97. The relations \((1+T)^{97}=1\) and \((1+U)^{97}=1\) put \(97T,97U\) in degree at least three. In particular the mixed coefficient \(95\) requires a joint calculation.
+
+Write \(n_m=\#E(\mathbb F_m)\) for \(m=\ell,q\); the values are \(967,1590\). For \(R=P,Q,P+Q\) write
+\[
+ n_mR=(a/d^2,b/d^3),\quad (a,d)=(b,d)=1,\qquad
+ h_m(R)= n_m^{-2}\log_{g_m}(-a/b\bmod m)\quad\text{in }\mathbb F_{97},
+\]
+where \(g_\ell=6\), \(g_q=3\) and the finite log means the exponent in the indicated quotient of order 97. In the multiplicative local formula for the Mazur–Tate biextension, a point in the formal group contributes the normalized sigma parameter. Its quotient by \(t=-x/y\) is a principal unit, which disappears under this tame character. The local factors at the other places contribute the valuations of the rational denominator. Removing the principal idèle \(d\) leaves the unit \(t(n_mR)/d=-a/b\) at \(m\). The symmetric pairing in the convention of Mazur–Stein–Tate is \(h_m(R)+h_m(S)-h_m(R+S)\), with diagonal \(-2h_m\). Reversing the reciprocity convention changes both matrices by an overall minus sign and preserves their rank-two determinant. These points meet the identity component at the only bad prime, which has type \(I_1\). Both \(n_m\) are units modulo 97, so this gives the pairing on the original basis. [Mazur–Stein–Tate, §§2.3–2.7](https://wstein.org/papers/pheight/pheight.pdf#page=8)
+
+The certificate uses integer division polynomials and checks primitivity of all six resulting coordinate triples. Their residues \(-a/b\) and the two matrices are
+\[
+\begin{array}{c|c|c}
+m & (-a/b \text{ for }P,Q,P+Q)\bmod m & H_m\bmod97\\ \hline
+971 &(53,365,905)&\begin{pmatrix}43&10\\10&38\end{pmatrix}\\[6pt]
+1553&(904,1146,1321)&\begin{pmatrix}89&84\\84&48\end{pmatrix}.
+\end{array}
+\]
+The resulting comparison is exact:
+\[
+ \det(TH_\ell+UH_q)=79T^2+80TU+29U^2,\qquad
+ [\Theta_{\ell q}]_2=n_\ell n_q\det(TH_\ell+UH_q)\quad\text{over }\mathbb F_{97}.
+\]
+The two one-prime coefficients also satisfy \(43=-n_\ell\det H_\ell\) and \(62=-n_q\det H_q\) in this field. The signs in these equalities refer to the unregularized winding and the displayed generator choices. Normalizing the finite regulator by the local index factors places it in the refined Mazur–Tate framework. This calculation verifies the finite equality for all three coefficients, including the mixed one, for this curve. [Darmon, §§2.2–2.4](https://www.math.mcgill.ca/darmon/pub/Articles/Research/06.Euler-systems/paper.pdf#page=8)
