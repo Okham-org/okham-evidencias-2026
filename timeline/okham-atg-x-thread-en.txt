@@ -1,0 +1,44 @@
+1/7 At 06:35 CET on Dec 12, 2026, we last modified our OKHAM shared-view report.
+
+The creation time in OpenAI's Arithmetic Tensor Geometry (ATG) PDF is 08:36, 2 hours and 1 minute later.
+
+OpenAI merged ATG into main at 18:28, 11 hours and 53 minutes after the report.
+
+
+2/7 The manuscript is dated Dec 9. OpenAI labels it the Dec 11 edition.
+
+The Dec 12 pull request contained one commit. Its PDF and LaTeX source match the versions merged into main byte for byte.
+
+https://github.com/openai/math/pull/8
+
+
+3/7 In OKHAM, we tested overlapping views of a 24-cell. Across 72 planes, 4,608 positions mapped to 2,760 distinct points.
+
+We compared two ways to keep the views in sync. Each view could read one shared value per point, or we could update a copy in every view.
+
+
+4/7 Of those points, 24 appeared in 12 planes each. For one shared bit, a snapshot across all 12 views has just two possible patterns.
+
+000000000000
+111111111111
+
+These two strings index the only nonzero entries of a 12-way binary diagonal tensor (ATG §1.1).
+
+
+5/7 Our 05:55 CET report describes a test on the 24-cell. A cell is marked if any of its eight neighbors is selected.
+
+Using the gates in ATG §9.1, copy each bit to its neighbors and OR the incoming bits. This gives the same result for all 16,777,216 possible selections.
+
+
+6/7 When an OKHAM mask checks only the lowest q bits, two integers match exactly when 2^q divides their difference.
+
+In binary, 5 and 13 both end in 101. Their difference is 8, or 2^3.
+
+ATG Theorem 1.1 requires 2^q to divide every entry of one error term.
+
+
+7/7 OpenAI's Nov 24 paper modeled shared bits with diagonal tensors. ATG asks how much wire it takes to reproduce shared indices within given error bounds.
+
+In OKHAM, we timed reads and updates across overlapping views.
+
+https://github.com/openai/math/blob/main/history.md
