@@ -1,6 +1,6 @@
 # The OKHAM pendulum, the Riemann hypothesis and BSD
 
-**Research record · 28–30 December 2026 · OKHAM**
+**Research record · 21–30 December 2026 · OKHAM**
 
 What did the OKHAM calculation establish for the elliptic curve 389a1? What Lean source was available at the time? The first question concerns a mathematical proof. The second can be answered from the record of the session.
 
@@ -8,6 +8,7 @@ On 28 December the session received **22 complete Lean files** from OpenAI, incl
 
 | Read | What it establishes |
 |---|---|
+| [Lean and the GL(n) release](lean-timeline.md) · [Interactive timeline](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) | The timing of the Kernel checks, MIT builds, BSD interruptions and GitHub release, plus the exact scope of the shared Hankel calculation. |
 | [Chronology and 22-file inventory](chronology.md) | The three interruptions, what was being attempted at each one, what survived and how to identify each retrieved Lean file. |
 | [The real regulator of 389a1](conductor-389.md) | How the two height formulas agree, what the interval proves and how the joint calculation at 971 and 1553 tests the mixed term. |
 | [Triangular and Gaussian prime sums](prime-balance.md) | When the off-line correction vanishes and when the Gaussian calculation can dispense with a Hankel filter. |

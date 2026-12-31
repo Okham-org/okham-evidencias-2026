@@ -2,7 +2,9 @@
 
 How early did OKHAM use a shared record ID? The first local file found so far is dated **November 10**. The November 11 and 22 versions of the search method later reproduced the output of the December 12 benchmark. This archive places the experiments alongside OpenAI’s November work on Euclidean tensor geometry and its December preprints.
 
-[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](HISTORY.md#chronology) · [Download all 76 entries](docs/okham-timeline.csv) · [Explore 795 manuscripts](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline date audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
+[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](HISTORY.md#chronology) · [Download all 108 entries](docs/okham-timeline.csv) · [Explore 795 manuscripts](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline date audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
+
+**December 21–30** · [OKHAM, Lean and the GL(n) release](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [The three BSD interruptions](riemann-bsd/chronology.md#the-work-at-each-interruption) · [Sources and the Hankel comparison](riemann-bsd/lean-timeline.md)
 
 ## Start with a question
 
@@ -13,6 +15,8 @@ How early did OKHAM use a shared record ID? The first local file found so far is
 | What had OKHAM recorded by 03:19:56 on December 12? | [The p-adic Schanuel timeline](timeline/schanuel/) separates working queries, proposals, file times and publication. [22 events in Madrid time and UTC](timeline/schanuel/events.csv) |
 | What matches mathematically? | [One operation in two mathematical languages](timeline/schanuel/#one-operation-in-two-mathematical-languages) shows how a shared record ID becomes a diagonal tensor. [The broader ATG comparison](HISTORY.md#mathematical-correspondences) covers the 24-cell experiments. |
 | Why does a paper show December 9, 11 and 12? | [The 12 manuscripts](HISTORY.md#december-12-release--latex-dates-and-pdf-metadata) distinguish printed dates, editions and PDF metadata. [Download the table](docs/11_december_12_latex_pdf_dates.csv) |
+| What did MIT have before the BSD chat? | [The GL(n) build, StrongBSD exports and GitHub visibility](riemann-bsd/lean-timeline.md#what-the-times-establish) · [32 events with UTC timestamps](docs/lean-events.csv) |
+| What did OKHAM verify in Lean? | [The Kernel, pendulum checks and parallel notebook work](riemann-bsd/lean-timeline.md#okham-and-lean) · [The shared Hankel system](riemann-bsd/lean-timeline.md#the-hankel-system) |
 
 ## November 10–25 at a glance
 
@@ -20,7 +24,7 @@ How early did OKHAM use a shared record ID? The first local file found so far is
 |---|---|---|
 | Nov 10–11 | Local code and a service report | The filters select the same record across several indexes. The November 11 search method also accepts a component. |
 | Nov 18 | Docs pilot | Documents with similar names retain separate source identities. |
-| Nov 22 | Verification records, private Git history and pilot package | Tests distinguish project, task, agent and execution identity. The search code appears in both a commit and an installable package. |
+| Nov 22 | Verification records, implementation dates and pilot package | Tests distinguish project, task, agent and execution identity. The search code appears in both a commit and an installable package. |
 | Nov 24–25 | OpenAI manuscript and [PR #6](https://github.com/openai/math/pull/6) | The Euclidean tensor PDF records November 24 at 22:31:06 CET. Its merge followed on November 25 at 01:18:48 CET. |
 
 **The mathematical overlap is a shared index.** One record must satisfy all filters. A diagonal tensor expresses this condition. The [geometric cost law](timeline/november/#where-the-mathematical-comparison-stops) requires additional structure. These records establish neither access nor influence.

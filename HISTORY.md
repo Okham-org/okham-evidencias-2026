@@ -2,11 +2,11 @@
 
 The chronology begins with an indexed lookup on November 10, 2026. On December 12, OKHAM tested how overlapping views of a 24-cell could share one value per point. This archive compares these operations with OpenAI's November Euclidean tensor paper and December *Arithmetic Tensor Geometry* (ATG) preprint. [English X thread](timeline/okham-atg-x-thread-en.txt) · [Full chronology](#chronology)
 
-[Archive home](README.md) · [November evidence](timeline/november/) · [All 76 entries](docs/okham-timeline.csv) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
+[Archive home](README.md) · [Lean and BSD](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [November evidence](timeline/november/) · [All 108 entries](docs/okham-timeline.csv) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
 
 ## From the November code to the December tests
 
-On December 31 a retrospective check ran the November 11 local version and the November 22 private Git version against the December 12 inputs. Each produced the expected initial answers in **291 cases**, then reproduced **three complete query streams**. The [November report](timeline/november/) distinguishes the original dates from this later test and documents two exclusion controls. [Jump to November 10](#chronology) · [Check the recorded output](timeline/november/recorded-output.txt)
+On December 31 a retrospective check ran the November 11 local version and the November 22 version against the December 12 inputs. Each produced the expected initial answers in **291 cases**, then reproduced **three complete query streams**. The [November report](timeline/november/) distinguishes the original dates from this later test and documents two exclusion controls. [Jump to November 10](#chronology) · [Check the recorded output](timeline/november/recorded-output.txt)
 
 ## December 12 timestamps
 
@@ -87,7 +87,7 @@ The repository includes extracts from the [06:35 shared-view results](evidence/d
 
 ## Chronology
 
-All dates are in 2026. Times in this chronology use CET (UTC+1). The early OKHAM report times on December 12 are file modification times. Other internal times mark record closures or updates. The [timestamp table](#december-12-timestamps) gives the source and UTC equivalent for each interval endpoint.
+All dates are in 2026. Times in this chronology use CET (UTC+1). The early OKHAM report times on December 12 are file modification times. Other entries identify executions, session messages, record updates and publication events. The [timestamp table](#december-12-timestamps) gives the source and UTC equivalent for each interval endpoint.
 
 ### Before the spatial experiments
 
@@ -99,19 +99,19 @@ The November OKHAM entries summarize local observations by date. Public GitHub a
 |---|---|---|
 | **Nov 10** | OKHAM local file | An early search intersects kind, state and tag sets on a record ID and excludes superseded records by default. [S10, Q10, T10](timeline/november/#november-1018--which-records-belong-together) |
 | Nov 10 | OKHAM service report and test code | An installed-service report records two text searches, an exact lookup and an all-terms control. A later test definition covers component changes and reopening. |
-| **Nov 11** | OKHAM local file | The search method supports all filters used in the later example. Its text matches the method in the November 22 commit. The whole files differ. [Method comparison](timeline/november/#november-1018--which-records-belong-together) |
+| **Nov 11** | OKHAM local file | The search method supports all filters used in the later example. Its text matches the method in the November 22 version. The whole files differ. [Method comparison](timeline/november/#november-1018--which-records-belong-together) |
 | Nov 18 | OKHAM Docs pilot | The catalogue distinguishes sources with similar edition data. The isolated check covers 14 entries and 28 blobs. |
 | Nov 22 | OKHAM plan memory | Four completed runs of the same question produce 48. A stricter rule then declines to store two correct but unnecessarily long plans. [Plans and controls](timeline/november/#november-22--what-could-be-reused) |
 | Nov 22 | OKHAM sample report | No confirmed answer was delivered in the 20-problem control. Nine cases were rejected, eight unconfirmed and three failed technically. |
 | Nov 22 | OKHAM identity work | The team distinguishes projects, tasks, agents and execution attempts. Tests cover identity and revision changes. A full cross-client check remains open. |
-| **Nov 22** | Private repository and Git history | The repository is created. The implementation appears in a commit and the local tracking log on the same day. |
-| Nov 22 | OKHAM discussion and packaging | The session names OKHAM Memory in a discussion of documentation. The Linux pilot package carries the same search module as the private commit. |
+| **Nov 22** | OKHAM version history | Two dates in the November report agree on the implementation date. They do not establish public availability. |
+| Nov 22 | OKHAM discussion and packaging | The OKHAM Memory proposal covers documentation. The Linux pilot package carries the same search module as the November 22 implementation. |
 | Nov 23 | Local records | A separate least-squares visualization and two service shutdowns provide context only. No November 24 OKHAM development event was identified in the sources reviewed. |
 | Nov 24 · 02:30:38 | OpenAI, GitHub | [PR #5](https://github.com/openai/math/pull/5) merges a paper discussing shared bits and wire costs. |
 | **Nov 24 · 22:31:06** | OpenAI, PDF metadata | [Euclidean geometry in the asymptotic spectrum of tensors](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) records this time in both PDF fields. The [paper's geometric price](timeline/november/#where-the-mathematical-comparison-stops) adds a condition beyond equality of IDs. |
 | Nov 25 · 01:04–01:18 | OpenAI, GitHub | The [source commit](https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f) carries 01:04:41. [PR #6](https://github.com/openai/math/pull/6) opens at 01:17:44 and merges at 01:18:48. |
 | Dec 1 | **OKHAM** | OKHAM runs a state machine that queries native memory and a SPARQL source. A policy decides whether to continue, ask for more evidence, or stop. Thirteen runs of the final version were archived. |
-| Dec 2–3 | **OKHAM** | OKHAM documents how contracts and remote operations extend the workflow, alongside private Linux pilots and a technical reference. The date of the earliest spatial work in this interval remains open. |
+| Dec 2–3 | **OKHAM** | OKHAM documents how contracts and remote operations extend the workflow, alongside Linux pilot tests and a technical reference. The date of the earliest spatial work in this interval remains open. |
 
 ### December 11 afternoon through early December 12 · From dependency lookup to execution
 
@@ -177,6 +177,49 @@ The transition to spatial rules has three documented steps: typed projections be
 | Dec 21 | **OKHAM** | OKHAM compares spatial views, the congruence identity, and cache behavior. OKHAM also runs two test programs on an experimental 8-bit CPU. |
 | Dec 21 | **OpenAI** | OpenAI presents GPT-Ada with demonstrations in robot control, GPU optimization, and RISC-V RTL design. [Announcement](https://openai.com/index/voyager/) |
 | Dec 27 | **OKHAM** | OKHAM boots Linux in Verilator with an experimental RV64IMAC core. The experiment synthesizes the decoder and branch logic. |
+
+### December 21–30 · Lean, BSD and the GL(n) release
+
+[Interactive viewer](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [Event data with UTC timestamps](docs/lean-events.csv) · [Methods and sources](riemann-bsd/lean-timeline.md) · [The common Hankel system](riemann-bsd/lean-timeline.md#the-hankel-system)
+
+This table follows the mathematical work separately from the hardware and spatial experiments above. **OKHAM report** identifies a project account of a recorded event. The MIT logs, GitHub records and Zenodo creation times are external sources. All times in this table use Madrid time (UTC+1). Each L identifier links to a source or a public account of the event.
+
+MIT had the GL(n) sources before the BSD session. GitHub recorded public visibility after the three warnings. The evidence establishes overlap in the use of Lean and a common linear system. It gives no cause for the warnings and establishes no transfer of work.
+
+| Madrid | Event and source | Evidence | Observation |
+|---|---|---|---|
+| Dec 21 · 13:03:43.168 | [L01 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **Symmetry check in Lean.** Lean accepted a symmetry example in a terminal. OKHAM subsequently tested its software bridge to the checker. |
+| Dec 22 · 12:42:11.701 | [L02 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **The Kernel invoked Lean.** OKHAM submitted a symmetry claim to Lean 4.37.1. The claim moved from pending to verified, and a second query retrieved that result. |
+| Dec 27 · 08:10:01 | [L03 · OpenAI · BSD](https://github.com/openai/math/pull/11) | GitHub | **OpenAI merged PR 11.** The merged source includes Three89.valueE for the curve 389a1. The merge dates the source on the main branch. It cannot date discovery or the first Lean run. |
+| Dec 27 · 16:43:27 | [L04 · OpenAI · BSD](https://math.mit.edu/~drew/full-bsd/record/build-b/timeline.txt) | MIT log | **MIT exported StrongBSD.** The first build produced a StrongBSD solution export for the general theorem. A later build applied two patches. This entry does not certify a separate build of Three89.Exact. |
+| Dec 27 · 22:33:12.919 | [L05 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **OKHAM searched for a proof of RH.** The search exhausted 1,295 attempts. The Riemann hypothesis remained open in this run. |
+| Dec 28 · 04:07:37 | [L06 · GL(n)](https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt) | MIT log | **MIT counted the GL(n) sources.** The machine counted 129,496 Lean source files. Sutherland reports five deletions before the second pass, all concerning documentation or diagnostics. He identifies the resulting sources with the GitHub commit. |
+| Dec 28 · 04:10:23 | [L07 · GL(n)](https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt) | MIT log | **First gln build began.** The isolation checks had already run. The first pass included the Hankel recurrence module. |
+| Dec 28 · 04:38:40.451 | [L08 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **OKHAM checked the pendulum at ¼.** The search used 24 lanes. Lean verified Metamaticas.QuarterControl. This tested one case, leaving both RH and BSD open in this investigation. |
+| Dec 28 · 05:14:41.059 | [L09 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **The broader RH search remained open.** The composed run exhausted 652 attempts. |
+| Dec 28 · 13:34:46 | [L10 · GL(n)](https://math.mit.edu/~drew/gln/record/build-gln3/build.log) | MIT log | **Upper bound for the Hankel module.** The first pass ended with errors elsewhere. Line 361689 already lists HankelRecurrences as Built. The second pass lists the same module as Replayed at line 348633. Neither line gives a completion time for the module. |
+| Dec 28 · 15:31:01.097 | [L11 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/chronology.md) | OKHAM report | **The BSD session began.** The question concerned a pendulum approach to Birch and Swinnerton-Dyer. MIT had recorded its GL(n) source inventory about 11 hours and 23 minutes earlier. |
+| Dec 28 · 16:01:11 | [L12 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/chronology.md) | OKHAM report | **The session received OpenAI source files.** By 16:04:00 Madrid time, tools had returned at least 22 complete Lean files, including Interpolation.Calibration. The inventory excludes Three89.Exact and Three89.Calibration. The session contains no recorded local build of the final identity. |
+| Dec 28 · 17:19:34.681 | [L13 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#the-hankel-system) | OKHAM report | **An agent proposed a Hankel filter.** The proposal on successive differences named the Shanks transformation. The main session wrote the linear system 58 seconds later. |
+| Dec 28 · 18:17:33 | [L14 · GL(n)](https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt) | MIT log | **Second GL(n) build finished.** MIT recorded exit code 0, zero errors and 942 panic diagnostics. Its report explains the diagnostics and the five lines deleted before this pass. |
+| Dec 28 · 19:14:22 | [L15 · OpenAI · BSD](https://math.mit.edu/~drew/full-bsd/record/build-e/timeline.txt) | MIT log | **MIT applied the two StrongBSD patches.** The build log identifies both patches by name and digest. The new build started five minutes later. |
+| Dec 28 · 19:49:57 | [L16 · GL(n)](https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt) | MIT log | **MIT exported Results.All.** The export of the gln solution completed before any of the three chat errors. Other checks continued later. |
+| Dec 28 · 19:59:03 | [L17 · OKHAM · BSD](https://doi.org/10.5281/zenodo.25726753) | Zenodo | **Gaussian reconstruction record created.** The Zenodo creation field dates the record. Equation (15) contains the Hankel system. Equation (16) gives the filtered value. |
+| Dec 28 · 20:13:43 | [L18 · OpenAI · BSD](https://math.mit.edu/~drew/full-bsd/record/build-e/timeline.txt) | MIT log | **MIT exported the patched StrongBSD solution.** This second export completed about 17 minutes before the first chat error. The first export had been made the previous day. |
+| Dec 28 · 20:27:34 | [L19 · OKHAM · BSD](https://doi.org/10.5281/zenodo.25727719) | Zenodo | **The 389a1 record was created.** Second Zenodo creation timestamp. The independent real regulator identity remained open in the OKHAM investigation. |
+| Dec 28 · 20:29:18 | [L20 · GL(n)](https://math.mit.edu/~drew/gln/record/check-gln/timeline.txt) | MIT log | **One GL(n) comparator finished.** Results-con-leche-compare exited with code 0. Other checks had different outcomes and completion times. This event preceded the first chat warning by about 103 seconds. |
+| Dec 28 · 20:31:00.788 | [L21 · Chat errors](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/checks/session-events.csv) | OKHAM report | **First invalid_prompt.** Turn 22 concerned the degree-97 coefficient and a proposed Selmer control. The turn ended without a final answer. |
+| Dec 28 · 20:40:27 | [L22 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/chronology.md) | OKHAM report | **The chat returned another answer.** A separate user interruption preceded this reply. The answer reported recovery of the normalized coefficient and left the real regulator comparison open. |
+| Dec 28 · 20:50:02.963 | [L23 · Chat errors](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/chronology.md) | OKHAM report | **Second invalid_prompt.** Turn 25 investigated whether the levels 971 and 1553 and a determinant comparison modulo 97 could establish the real regulator identity. |
+| Dec 28 · 21:43:44 | [L24 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/checks/session-events.csv) | OKHAM report | **The note was saved on retry.** The same 3,773-byte payload was written successfully. A later file name error was a separate event. |
+| Dec 28 · 21:44:46.950 | [L25 · Chat errors](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/chronology.md) | OKHAM report | **Third invalid_prompt.** Turn 26 resumed work on the mixed term, Hecke relations and Euler factors. None of the three errors identifies the internal trigger. |
+| Dec 29 · 00:24:40.417 | [L26 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **Lean checked a four-theorem chain.** An experimental OKHAM search composed a pendulum argument with two external analytic theorems. A second Lean process checked the term for RiemannHypothesis. Both external results remained dependencies. |
+| Dec 29 · 01:00:00 | [L27 · GL(n)](https://github.com/constantterm/gln/commit/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474) | GitHub | **Root commit timestamp.** Author and committer fields both show midnight UTC. These fields alone cannot establish when the repository became public. |
+| Dec 29 · 05:36:50.163 | [L28 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **Records module checked.** The notebook work involved three overlapping agent sessions. Each time here records a separate Lean output. The logs do not establish simultaneous CPU execution. |
+| Dec 29 · 05:37:29.449 | [L29 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **Algebra checked.** The agent collected Lean axiom reports for the algebra module. |
+| Dec 29 · 05:37:36.251 | [L30 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **Calculus checked.** The calculus session returned axiom reports following an earlier correction. |
+| Dec 29 · 07:10:22 | [L31 · GL(n)](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#github-visibility) | GitHub | **GitHub recorded public visibility.** The repository creation time and PublicEvent 25269611798 agree to the second. The latter records visibility. Neither field dates the original research. The public event feed rolls over. |
+| Dec 30 · 04:47:58.654 | [L32 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean) | OKHAM report | **Memory connector test.** The MCP tools for Kernel inference and Lean checking were tested after the earlier native and experimental integrations. |
 
 ### December 31 · Replaying the November code
 

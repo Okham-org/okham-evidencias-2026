@@ -1,6 +1,6 @@
 # What Lean code was available during the OKHAM BSD session?
 
-[Overview](README.md) · [The mathematics of 389a1](conductor-389.md) · [Reproduction guide](verification.md)
+[Overview](README.md) · [MIT builds and the GL(n) release](lean-timeline.md) · [Interactive timeline](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [The mathematics of 389a1](conductor-389.md) · [Reproduction guide](verification.md)
 
 **Session of 28 December 2026 · Prepared on 30 December · Madrid time (CET, UTC+1)**
 
