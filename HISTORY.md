@@ -2,7 +2,11 @@
 
 On December 12, 2026, OKHAM tested how overlapping views of a 24-cell could share one value per point. This archive compares the recorded behavior of those views with the mathematics of shared indices in OpenAI's *Arithmetic Tensor Geometry* (ATG). [English X thread](timeline/okham-atg-x-thread-en.txt) · [Full chronology](#chronology)
 
+[Archive home](README.md) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
+
 ## December 12 timestamps
+
+**Two different PDF times matter here.** The [p-adic Schanuel manuscript](timeline/schanuel/) records **03:19:56 CET**. It already cites the ATG paper. The separate **ATG PDF** records **08:36:29 CET**. The first is the reference for the earlier memory queries. The second is the reference for the shared-view report below.
 
 Both intervals start at the last modification of OKHAM's shared-view report. The ATG PDF records a creation time **2 hours and 1 minute** later. OpenAI merged the paper into `main` **11 hours and 53 minutes** after the report. The [X thread](timeline/okham-atg-x-thread-en.txt) rounds these intervals to the minute. The table retains the seconds.
 
@@ -31,11 +35,13 @@ Ten PDFs record December 12 in their metadata. Seven share the same pdfTeX versi
 | [Schanuels conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) | [2026-12-09](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/build/main.tex#L62) | 2026-12-11 | `D:20261212073632Z` | `D:20261212073632Z` | 2026-12-12 08:36:32 |
 | [The Mumford Tate conjecture for abelian varieties](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf) | [2026-12-09](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/build/main.tex#L51) | 2026-12-11 | `D:20261212073631Z` | `D:20261212073631Z` | 2026-12-12 08:36:31 |
 | [The conjectures of Leopoldt and Gross Kuzmin](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf) | [2026-12-08](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/build/main.tex#L23) | 2026-12-11 | `D:20261212073631Z` | `D:20261212073631Z` | 2026-12-12 08:36:31 |
-| [The p adic Schanuel conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf) | [Empty date field](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/build/main.tex#L164) | 2026-12-11 | `D:20261212021956Z` | `D:20261212021956Z` | 2026-12-12 03:19:56 |
+| [The p-adic Schanuel conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf) | [2026-12-09](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/build/main.tex#L164-L181) | 2026-12-11 | `D:20261212021956Z` | `D:20261212021956Z` | 2026-12-12 03:19:56 |
 | [Effective Zilber Pink for mixed Shimura varieties](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf) | [2026-12-11](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L154) | 2026-12-11 | `D:20261212062132-08'00'` | `D:20261212062132-08'00'` | 2026-12-12 15:21:32 |
 | [The abc conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | [2026-12-11](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L51) | 2026-12-11 | `Absent` | `Absent` | Absent |
 | [The extended Riemann hypothesis for Dedekind zeta functions](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) | [Empty date field](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex) | 2026-12-11 | `D:20261212062134-08'00'` | `D:20261212062134-08'00'` | 2026-12-12 15:21:34 |
 | [Vojtas conjecture and strong Bombieri Lang](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) | [2026-12-11](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex#L125) | 2026-12-11 | `Absent` | `Absent` | Absent |
+
+**Correction.** In the [earlier table](https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/HISTORY.md#L34), the p-adic Schanuel row overlooked the printed `\editiondate` because the ordinary `\date{}` field was empty. The title page reads **December 9**. The [full audit](timeline/schanuel/#three-dates-for-one-preprint) explains why the aggregate count of eight cover differences is unchanged.
 
 ## What OKHAM tested
 
@@ -83,7 +89,7 @@ All dates are in 2026. Times in this chronology use CET (UTC+1). The early OKHAM
 
 | Date | Who | Work and evidence |
 |---|---|---|
-| Nov 24 | **OpenAI** | OpenAI publishes its paper on Euclidean tensor geometry, including the geometric cost of a shared index. [Paper, §1](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=1) · [Official release history](https://github.com/openai/math/blob/main/history.md) |
+| Nov 24–25 | **OpenAI** | The November 24 edition of the Euclidean tensor paper includes the geometric cost of a shared index. [PR #6](https://github.com/openai/math/pull/6) merged on November 25 at 01:18:48 CET. [Paper, §1](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=1) · [Official release history](https://github.com/openai/math/blob/main/history.md) |
 | Dec 1 | **OKHAM** | OKHAM runs a state machine that queries native memory and a SPARQL source. A policy decides whether to continue, ask for more evidence, or stop. Thirteen runs of the final version were archived. |
 | Dec 2–3 | **OKHAM** | OKHAM documents how contracts and remote operations extend the workflow, alongside private Linux pilots and a technical reference. The date of the earliest spatial work in this interval remains open. |
 
@@ -104,13 +110,18 @@ The sequence documents an engineering progression from retrieving the records af
 
 | Time | Who | Work | Evidence |
 |---|---|---|---|
-| 02:49 | **OKHAM** | OKHAM compares the phase 1–2 memory indexes in Go and Python on identical synthetic records, including intersection and update workloads. | [Original phase 1–2 runs](evidence/december-12/memory-phase-1-2-results.json) |
-| 03:23 | **OKHAM** | OKHAM benchmarks adaptive bitmap postings over 65,536 positions against a copy of the earlier Go index. The archived results identify both source versions by checksum. | [Bitmap results](evidence/december-12/memory-bitmap-results.json) |
+| 02:45:44 | **OKHAM** | A source-writing request contains a filter over a shared record ID, with an exclusion for superseded entries. | [Session chronology](timeline/schanuel/#the-overnight-record) |
+| 02:49:08 | **OKHAM** | OKHAM compares the phase 1–2 memory indexes in Go and Python on identical synthetic records, including intersection and update workloads. | [Original phase 1–2 runs](evidence/december-12/memory-phase-1-2-results.json) |
+| 02:49:36–03:12:14 | **OKHAM** | A side conversation proposes a memory cube. The discussion moves to aligned binary arrays and directional projections. | [Proposals and examples](timeline/schanuel/#the-overnight-record) |
+| 03:19:54.940 | **OKHAM** | A request lists bitmap operations to register. | [Session chronology](timeline/schanuel/#the-overnight-record) |
+| **03:19:56** | **OpenAI** | Both PDF date fields of the p-adic Schanuel paper show this second. The local and PDF clocks have no verified synchronization. | [Three dates for one preprint](timeline/schanuel/#three-dates-for-one-preprint) |
+| 03:19:57.662 | **OKHAM** | The registration response appears in the session. | [Event data](timeline/schanuel/events.csv) |
+| 03:23:53 | **OKHAM** | OKHAM benchmarks adaptive bitmap postings over 65,536 positions against a copy of the earlier Go index. The archived results identify both source versions by checksum. | [Bitmap results](evidence/december-12/memory-bitmap-results.json) |
 | 03:46 | **OKHAM** | OKHAM tests bitmap composition using the same input sets for each approach. | [Results](evidence/december-12/memory-chain-results.json) |
 | 03:57 | **OKHAM** | OKHAM tests incremental updates after edits. Counts and output words were checked against full recomputation. | [Results](evidence/december-12/memory-delta-results.json) |
 | 04:08 | **OKHAM** | OKHAM runs a state machine that selects confirmed, uncancelled bookings from 65,536 synthetic records. | [Results](evidence/december-12/bitmapflow-results.json) |
 | 04:19 | **OKHAM** | OKHAM projects bookings to rooms and rooms to buildings using typed relations. Eight selected rooms reached four buildings. The reverse projection reached 32 rooms, including 24 without a matching booking in the original selection. | [Results](evidence/december-12/pattern-results.json) |
-| 04:31 | **OKHAM** | OKHAM tests masked projections, composition, and incremental updates over a 64 × 64 × 64 Boolean cube. | [Results](evidence/december-12/cube-results.json) |
+| 04:31:49 | **OKHAM** | OKHAM tests masked projections, composition, and incremental updates over a 64 × 64 × 64 Boolean cube. | [Results](evidence/december-12/cube-results.json) |
 | 04:48 | **OKHAM** | OKHAM tests reconstruction under constraints, keeping known positions separate from their stored values. | [Results](evidence/december-12/reconstruct-results.json) |
 | 05:04 | **OKHAM** | OKHAM tests hypotheses, parity, and parallel propagation on partially observed cubes. | [Results](evidence/december-12/reconstruct-hypotheses.json) |
 | 05:19 | **OKHAM** | OKHAM evaluates a spatial rule that combines 16 sources over 262,144 coordinates. It uses OR within each group, AND across groups, and selective refinement of regions. | [Results](evidence/december-12/hypercube-results.json) |

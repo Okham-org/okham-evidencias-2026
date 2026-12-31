@@ -1,0 +1,23 @@
+madrid_iso,utc_iso,record_type,observation,public_reference
+2026-11-25T01:18:48+01:00,2026-11-25T00:18:48Z,GitHub merge,PR #6 merges the November 24 edition containing the shared-index construction.,https://github.com/openai/math/pull/6
+2026-12-12T02:31:48.369+01:00,2026-12-12T01:31:48.369Z,OKHAM file time,"The local search module contains intersect_postings, which intersects lists of record IDs.",
+2026-12-12T02:45:44.842+01:00,2026-12-12T01:45:44.842Z,OKHAM source request,The request contains direct_intersection with four tests on a common ID and an exclusion for superseded records.,
+2026-12-12T02:49:08.882+01:00,2026-12-12T01:49:08.882Z,OKHAM file time,The saved phase 1–2 report contains the Python and Go page counts and digests.,https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/memory-phase-1-2-results.json
+2026-12-12T02:49:36.631+01:00,2026-12-12T01:49:36.631Z,OKHAM user proposal,The user proposes a memory cube for inspecting many states together in a side conversation.,
+2026-12-12T02:50:21.976+01:00,2026-12-12T01:50:21.976Z,OKHAM assistant example,The assistant illustrates three aligned binary arrays combined by pointwise AND.,
+2026-12-12T02:50:41.944+01:00,2026-12-12T01:50:41.944Z,OKHAM user proposal,The user proposes representing a concept by a pattern and combining patterns by superposition.,
+2026-12-12T02:53:55+01:00,2026-12-12T01:53:55Z,OKHAM session,The side discussion enters the main session.,
+2026-12-12T03:09:47+01:00,2026-12-12T02:09:47Z,OKHAM user proposal,The user suggests that projecting two premises in different directions might reveal different relations.,
+2026-12-12T03:12:14+01:00,2026-12-12T02:12:14Z,OKHAM user proposal,"The user describes a question as a projection direction, reasoning as a transformation and the answer as a pattern.",
+2026-12-12T03:14:51+01:00,2026-12-12T02:14:51Z,OKHAM assistant report,The assistant reports recording the projection proposal in the phase 2.5 plan.,
+2026-12-12T03:17:41+01:00,2026-12-12T02:17:41Z,OKHAM user request,The user asks to add an OWL experiment to the plan and start adaptive bitmaps.,
+2026-12-12T03:19:54.940+01:00,2026-12-12T02:19:54.940Z,OKHAM operation request,A registration request lists commonBlocks and appendIntersection among the proposed operations.,
+2026-12-12T03:19:56+01:00,2026-12-12T02:19:56Z,OpenAI PDF metadata,The p-adic Schanuel PDF records the same second in CreationDate and ModDate.,https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf
+2026-12-12T03:19:57.662+01:00,2026-12-12T02:19:57.662Z,OKHAM operation response,The response to the registration request appears in the session record.,
+2026-12-12T03:23:53+01:00,2026-12-12T02:23:53Z,OKHAM file time,The adaptive bitmap benchmark report contains results.,https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/memory-bitmap-results.json
+2026-12-12T04:31:49+01:00,2026-12-12T03:31:49Z,OKHAM file time,The separate 64 × 64 × 64 Boolean relation-cube report contains results.,https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/cube-results.json
+2026-12-12T06:35:26+01:00,2026-12-12T05:35:26Z,OKHAM file time,The shared-view report tests overlapping views of a 24-cell with a common point ID.,https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/shared-views-0635.json
+2026-12-12T08:36:29+01:00,2026-12-12T07:36:29Z,OpenAI PDF metadata,The Arithmetic Tensor Geometry PDF records its creation time.,https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf
+2026-12-12T17:59:06+01:00,2026-12-12T16:59:06Z,Git author date,The source commit of PR #8 includes both manuscripts.,https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c
+2026-12-12T18:24:12+01:00,2026-12-12T17:24:12Z,GitHub PR opened,PR #8 opens with twelve manuscripts.,https://github.com/openai/math/pull/8
+2026-12-12T18:28:30+01:00,2026-12-12T17:28:30Z,GitHub merge,PR #8 merges into main.,https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1
