@@ -1,8 +1,12 @@
 # OKHAM experiments and OpenAI publications
 
-On December 12, 2026, OKHAM tested how overlapping views of a 24-cell could share one value per point. This archive compares the recorded behavior of those views with the mathematics of shared indices in OpenAI's *Arithmetic Tensor Geometry* (ATG). [English X thread](timeline/okham-atg-x-thread-en.txt) · [Full chronology](#chronology)
+The chronology begins with an indexed lookup on November 10, 2026. On December 12, OKHAM tested how overlapping views of a 24-cell could share one value per point. This archive compares these operations with OpenAI's November Euclidean tensor paper and December *Arithmetic Tensor Geometry* (ATG) preprint. [English X thread](timeline/okham-atg-x-thread-en.txt) · [Full chronology](#chronology)
 
-[Archive home](README.md) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
+[Archive home](README.md) · [November evidence](timeline/november/) · [All 76 entries](docs/okham-timeline.csv) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
+
+## From the November code to the December tests
+
+On December 31 a retrospective check ran the November 11 local version and the November 22 private Git version against the December 12 inputs. Each produced the expected initial answers in **291 cases**, then reproduced **three complete query streams**. The [November report](timeline/november/) distinguishes the original dates from this later test and documents two exclusion controls. [Jump to November 10](#chronology) · [Check the recorded output](timeline/november/recorded-output.txt)
 
 ## December 12 timestamps
 
@@ -87,9 +91,25 @@ All dates are in 2026. Times in this chronology use CET (UTC+1). The early OKHAM
 
 ### Before the spatial experiments
 
-| Date | Who | Work and evidence |
+[November report and methods](timeline/november/) · [Evidence guide](timeline/november/#what-the-dates-establish) · [November events and public timestamps](timeline/november/events.csv) · [Interactive timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline)
+
+The November OKHAM entries summarize local observations by date. Public GitHub and PDF times are shown separately. The full [combined CSV](docs/okham-timeline.csv) preserves date-only entries and ranges without inventing a time of day.
+
+| Date and time in Madrid | Source | Work and evidence |
 |---|---|---|
-| Nov 24–25 | **OpenAI** | The November 24 edition of the Euclidean tensor paper includes the geometric cost of a shared index. [PR #6](https://github.com/openai/math/pull/6) merged on November 25 at 01:18:48 CET. [Paper, §1](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=1) · [Official release history](https://github.com/openai/math/blob/main/history.md) |
+| **Nov 10** | OKHAM local file | An early search intersects kind, state and tag sets on a record ID and excludes superseded records by default. [S10, Q10, T10](timeline/november/#november-1018--which-records-belong-together) |
+| Nov 10 | OKHAM service report and test code | An installed-service report records two text searches, an exact lookup and an all-terms control. A later test definition covers component changes and reopening. |
+| **Nov 11** | OKHAM local file | The search method supports all filters used in the later example. Its text matches the method in the November 22 commit. The whole files differ. [Method comparison](timeline/november/#november-1018--which-records-belong-together) |
+| Nov 18 | OKHAM Docs pilot | The catalogue distinguishes sources with similar edition data. The isolated check covers 14 entries and 28 blobs. |
+| Nov 22 | OKHAM plan memory | Four completed runs of the same question produce 48. A stricter rule then declines to store two correct but unnecessarily long plans. [Plans and controls](timeline/november/#november-22--what-could-be-reused) |
+| Nov 22 | OKHAM sample report | No confirmed answer was delivered in the 20-problem control. Nine cases were rejected, eight unconfirmed and three failed technically. |
+| Nov 22 | OKHAM identity work | The team distinguishes projects, tasks, agents and execution attempts. Tests cover identity and revision changes. A full cross-client check remains open. |
+| **Nov 22** | Private repository and Git history | The repository is created. The implementation appears in a commit and the local tracking log on the same day. |
+| Nov 22 | OKHAM discussion and packaging | The session names OKHAM Memory in a discussion of documentation. The Linux pilot package carries the same search module as the private commit. |
+| Nov 23 | Local records | A separate least-squares visualization and two service shutdowns provide context only. No November 24 OKHAM development event was identified in the sources reviewed. |
+| Nov 24 · 02:30:38 | OpenAI, GitHub | [PR #5](https://github.com/openai/math/pull/5) merges a paper discussing shared bits and wire costs. |
+| **Nov 24 · 22:31:06** | OpenAI, PDF metadata | [Euclidean geometry in the asymptotic spectrum of tensors](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) records this time in both PDF fields. The [paper's geometric price](timeline/november/#where-the-mathematical-comparison-stops) adds a condition beyond equality of IDs. |
+| Nov 25 · 01:04–01:18 | OpenAI, GitHub | The [source commit](https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f) carries 01:04:41. [PR #6](https://github.com/openai/math/pull/6) opens at 01:17:44 and merges at 01:18:48. |
 | Dec 1 | **OKHAM** | OKHAM runs a state machine that queries native memory and a SPARQL source. A policy decides whether to continue, ask for more evidence, or stop. Thirteen runs of the final version were archived. |
 | Dec 2–3 | **OKHAM** | OKHAM documents how contracts and remote operations extend the workflow, alongside private Linux pilots and a technical reference. The date of the earliest spatial work in this interval remains open. |
 
@@ -157,3 +177,7 @@ The transition to spatial rules has three documented steps: typed projections be
 | Dec 21 | **OKHAM** | OKHAM compares spatial views, the congruence identity, and cache behavior. OKHAM also runs two test programs on an experimental 8-bit CPU. |
 | Dec 21 | **OpenAI** | OpenAI presents GPT-Ada with demonstrations in robot control, GPU optimization, and RISC-V RTL design. [Announcement](https://openai.com/index/voyager/) |
 | Dec 27 | **OKHAM** | OKHAM boots Linux in Verilator with an experimental RV64IMAC core. The experiment synthesizes the decoder and branch logic. |
+
+### December 31 · Replaying the November code
+
+The [snapshot runner](timeline/november/run_snapshot.py) used the December fixture and two historical search implementations. The [November 11](timeline/november/initial-11.csv) and [November 22](timeline/november/initial-22.csv) tables each contain 291 synthetic observations. Both versions matched the three streams of 7,261 pages and the two exclusion controls. The 18 comparisons per version reuse the same nine Python/Go pairs. [Public verification and limitations](timeline/november/#reproduction)

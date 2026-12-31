@@ -1,16 +1,29 @@
-# OKHAM experiments and OpenAI preprints · December 2026
+# OKHAM experiments and OpenAI preprints · November–December 2026
 
-This archive compares OKHAM’s experiments on memory, shared indices and spatial projections with OpenAI’s work on arithmetic tensor geometry. It links the original results, the mathematical comparison and a timeline of the manuscripts and their publication.
+How early did OKHAM use a shared record ID? The first local file found so far is dated **November 10**. The November 11 and 22 versions of the search method later reproduced the output of the December 12 benchmark. This archive places the experiments alongside OpenAI’s November work on Euclidean tensor geometry and its December preprints.
 
-[Read the timeline](HISTORY.md#chronology) · [Explore 795 manuscripts](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline date audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
+[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](HISTORY.md#chronology) · [Download all 76 entries](docs/okham-timeline.csv) · [Explore 795 manuscripts](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline date audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
 
 ## Start with a question
 
 | Question | Where to look |
 |---|---|
+| What was already in place before November 24? | [November evidence and chronology](timeline/november/) · [Evidence guide](timeline/november/#what-the-dates-establish) |
+| Could the earlier implementations answer the later queries? | [Retrospective checks](timeline/november/#december-31--retrospective-tests) · [November 11 results](timeline/november/initial-11.csv) · [November 22 results](timeline/november/initial-22.csv) |
 | What had OKHAM recorded by 03:19:56 on December 12? | [The p-adic Schanuel timeline](timeline/schanuel/) separates working queries, proposals, file times and publication. [22 events in Madrid time and UTC](timeline/schanuel/events.csv) |
 | What matches mathematically? | [One operation in two mathematical languages](timeline/schanuel/#one-operation-in-two-mathematical-languages) shows how a shared record ID becomes a diagonal tensor. [The broader ATG comparison](HISTORY.md#mathematical-correspondences) covers the 24-cell experiments. |
 | Why does a paper show December 9, 11 and 12? | [The 12 manuscripts](HISTORY.md#december-12-release--latex-dates-and-pdf-metadata) distinguish printed dates, editions and PDF metadata. [Download the table](docs/11_december_12_latex_pdf_dates.csv) |
+
+## November 10–25 at a glance
+
+| Madrid date | Record | What it shows |
+|---|---|---|
+| Nov 10–11 | Local code and a service report | The filters select the same record across several indexes. The November 11 search method also accepts a component. |
+| Nov 18 | Docs pilot | Documents with similar names retain separate source identities. |
+| Nov 22 | Verification records, private Git history and pilot package | Tests distinguish project, task, agent and execution identity. The search code appears in both a commit and an installable package. |
+| Nov 24–25 | OpenAI manuscript and [PR #6](https://github.com/openai/math/pull/6) | The Euclidean tensor PDF records November 24 at 22:31:06 CET. Its merge followed on November 25 at 01:18:48 CET. |
+
+**The mathematical overlap is a shared index.** One record must satisfy all filters. A diagonal tensor expresses this condition. The [geometric cost law](timeline/november/#where-the-mathematical-comparison-stops) requires additional structure. These records establish neither access nor influence.
 
 ## December 12 at a glance
 
@@ -31,12 +44,14 @@ Times above are shown to the second. The [detailed timeline](timeline/schanuel/#
 
 ## Check the evidence
 
-The query replay matches **18 of 18** archived page counts and digests for three distinct data sizes. The [worked example](timeline/schanuel/#a-concrete-check) shows why a query over 1,000 records keeps exactly IDs 673 and 1.
+On December 31, each November implementation passed **291 initial queries** and matched **18 of 18** archived page counts and digests across three distinct streams. The public verifier checks the disclosed rows and reconstructs the streams. Running a historical implementation also requires its private source files. The [worked example](timeline/schanuel/#a-concrete-check) shows why a query over 1,000 records keeps exactly IDs 673 and 1.
 
 Run these commands from a checkout of this repository with Python 3.14 and the standard library.
 
 ```sh
 sha256sum -c evidence/SHA256SUMS
+sha256sum -c timeline/november/SHA256SUMS
+python3 -B timeline/november/verify.py
 sha256sum -c timeline/schanuel/SHA256SUMS
 python3 -B timeline/schanuel/replay.py
 python3 -B verify-e42.py

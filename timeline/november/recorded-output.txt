@@ -1,0 +1,14 @@
+November 11 | retrospective replay
+1000 rows | room 1 hits 2 | 7261 pages | e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33 | matches 6 / 6
+Control validity superseded leaves [1]
+Control kind context leaves [1]
+10000 rows | room 1 hits 14 | 7261 pages | 927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd | matches 6 / 6
+50000 rows | room 1 hits 70 | 7261 pages | 02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab | matches 6 / 6
+PASS 291 initial room checks and three complete page streams
+November 22 | retrospective replay
+1000 rows | room 1 hits 2 | 7261 pages | e633bd65007f8f432f52e029aef1fd8cda8be6779ed59bc8e41dba9a16ca8a33 | matches 6 / 6
+Control validity superseded leaves [1]
+Control kind context leaves [1]
+10000 rows | room 1 hits 14 | 7261 pages | 927335e06ade324068b3be532cc7162766fb4ca5fdb3312540a37e571a3d10cd | matches 6 / 6
+50000 rows | room 1 hits 70 | 7261 pages | 02ca6fe6338135ef6c80198db6aaa72a35d71cd9c5ce808568f604f34d151cab | matches 6 / 6
+PASS 291 initial room checks and three complete page streams

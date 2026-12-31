@@ -31,6 +31,8 @@ This review concerns [*The p-adic Schanuel conjecture*](https://github.com/opena
 
 ## The overnight record
 
+**Earlier implementation evidence.** The [November review](../november/) traces shared-ID filtering to a local file dated November 10. Two November versions reproduced the later query output in a December 31 test. The December 12 file time below dates a benchmark report. It gives no date for the first use of the operation. [Combined chronology](../../docs/okham-timeline.csv)
+
 Overnight on December 11–12, OKHAM moved from symbol indexes and inverse links to candidate rules and ordered views. By 01:54 on December 12 a prototype had matched 2,000 synthetic pages after changes to the records. The [broader history](../../HISTORY.md#chronology) describes those tests.
 
 **Reading the times.** Every row below is on December 12. Local session entries are paraphrases from the main session and a related conversation. File times refer to last modification on the original machine. Links on those rows verify archived content. A Git checkout does not preserve the original modification time. The transcripts and the private runtime are outside this release. The [CSV](events.csv) also includes the November merge. A blank reference identifies a local observation without a public source file.

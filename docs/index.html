@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manuscript dates and Lean source history · openai/math</title>
+<title>OKHAM timeline, manuscript dates and Lean history</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#142e39;background:#f5f6f2;font:15px/1.53 system-ui,sans-serif}
 main{width:min(1460px,94%);margin:26px auto 42px}a{color:#006966;text-underline-offset:3px}a:hover{color:#a63a10}
@@ -15,12 +15,179 @@ table{width:100%;border-spacing:0;font-size:14px;line-height:1.45;text-align:lef
 sub{vertical-align:baseline;font-size:12px}strong{font-weight:660}.diff{color:#994411;background:#fff0df;border-radius:3px;padding:2px 6px;font-weight:640}
 dt{font-weight:650;margin:10px 0 1px}dd{margin:0 0 4px;max-width:100ch}details{margin-top:20px;border-top:1px solid #c3d1cb;padding-top:16px}summary{cursor:pointer;font-weight:650}
 footer{display:flex;align-items:center;gap:10px;justify-content:flex-end;margin-top:12px;font-size:14px}#pg{margin-right:auto}.r{font-variant-numeric:tabular-nums}#exp{border:1px solid #006966;color:#006966}code{font:13px ui-monospace,monospace} @media(max-width:680px){main{margin:16px auto}nav button{flex:1;padding:8px;font-size:14px}select,input{width:100%}td,th{padding:8px 9px}#bar{gap:7px}td:first-child{min-width:180px}}
+
+#okham-timeline{padding:1.35rem 0 0;scroll-margin-top:12px}
+#okham-timeline h2{font:500 clamp(23px,3vw,34px)/1.18 Georgia,serif;margin:8px 0}
+#okham-timeline details{padding-top:12px;margin:12px 0}
+.novsummary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.novsummary div{border-top:3px solid #19766d;background:#e8f1ec;padding:12px 14px;font-size:14px}
+.novsummary div:nth-child(3){border-color:#a56536;background:#fbefe0}
+.novsummary strong{font-variant-numeric:tabular-nums;color:#27595b;font-size:13px}
+.novsummary span{display:block;font:500 21px/1.3 Georgia,serif;margin:4px 0}
+#novfilter{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0}
+#novfilter label{display:flex;align-items:center;gap:8px;flex:1}
+#novfilter button[aria-pressed=true]{color:white;background:#143f45}
+#nov-total{font-weight:600;min-width:80px;text-align:right}
+#nov-scroll{max-height:46vh;min-height:110px}
+#nov-rows td:first-child{width:142px;white-space:nowrap}#nov-rows td:nth-child(2){width:190px}
+#nov-empty{padding:12px}#nov-rows a{font-weight:550}
+@media(max-width:850px){.novsummary{grid-template-columns:1fr 1fr}#nov-scroll table{min-width:650px}}
+@media(max-width:540px){.novsummary{grid-template-columns:1fr;gap:6px}.novsummary div{padding:9px 11px}.novsummary span{display:inline;margin:0 6px;font-size:17px}#novfilter button{padding:8px 9px;font-size:14px}#novfilter input{min-width:100px}#novfilter label{min-width:170px}}
+
+#nov-rows td:first-child{min-width:132px}
+#nov-rows td:nth-child(2),#nov-rows td:nth-child(3),#schanuel-timeline td:last-child{white-space:normal;overflow-wrap:anywhere}
+#nov-rows td:nth-child(2){min-width:132px}
+#nov-rows td small{margin-top:0}
+#nov-rows td br{display:none}
+#nov-rows td:first-child small{margin-top:1px}
+#schanuel-timeline td:first-child{min-width:134px}
+#schanuel-timeline td:last-child{min-width:270px}
+@media(max-width:680px){
+.novsummary span{display:inline;margin:0 6px;font-size:17px}
+.novsummary span:after{content:"";display:block;margin-bottom:3px}
+#nov-scroll table,#nov-scroll tbody{display:block;min-width:0;width:100%}
+#nov-scroll thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+#nov-rows tr:not([hidden]){display:grid;grid-template-columns:44% 56%;padding:10px 12px;border-bottom:1px solid #dfe6e3}
+#nov-rows tr td:nth-child(n){display:block;min-width:0;max-width:none;width:auto;border:0;padding:2px;white-space:normal}
+#nov-rows td:last-child{grid-column:1 / -1;margin-top:3px}
+#nov-rows td:first-child{font-weight:600}
+#nov-rows td small{font-weight:400}
+}
 </style>
 <main>
 <header><div class="k">OpenAI / math　 ·　 2026 repository history　 ·　 <a href="https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15">0364b3e</a></div>
-<h1>Manuscript dates and Lean source history</h1>
+<h1>OKHAM timeline, manuscript dates and Lean history</h1>
 <p>Of 795 manuscripts, 774 show a single cover date. It matches the repository record in 766 cases. All eight mismatches belong to <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md#L5-L12">family 382</a>.</p>
 <small>Cover dates, PDF timestamps and Git history describe different events. Browse the data offline or follow the source links to the versions examined on GitHub.</small></header>
+<section id="okham-timeline" aria-labelledby="archive-title">
+<div class="k">OKHAM &amp; OpenAI · November 10 – December 31, 2026</div>
+<h2 id="archive-title">When did the shared index appear?</h2>
+<p>An OKHAM file dated <strong>November 10</strong> already intersects sets of record IDs. The November 11 and 22 search implementations both reproduced the December benchmark in a later test. The November 24 paper assigns a geometric cost to sharing an index. The earlier search code does not establish that law.</p>
+<div class="novsummary">
+<div><strong>Nov 10–11</strong><span>Record filters</span>Local code selects the same ID across indexes.</div>
+<div><strong>Nov 22</strong><span>Commit and pilot</span>The private commit and Linux package contain identical search modules.</div>
+<div><strong>Nov 24–25</strong><span>PDF and GitHub merge</span>The file records 22:31:06. GitHub records the merge at 01:18:48 the next day.</div>
+<div><strong>Dec 31</strong><span>Retrospective checks</span>291 initial queries and 3 complete streams matched per version.</div>
+</div>
+<p class="novlinks"><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november">Evidence and methods</a> · <a href="okham-timeline.csv" download>Download the 76 entries</a> · <a href="#december-12-pdfs">December PDF dates</a> · <a href="#tabs">Search the date audit</a></p>
+<details id="nov-list" open>
+<summary>Explore all 76 events</summary>
+<p>Times use Madrid time (CET, UTC+1). The CSV includes UTC for timed events. November OKHAM events are summarized by date. Public events include the clock readings where available. Select a record type to open its source or the corresponding report.</p>
+<div id="novfilter" role="group" aria-label="Timeline filters">
+<button data-show="all" aria-pressed="true">All events</button>
+<button data-show="11" aria-pressed="false">November</button>
+<button data-show="12" aria-pressed="false">December</button>
+<label>Find <input type="search" id="nov-search" placeholder="Search events or source IDs" aria-label="Search timeline"></label>
+<output id="nov-total" aria-live="polite">76 events</output></div>
+<div class="scroll" id="nov-scroll" tabindex="0" role="region" aria-label="Timeline events">
+<table><thead><tr><th scope="col">Date · CET</th><th scope="col">Record</th><th scope="col">Observation</th></tr></thead><tbody id="nov-rows">
+<tr data-month="11"><td>Nov 10<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local file</a><br><small>S10</small></td><td>Early code intersects kind, state and tag sets by record ID and excludes superseded entries by default.</td></tr>
+<tr data-month="11"><td>Nov 10<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local report</a><br><small>Q10</small></td><td>Installed plugin and live service. Two searches returned 4 and 3 items, the exact lookup returned one and the all-terms query returned zero.</td></tr>
+<tr data-month="11"><td>Nov 10<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local test source</a><br><small>T10</small></td><td>The test specifies component and type lookup, updates and reopening. Its file time alone cannot demonstrate execution.</td></tr>
+<tr data-month="11"><td>Nov 11<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local file</a><br><small>S11 FUNC</small></td><td>The stored search method supports the December filters. Its source text matches the method in the November 22 commit.</td></tr>
+<tr data-month="11"><td>Nov 18<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local file</a><br><small>C18</small></td><td>The document catalogue distinguishes editions using provenance, origin and project identity.</td></tr>
+<tr data-month="11"><td>Nov 18<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local report</a><br><small>D18</small></td><td>A pilot checks 14 catalogue entries and 28 blobs on an isolated copy and reopens a prior citation.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Session request</a></td><td>Check stored plans against current permissions before generating a plan. Recheck the answer in either case.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local report</a><br><small>R22 V22</small></td><td>Four completed traces on the same eight-by-six prompt yield 48. Two generated plans and two reused them.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local result</a><br><small>A22 F22</small></td><td>A stricter policy confirms 48 but rejects a plan containing an unrelated divisor sum.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local result</a><br><small>B22 F22</small></td><td>A second plan gives 48 but includes multiplication by one. The stricter policy again declines to store it.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local report</a><br><small>M22 F22</small></td><td>Twenty-problem control. No confirmed answers were delivered. Nine plans were rejected, eight unconfirmed and three runs failed technically.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Session discussion</a></td><td>The discussion distinguishes project, task, agent and execution identity.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Session request</a></td><td>Consolidate these identities across clients and agents.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Verification record</a><br><small>I22 J22</small></td><td>Three AI suites, 11 execution tests and three plugin tests pass. Installed cross-client verification remains open.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Private repository metadata</a></td><td>The private OKHAM Memory repository is created.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Private Git commit</a><br><small>S22 FUNC</small></td><td>The first implementation commit includes the indexed search module later packaged in the Linux pilot.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local Git reflog</a><br><small>S22</small></td><td>A local tracking log also records the implementation commit. This does not establish a public release.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Session discussion</a></td><td>The discussion calls the memory project OKR memory.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Session request</a></td><td>The same thread names OKHAM Memory and asks for documentation generated from project memory.</td></tr>
+<tr data-month="11"><td>Nov 22<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local package</a><br><small>P22 S22</small></td><td>The Linux pilot archive contains the same search module as the implementation commit.</td></tr>
+<tr data-month="11"><td>Nov 23<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local visualization</a><br><small>V23</small></td><td>An independent least-squares lesson shows two sections of an error surface. It supplies no tensor benchmark.</td></tr>
+<tr data-month="11"><td>Nov 23<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Local service logs</a></td><td>Two services record shutdown. This identifies no mathematical activity.</td></tr>
+<tr data-month="11"><td>Nov 24<br><small>02:30:38</small></td><td><a href="https://github.com/openai/math/pull/5">GitHub merge</a></td><td>OpenAI PR #5 includes a discussion of shared bits and wire costs.</td></tr>
+<tr data-month="11"><td>Nov 24<br><small>22:31:06</small></td><td><a href="https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf">PDF metadata</a><br><small>PDF24</small></td><td>The Euclidean tensor manuscript records the same time for creation and modification.</td></tr>
+<tr data-month="11"><td>Nov 25<br><small>01:04:41</small></td><td><a href="https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f">Git author and committer date</a></td><td>The source commit of OpenAI PR #6 includes the manuscript.</td></tr>
+<tr data-month="11"><td>Nov 25<br><small>01:17:44</small></td><td><a href="https://github.com/openai/math/pull/6">GitHub PR opened</a></td><td>OpenAI opens PR #6.</td></tr>
+<tr data-month="11"><td>Nov 25<br><small>01:18:48</small></td><td><a href="https://github.com/openai/math/pull/6">GitHub merge</a></td><td>OpenAI merges the November 24 edition of the Euclidean tensor manuscript.</td></tr>
+<tr data-month="12"><td>Dec 1<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM runs a state machine that queries native memory and a SPARQL source. A policy decides whether to continue, ask for more evidence, or stop. Thirteen runs of the final version were archived.</td></tr>
+<tr data-month="12"><td>Dec 2–03<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM documents how contracts and remote operations extend the workflow, alongside private Linux pilots and a technical reference. The date of the earliest spatial work in this interval remains open.</td></tr>
+<tr data-month="12"><td>Dec 11<br><small>22:36–23:25</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM works on direct symbol and reference indexes, compact JSON projections, inverse links, incremental updates to the project tree, and paginated responses with a context budget. The session reports a median of 11.25 ms before and 0.91 ms after for ten repeated tree lookups on the measured inventory.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>01:00–01:26</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM works on native batch queries, prefix search, incremental index changes, assisted repair of moved references, selective cache invalidation, and declarative indexes over schema and JSON paths.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>01:27–01:50</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests key-based and inverse lookups and evaluates preselecting candidate transitions by state. On a static inventory, indexed candidate lookup preserves the results and reduces median latency from 253.55 µs to 91.05 µs. A temporary state-machine variant matches decisions in 105 synthetic scenarios and checks policy denial. The archived full-flow medians are 117.678 µs and 109.234 µs with simulated operations.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>01:54</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests ordered views of stable record references. The prototype matches all 2,000 synthetic pages checked after insertions, deletions, and updates.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:31:48.369</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM file time</a></td><td>The local search module contains intersect_postings, which intersects lists of record IDs.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:45:44.842</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM source request</a></td><td>The request contains direct_intersection with four tests on a common ID and an exclusion for superseded records.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:49:08.882</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/memory-phase-1-2-results.json">OKHAM file time</a><br><small>DEC</small></td><td>The saved phase 1–2 report contains the Python and Go page counts and digests.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:49:36.631</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM user proposal</a></td><td>The user proposes a memory cube for inspecting many states together in a side conversation.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:50:21.976</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM assistant example</a></td><td>The assistant illustrates three aligned binary arrays combined by pointwise AND.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:50:41.944</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM user proposal</a></td><td>The user proposes representing a concept by a pattern and combining patterns by superposition.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>02:53:55</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM session</a></td><td>The side discussion enters the main session.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:09:47</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM user proposal</a></td><td>The user suggests that projecting two premises in different directions might reveal different relations.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:12:14</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM user proposal</a></td><td>The user describes a question as a projection direction, reasoning as a transformation and the answer as a pattern.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:14:51</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM assistant report</a></td><td>The assistant reports recording the projection proposal in the phase 2.5 plan.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:17:41</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM user request</a></td><td>The user asks to add an OWL experiment to the plan and start adaptive bitmaps.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:19:54.940</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM operation request</a></td><td>A registration request lists commonBlocks and appendIntersection among the proposed operations.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:19:56</small></td><td><a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf">OpenAI PDF metadata</a></td><td>The p-adic Schanuel PDF records the same second in CreationDate and ModDate.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:19:57.662</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel/">OKHAM operation response</a></td><td>The response to the registration request appears in the session record.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:23:53</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/memory-bitmap-results.json">OKHAM file time</a></td><td>The adaptive bitmap benchmark report contains results.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:46</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests bitmap composition using the same input sets for each approach.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>03:57</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests incremental updates after edits. Counts and output words were checked against full recomputation.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>04:08</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM runs a state machine that selects confirmed, uncancelled bookings from 65,536 synthetic records.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>04:19</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM projects bookings to rooms and rooms to buildings using typed relations. Eight selected rooms reached four buildings. The reverse projection reached 32 rooms, including 24 without a matching booking in the original selection.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>04:31:49</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/cube-results.json">OKHAM file time</a></td><td>The separate 64 × 64 × 64 Boolean relation-cube report contains results.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>04:48</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests reconstruction under constraints, keeping known positions separate from their stored values.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>05:04</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests hypotheses, parity, and parallel propagation on partially observed cubes.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>05:19</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM evaluates a spatial rule that combines 16 sources over 262,144 coordinates. It uses OR within each group, AND across groups, and selective refinement of regions.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>05:36</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM uses octahedron faces to select octants for local recomputation. Queries, edits, and face combinations were checked against a scalar reference.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>05:55</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM projects sets through the eight face neighbors of each cell in the 24-cell. The exhaustive test checks every 24-bit input mask on both the polytope and a degree-eight ring.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>06:24</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests selective 24-cell routing over 10,000 synthetic guards using scalar and packed controls.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>06:35:26</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/18b24f2a907ef2df442823094e9f66d01acba53a/evidence/december-12/shared-views-0635.json">OKHAM file time</a></td><td>The shared-view report tests overlapping views of a 24-cell with a common point ID.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>06:43–06:55</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM compares canonical reads, maintained planes, and selective caching, and tests views for counting discrepancies.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>08:36:29</small></td><td><a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf">OpenAI PDF metadata</a></td><td>The Arithmetic Tensor Geometry PDF records its creation time.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>14:27</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests an articulated simulation that responds to walk and run commands. Tests included pushes and eight stable transitions.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>17:59:06</small></td><td><a href="https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c">Git author date</a></td><td>The source commit of PR #8 includes both manuscripts.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>18:24:12</small></td><td><a href="https://github.com/openai/math/pull/8">GitHub PR opened</a></td><td>PR #8 opens with twelve manuscripts.</td></tr>
+<tr data-month="12"><td>Dec 12<br><small>18:28:30</small></td><td><a href="https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1">GitHub merge</a></td><td>PR #8 merges into main.</td></tr>
+<tr data-month="12"><td>Dec 13<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM tests reading with visible bits, a lexicon, and icons. OKHAM compares four spatial reference representations on 6,894 sentences. In E4.2, OKHAM compiles 512 points with multiple references so that different views read the same physical bits.</td></tr>
+<tr data-month="12"><td>Dec 14<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM runs a 3D water simulation with 100,000 points and 32 workers at 51 FPS in the archived test.</td></tr>
+<tr data-month="12"><td>Dec 15<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM integrates 24-cell and octahedral views over shared cubes in the C1.6 profile.</td></tr>
+<tr data-month="12"><td>Dec 16<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM records a numerical reference computation that combines corner values using tensor-product weights. This is the earliest recovered record that explicitly uses tensor terminology for a kernel operation. The Boolean array projections and compositions had already been tested on December 12.</td></tr>
+<tr data-month="12"><td>Dec 17<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM documents a first ring of linked 24-cells alongside experiments with independent execution instances.</td></tr>
+<tr data-month="12"><td>Dec 19–20<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM documents differential propagation in a visual atlas. OKHAM also tests addressing, trajectories, and compression.</td></tr>
+<tr data-month="12"><td>Dec 21<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM compares spatial views, the congruence identity, and cache behavior. OKHAM also runs two test programs on an experimental 8-bit CPU.</td></tr>
+<tr data-month="12"><td>Dec 21<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OpenAI archive</a></td><td>OpenAI presents GPT-Ada with demonstrations in robot control, GPU optimization, and RISC-V RTL design.</td></tr>
+<tr data-month="12"><td>Dec 27<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md#chronology">OKHAM archive</a></td><td>OKHAM boots Linux in Verilator with an experimental RV64IMAC core. The experiment synthesizes the decoder and branch logic.</td></tr>
+<tr data-month="12"><td>Dec 31<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Retrospective check</a><br><small>S11 S22 FUNC BENCH DEC</small></td><td>Each November version matched the 291 initial room checks and all three December streams. The two exclusion controls left ID 1.</td></tr>
+</tbody></table>
+<p id="nov-empty" hidden>No matching events. Clear the search or change the month.</p>
+</div>
+</details></section>
+<script>
+(() => {
+  const panel = document.getElementById('okham-timeline');
+  const controls = panel.querySelectorAll('button[data-show]');
+  const rows = panel.querySelectorAll('#nov-rows tr');
+  const search = panel.querySelector('#nov-search');
+  let month = 'all';
+  function refresh() {
+    const term = search.value.toLowerCase().trim();
+    let count = 0;
+    for (const row of rows) {
+      row.hidden = (month !== 'all' && row.dataset.month !== month)
+        || !row.textContent.toLowerCase().includes(term);
+      if (!row.hidden) count++;
+    }
+    for (const control of controls) control.setAttribute('aria-pressed',String(month === control.dataset.show));
+    panel.querySelector('#nov-total').textContent = count + (count === 1 ? ' event' : ' events');
+    panel.querySelector('#nov-empty').hidden = !!count;
+    panel.querySelector('#nov-scroll').scrollTop = 0;
+  }
+  controls.forEach(button => button.addEventListener('click', () => {
+    month = button.dataset.show;
+    refresh();
+  }));
+  search.addEventListener('input',refresh);
+})();
+</script>
 <details id="december-12-pdfs" open>
 <summary>December 12 release: LaTeX dates and PDF metadata (12 manuscripts)</summary>
 <p>The PR added 12 manuscripts. No LaTeX compilation log (.log, .fls, .fdb_latexmk, .aux, or .blg) was found in the changes or in the manuscript directories at the merge snapshot. The recorded GitHub check is a lock check. PDF metadata records a generation timestamp, but the exact time LaTeX ran remains unverified. <a href="https://github.com/openai/math/pull/8">PR #8</a> · <a href="https://github.com/openai/math/actions/runs/49003524850/job/150725613757">Recorded check</a></p>
