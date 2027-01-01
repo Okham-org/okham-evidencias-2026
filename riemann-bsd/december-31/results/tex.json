@@ -1,0 +1,1435 @@
+{
+  "local": 25,
+  "external": 141,
+  "distinct_keys": 271997,
+  "hits": [
+    [
+      [
+        "prose",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/body.tex",
+        "overview.tex"
+      ],
+      {
+        "first_local": 1107,
+        "first_external": 151,
+        "count": 1,
+        "lo": 1107,
+        "hi": 1107
+      }
+    ],
+    [
+      [
+        "prose",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.tex"
+      ],
+      {
+        "first_local": 1107,
+        "first_external": 98656,
+        "count": 1,
+        "lo": 1107,
+        "hi": 1107
+      }
+    ],
+    [
+      [
+        "prose",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "overview.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 149,
+        "count": 2,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "prose",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 2977,
+        "count": 2,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "prose",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "overview.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 149,
+        "count": 7,
+        "lo": 8425,
+        "hi": 8459
+      }
+    ],
+    [
+      [
+        "prose",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.tex"
+      ],
+      {
+        "first_local": 8425,
+        "first_external": 98656,
+        "count": 2,
+        "lo": 8425,
+        "hi": 8425
+      }
+    ],
+    [
+      [
+        "prose",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 2973,
+        "count": 5,
+        "lo": 8436,
+        "hi": 8459
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/body.tex",
+        "overview.tex"
+      ],
+      {
+        "first_local": 1107,
+        "first_external": 151,
+        "count": 10,
+        "lo": 1107,
+        "hi": 1107
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.tex"
+      ],
+      {
+        "first_local": 1107,
+        "first_external": 59576,
+        "count": 6,
+        "lo": 1107,
+        "hi": 1107
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.tex"
+      ],
+      {
+        "first_local": 1107,
+        "first_external": 5795,
+        "count": 6,
+        "lo": 1107,
+        "hi": 1107
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.tex"
+      ],
+      {
+        "first_local": 1107,
+        "first_external": 98656,
+        "count": 10,
+        "lo": 1107,
+        "hi": 1107
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/build/preamble.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 42,
+        "count": 16,
+        "lo": 27,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 12,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-II-Harmonic-fields-generated-by-vortex-layers-December-28-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 12,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 12,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 12,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 14,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 48,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 48,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 49,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 50,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 50,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 50,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/IX/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 53,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 50,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 51,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 53,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 52,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 52,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 53,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 55,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 55,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 62,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 66,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 63,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 65,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIX/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 71,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.B/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 79,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 70,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.A/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 70,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.B/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.C/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.D/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVIII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 69,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 71,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXI/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 73,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 74,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 74,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIV/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 75,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 75,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 70,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 70,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 70,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 70,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/paper.tex"
+      ],
+      {
+        "first_local": 29,
+        "first_external": 71,
+        "count": 2,
+        "lo": 29,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/build/preamble.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 42,
+        "count": 16,
+        "lo": 27,
+        "hi": 30
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/build/main.tex"
+      ],
+      {
+        "first_local": 26,
+        "first_external": 48,
+        "count": 2,
+        "lo": 26,
+        "hi": 27
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/build/main.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 26,
+        "count": 2,
+        "lo": 27,
+        "hi": 28
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/build/main.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 30,
+        "count": 2,
+        "lo": 27,
+        "hi": 28
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/build/main.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 30,
+        "count": 2,
+        "lo": 27,
+        "hi": 28
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/build/main.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 30,
+        "count": 2,
+        "lo": 27,
+        "hi": 28
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/build/main.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 32,
+        "count": 2,
+        "lo": 27,
+        "hi": 28
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Conductor_389_v0.3_Sources.zip/main.tex",
+        "preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/build/main.tex"
+      ],
+      {
+        "first_local": 27,
+        "first_external": 32,
+        "count": 2,
+        "lo": 27,
+        "hi": 28
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "overview.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 149,
+        "count": 11,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 31824,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 23496,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 17347,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 13466,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 45797,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 74811,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 39511,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 49860,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 19984,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 20580,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 35975,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 27720,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 39882,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 26054,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.tex"
+      ],
+      {
+        "first_local": 1001,
+        "first_external": 59576,
+        "count": 1,
+        "lo": 1001,
+        "hi": 1001
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.tex"
+      ],
+      {
+        "first_local": 1001,
+        "first_external": 5795,
+        "count": 1,
+        "lo": 1001,
+        "hi": 1001
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 23654,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 162456,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.tex"
+      ],
+      {
+        "first_local": 968,
+        "first_external": 31028,
+        "count": 5,
+        "lo": 968,
+        "hi": 969
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 77026,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 292784,
+        "count": 7,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "OKHAM_Gaussian_Reconstruction_v0.1_Sources.zip/body.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.tex"
+      ],
+      {
+        "first_local": 997,
+        "first_external": 2977,
+        "count": 11,
+        "lo": 997,
+        "hi": 997
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "overview.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 149,
+        "count": 33,
+        "lo": 8425,
+        "hi": 8459
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 31799,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 23477,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 13456,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 45777,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 74797,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 49845,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 27675,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 26019,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 162423,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.tex"
+      ],
+      {
+        "first_local": 8445,
+        "first_external": 98648,
+        "count": 12,
+        "lo": 8425,
+        "hi": 8445
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 292763,
+        "count": 6,
+        "lo": 8436,
+        "hi": 8436
+      }
+    ],
+    [
+      [
+        "tex",
+        "papers/relational-change-v0.25-public/source/On_the_Relational_Foundations_of_Physical_Reality.tex",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.tex"
+      ],
+      {
+        "first_local": 8436,
+        "first_external": 2973,
+        "count": 21,
+        "lo": 8436,
+        "hi": 8459
+      }
+    ]
+  ]
+}

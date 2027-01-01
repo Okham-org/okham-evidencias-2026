@@ -1,0 +1,24 @@
+Number of 8-line hits 219 in files 81
+132 _:_ _:_ _:_ _:_ _:_ _:_ _:_ _:_
+42 _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ
+22 structure_where _:_ _:_ _:_ _:_ _:_ _:_ _:_
+9 structure_where _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ
+4 noncomputablesection structure_where _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ
+2 _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:0<_
+2 _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:0<_ _:0<_ _:0<_
+1 structure_where _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:0<_
+1 _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:_ _:_
+1 _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℝ _:ℕ
+1 noncomputablesection structure_where _:_ _:_ _:_ _:_ _:_ _:_
+1 _:ℝ _:ℝ _:ℝ _:ℝ _:0<_ _:0<_ _:0<_ _:0<_
+1 _:ℝ _:ℝ _:ℝ _:0<_ _:0<_ _:0<_ _:0<_ _:0<_
+Shape, already present in prior snapshot, count
+full False 5
+full True 11
+proof False 18
+proof True 21
+Supplement main modules 11
+Longest proof segment in proof 32
+Shared original declaration names in proof ['line', 'phase_add']
+Longest proof segment in full 19
+Shared original declaration names in full []

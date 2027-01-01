@@ -1,0 +1,1849 @@
+{
+  "006bd3a1f2e5c0d97028b46763063cfe046c1df3": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/MagneticPair.lean"
+  ],
+  "01679c8b58d3443827ec082caf85c778a0be52af": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/Operational.lean"
+  ],
+  "01b68bf7c1cf8240278cc0f2d68a34d144d3cef3": [
+    "papers/relational-change-v0.25-public/source/response/GroupingInteraction.lean"
+  ],
+  "0259cee1e556225c67d69183b61bbf6bfa02bfbb": [
+    "experiments/bsd-balance/prior/TotalStress.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/TotalStress.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/TotalStress.lean"
+  ],
+  "0304682118fa6c43840cea5327ec44f1296bf2b4": [
+    "papers/relational-change-v0.25-public/source/planck/DetectorLimit.lean"
+  ],
+  "034c245ac95fb97a63c399a022b20cb8a2a19a54": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/ClockReadout.lean"
+  ],
+  "03bbe75b248b18aafe0e476542004e51b1016454": [
+    "papers/relational-change-v0.25-public/source/lean/Esfera.lean"
+  ],
+  "04454df0cc850bc076f03224c8d64f691c505054": [
+    "papers/relational-change-v0.25-public/source/lean/FixedProbe.lean"
+  ],
+  "04b0def9666ede073c358f3d3be8d797489a3cc3": [
+    "papers/relational-change-v0.25-public/source/planck/CompactProbe.lean"
+  ],
+  "04b9fc4bcd4119f0680bc0fa3fedc827e635b79c": [
+    "papers/relational-change-v0.25-public/source/normalization/Horizontal.lean"
+  ],
+  "05b2a49ad02684063950e0299e90e9eeae63d4d7": [
+    "papers/relational-change-v0.25-public/source/response/ExponentialSite.lean"
+  ],
+  "05d7d97e38a0d90ca6a63a811ee4a1f23e176ab5": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/Hydrostatic.lean"
+  ],
+  "0636e4dab158a53636c3797e29cf78fdbe983076": [
+    "papers/relational-change-v0.25-public/source/geometry/OrderLimit.lean"
+  ],
+  "06c12df87936c86a75a032d9942247e40cc0ca7e": [
+    "papers/relational-change-v0.25-public/source/planck/ResolutionAccount.lean"
+  ],
+  "06c99314bbd820b8f4229d297c8c0a1c8257dff6": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/JointSource.lean"
+  ],
+  "070031b1ad9d852cc479f55a3157f0e17a12ff89": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/Synthesis.lean"
+  ],
+  "0723758e69b32f45de73581514adb3c86accebdd": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/Palatini.lean"
+  ],
+  "074ccb37ee2af5c73ab305613577435249db53f3": [
+    "experiments/bsd-balance/prior/ResponseClosure.lean",
+    "papers/relational-change-v0.25-public/source/response/ResponseClosure.lean"
+  ],
+  "0752b32b3fe5270d74406b67aa4fd868fe5e8d5a": [
+    "papers/relational-change-v0.25-public/source/lean/ForgetOrigin.lean"
+  ],
+  "077010f03b0ed1a537c4feeb478fb1df11e562a3": [
+    "papers/relational-change-v0.25-public/source/lean/Recoding.lean"
+  ],
+  "07862b64cf0951fb9a5029634093c9421951b2db": [
+    "papers/relational-change-v0.25-public/source/planck/FalseClicks.lean"
+  ],
+  "0790765fdc44744d8324115ebbc4c69a39b8d960": [
+    "experiments/bsd-balance/prior/Mellin389.lean",
+    "experiments/bsd-pendulum/independent-lean/Mellin389.lean"
+  ],
+  "08f9ef4a8bed65cdaa39ef3ea58f4ba027984dc2": [
+    "experiments/bsd-balance/prior/MatchedSource.lean"
+  ],
+  "0940f0b62dfc45bd9a194a045165fa5671bf2a51": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/QuantumGravity.lean"
+  ],
+  "0a2644f7532c2a261cb3a38a398cb72057b07deb": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Unified.lean"
+  ],
+  "0a4ebef3c13308c2b7c62456842b4c7a44ff7c1e": [
+    "papers/relational-change-v0.25-public/source/interference/JointProbe.lean"
+  ],
+  "0af41e12d29363045ae993a0e773a1830e6d2f7c": [
+    "papers/relational-change-v0.25-public/source/lean/Foundations.lean"
+  ],
+  "0b0fb61b7a1149c9f2f1bc3a512728daa9866945": [
+    "experiments/bsd-pendulum/independent-lean/Amplitude.lean"
+  ],
+  "0b7099b0c5e1f04fd0e8b796576944727680a83c": [
+    "papers/horizontal-uniqueness-v0.5/lean/Step.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Step.lean"
+  ],
+  "0c095a4c8f2c45478b8ecce71e046e9b65805490": [
+    "experiments/bsd-balance/prior/FreeBalance.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/FreeBalance.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/FreeBalance.lean"
+  ],
+  "0c2e7d0bb9a2611d77b1970e8fbde0be5be03170": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/JointJets.lean"
+  ],
+  "0c897df69c6f69bb888f17917b4b4efbcdefbd5c": [
+    "papers/relational-change-v0.25-public/source/geometry/FromReadings.lean"
+  ],
+  "0c8f50bcf895f53ffca3797353e4010d9343c0db": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/EnergyHistory.lean"
+  ],
+  "0cb4fe14ab7e927c3383d2e569a5f40f6dd9cb66": [
+    "experiments/bsd-balance/Sharp389.lean"
+  ],
+  "0cf539862312cdfcae6a023b5d9fad46c4ee8bf3": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/CrossCalibration.lean"
+  ],
+  "0d184c4ba7b1cfdec407d1e6924854dca709ae5e": [
+    "papers/relational-change-v0.25-public/source/lean/Alternative.lean"
+  ],
+  "0d45836587dddf64894af9d30ec8cdfe8f4498f4": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/QuantumScale.lean"
+  ],
+  "0d477885242dca605629244b426198d2d4cd0d25": [
+    "papers/relational-change-v0.25-public/source/response/CompositeLedger.lean"
+  ],
+  "0dcc3bb42f04af29f925c4c0d1df8aebebc198a4": [
+    "papers/relational-change-v0.25-public/source/lean/MemoriaGiro.lean"
+  ],
+  "0df3b1ca313b3858eb0dad9990d2ecea1092be09": [
+    "papers/relational-change-v0.25-public/source/lean/Inventory.lean"
+  ],
+  "0e0bf3aaaf3c53fc72a31285754a3cb4ccba43c4": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/BinaryExample.lean"
+  ],
+  "0e4cefe6942423c81f2bb3d09e60a619b87bd658": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/ThreeBalance.lean"
+  ],
+  "0e5a0f3649cff6cb410ba4958c8731094a990948": [
+    "experiments/bsd-balance/prior/NewtonBridge.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/NewtonBridge.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/NewtonBridge.lean"
+  ],
+  "0ea18316f677b7018b095b4927fcdba3389794fa": [
+    "papers/horizontal-uniqueness-v0.5/lean/AuditIntegrated.lean"
+  ],
+  "0eedc671899b13d774f7e520f25249d929d82d06": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/MetricEquation.lean"
+  ],
+  "0f4860137d31e76a8956606934cedc48b5e84d94": [
+    "papers/relational-change-v0.25-public/source/lean/CenteredColumns.lean"
+  ],
+  "114d99219312036b2cbfe390323af0826bc08ae7": [
+    "papers/relational-change-v0.25-public/source/response/FieldComposition.lean"
+  ],
+  "119d7e3b831971865286c51c187a903fced440bf": [
+    "papers/relational-change-v0.25-public/source/geometry/Operational.lean"
+  ],
+  "11e4a25f2a389ac9c5cc4ebca938653aa45866dc": [
+    "papers/relational-change-v0.25-public/source/normalization/PrimitiveCount.lean"
+  ],
+  "1264906ac51aad3fc923a6eedf7a88f6a42f0a50": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/MatterVariation.lean"
+  ],
+  "12c5ce92ece25ea8c7246ddf3b3de40931bb218d": [
+    "papers/relational-change-v0.25-public/source/geometry/PhaseTorus.lean"
+  ],
+  "137d384a177c1d665583e0d0ed9608d3944cdb4d": [
+    "papers/relational-change-v0.25-public/source/compatibility/ClockSpectra.lean"
+  ],
+  "1387960380bea0c62df822c4d592bbad18d38a99": [
+    "papers/relational-change-v0.25-public/source/reciprocity/GroupingHeat.lean"
+  ],
+  "1544899e8ce5e7dc998f5c654e0657272fa99d03": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/TableInterpreter.lean"
+  ],
+  "16408a228da1817679c89a72889ef9c4e76aa9e9": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/ExchangeLocal.lean"
+  ],
+  "165ccfc3e886da08838427f155890ef9387680a0": [
+    "papers/horizontal-uniqueness-v0.5/lean/Arms.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Arms.lean",
+    "papers/relational-change-v0.25-public/source/lean/Arms.lean"
+  ],
+  "170a6d08690a5fbb90a29ecf6ee7c6ebc661f9b9": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/FreeFields.lean"
+  ],
+  "180d80bb45d6fc6f97bd27812e632c1e734d8742": [
+    "papers/relational-change-v0.25-public/source/geometry/Duality.lean"
+  ],
+  "18f086a73bb231485709b94004f2f00c13af0eb6": [
+    "experiments/bsd-balance/prior/Rotate.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Rotate.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Rotate.lean"
+  ],
+  "194fcb20e6f67510e4e3e1cbe7def789ecc9ced2": [
+    "experiments/bsd-balance/prior/HilbertEM.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/HilbertEM.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/HilbertEM.lean"
+  ],
+  "19adfa86c80beae25f4d5295d58234bdb7b33016": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/VacuumRates.lean"
+  ],
+  "19f3e09f5ccbb42650f22a0d8c4572b80059d370": [
+    "papers/relational-change-v0.25-public/source/response/ReflectionCheck.lean"
+  ],
+  "1a9461d6f6f6a401893139fc424708dd697c8df8": [
+    "experiments/bsd-balance/LevelBridge.lean"
+  ],
+  "1aedd8d0e93100205dce8d66dc3360c56f0fc088": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/Selection.lean"
+  ],
+  "1be15c364c38c22319265705c03999d7d955e1a9": [
+    "papers/horizontal-uniqueness-v0.5/lean/Moment.lean"
+  ],
+  "1c394287bf7df832624017dd9afed81d484a2d02": [
+    "papers/relational-change-v0.25-public/source/lean/Umbral.lean"
+  ],
+  "1c76b1882591624819035c5feff6f18148855384": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/RadialSurvey.lean"
+  ],
+  "1ccd52d510839de5f31f3ffc9711a8a179eae66a": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/Gravity.lean"
+  ],
+  "1cda58575a164ef6217328fc4270e2a07f530c8f": [
+    "experiments/bsd-balance/prior/TraceObstruction.lean",
+    "experiments/bsd-pendulum/independent-lean/TraceObstruction.lean"
+  ],
+  "1d9ad1e7b47712df6dccd3bcf19295b5b0d07057": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/EnergyLoops.lean"
+  ],
+  "1e5626ab9a95cd951d018c40f92d3260599b34ab": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-gravity/ThreeRates.lean"
+  ],
+  "1e5c077d5019e59f4c5a0cc5b92ac169e80d7318": [
+    "papers/relational-change-v0.25-public/source/extension/JointDynamics.lean"
+  ],
+  "1e8a79eca811639b465805d7e8057e32540c2866": [
+    "experiments/bsd-balance/prior/JointInverse.lean",
+    "papers/relational-change-v0.25-public/source/normalization/JointInverse.lean"
+  ],
+  "1eaba27bea22fb8c44cf3a8eaa750290932a0edd": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/SourceCompatibility.lean"
+  ],
+  "1f044138e45cbfabb8007b7b9bf3e6a3432a5a0f": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Curvature.lean"
+  ],
+  "1f0ac3e93c7cb610b446d2cf1f5b7466340e494c": [
+    "papers/relational-change-v0.25-public/source/compatibility/PhaseSolve.lean"
+  ],
+  "1f1ec7b98f3ee64af8ce57d4ff6e0586be8ed75b": [
+    "papers/relational-change-v0.25-public/source/compatibility/ScaleNetwork.lean"
+  ],
+  "1f228d5fcac6845804964033146e187431b66603": [
+    "papers/relational-change-v0.25-public/source/thermal/PassiveGaps.lean"
+  ],
+  "1f5b5726d9daedb6e68f1af63babbd29d8fb00f5": [
+    "experiments/bsd-balance/prior/JointScale.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/JointScale.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/JointScale.lean"
+  ],
+  "1f719f61ec3a6e98624e6108fe77621217a86b06": [
+    "papers/relational-change-v0.25-public/source/thermal/ScaleCatalogue.lean"
+  ],
+  "2102176f5fb0695e3e3f83d5c78dc6907676488d": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/RadiationSolution.lean"
+  ],
+  "2120c9c19ee01c322ede1580312ab52834af2a81": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/ElectricFreedom.lean"
+  ],
+  "2146ff796bdfc3c75e2d73a96230ae60c144611d": [
+    "papers/relational-change-v0.25-public/source/lean/Controls.lean"
+  ],
+  "21c9ae1f7f543d119d63907dafbf260936cb0b4c": [
+    "papers/relational-change-v0.25-public/source/lean/BitVII.lean"
+  ],
+  "21cafe969cb066c7aa9147e041ee68c70b006e6f": [
+    "papers/relational-change-v0.25-public/source/gravity/MatterResponse.lean"
+  ],
+  "21e91650d8e0bc3c6b6f31016998772cd8259901": [
+    "experiments/bsd-balance/LocalAnchor.lean"
+  ],
+  "228937a62b1f46397a04ac26300c7f0c88cd13d0": [
+    "papers/horizontal-uniqueness-v0.5/lean/Reflection.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Reflection.lean",
+    "papers/relational-change-v0.25-public/source/lean/Reflection.lean"
+  ],
+  "22ea2483721ca9155316149499591c22e55d7483": [
+    "papers/relational-change-v0.25-public/source/thermal/DirectScan.lean"
+  ],
+  "22f6407f3218e999728ab90b746ec48149171aad": [
+    "papers/relational-change-v0.25-public/source/lean/Redshift.lean"
+  ],
+  "23ac7fd37c2f8efa1b652d91408f177e21c9c08c": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/JointCalibration.lean"
+  ],
+  "242f0629f5ae91cdbdbd79ad23ac117dae574059": [
+    "experiments/bsd-independent/JointTest.lean"
+  ],
+  "250ee2c378bc2b69de58416ef280654ae9b71f73": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/RelMaxwell.lean"
+  ],
+  "2514faa6063a326c51bfd460f91748298dc40572": [
+    "papers/relational-change-v0.25-public/source/forward/ForwardLimits.lean"
+  ],
+  "261b577e38cc8f603f248e11cfdea34f9cc9a4f1": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Cycle.lean"
+  ],
+  "27afb958a0a7d5a5c96f989e110cf46e222d8297": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-gravity/StaticObstruction.lean"
+  ],
+  "281694a4d7cbb9fb466275f990620eaced7c09b6": [
+    "experiments/bsd-balance/prior/ActionDensity.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/ActionDensity.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/ActionDensity.lean"
+  ],
+  "28682e548fdeee9746dac6308568507ac556212e": [
+    "papers/relational-change-v0.25-public/source/lean/Minimum.lean"
+  ],
+  "28ac478d346e573349e5286639be980cc0b93952": [
+    "papers/relational-change-v0.25-public/source/lean/AngulosVII.lean"
+  ],
+  "28c86a6123c4b207b56b0e58ee71d255ce2bc3ea": [
+    "experiments/bsd-balance/prior/DynamicMaxwell.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/DynamicMaxwell.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/DynamicMaxwell.lean"
+  ],
+  "28da04a8a0cb9ccf2d664ea386b614fe9e7dc5b1": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/BalanceJoin.lean"
+  ],
+  "2919b888223506ca8f732897a6c98b56c7a07e67": [
+    "experiments/bsd-balance/prior/ClockCountermodels.lean",
+    "papers/relational-change-v0.25-public/source/response/ClockCountermodels.lean"
+  ],
+  "29afdcfd61d37000983ff315b66ae6974ddf8942": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/CellAccount.lean"
+  ],
+  "29ec1de8d0c7bdea731d1a8f6d89d876f1014a22": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Ambiguity.lean"
+  ],
+  "2a234b17570f5808bd784a818865954b052814a5": [
+    "papers/horizontal-uniqueness-v0.5/lean/Spin.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Spin.lean"
+  ],
+  "2a7475ec213fe26bfcf829e1babb153719c67b04": [
+    "experiments/bsd-balance/prior/Comparison.lean",
+    "papers/relational-change-v0.25-public/source/joint/Comparison.lean"
+  ],
+  "2ab599918523d88dbe9c84a562fba1ff8f43782d": [
+    "experiments/bsd-pendulum/independent-lean/Renamed.lean"
+  ],
+  "2be8ce8aa84bc6e4367b08d3e146392d3f2ed1b5": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Families.lean"
+  ],
+  "2c63d2dc184fd72bf5396eb15c27c28dbb23da18": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Optics.lean"
+  ],
+  "2d059f374c42db5d914fdecdd707dec0c618a2b4": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/FromRecords.lean"
+  ],
+  "2d0f133952c17794f39766b250969dd19a686265": [
+    "papers/relational-change-v0.25-public/source/lean/RelojInterno.lean"
+  ],
+  "2d625cced600d34e3da78038573dd6d45d157fb2": [
+    "papers/relational-change-v0.25-public/source/lean/Principios/Clock.lean"
+  ],
+  "2d7189806e526582186b6ba4c91aebc0a29119d6": [
+    "experiments/bsd-balance/prior/TraceLattice.lean",
+    "experiments/bsd-pendulum/independent-lean/TraceLattice.lean"
+  ],
+  "2df8e0cef1ec9ae3ec3a18b64760175ea5ac4a4c": [
+    "papers/relational-change-v0.25-public/source/gravity/MetricInterval.lean"
+  ],
+  "2e121e8afd64547569e75dce3800d81291d9be9b": [
+    "papers/relational-change-v0.25-public/source/lean/Profile.lean"
+  ],
+  "2e5e7aa899d8e3d7d9a5798ba3ff2266516c906b": [
+    "papers/relational-change-v0.25-public/source/lean/Loop.lean"
+  ],
+  "2e98b162614c01605d14a51123c4c67a1dd3a6f6": [
+    "papers/relational-change-v0.25-public/source/extension/CurvatureScan.lean"
+  ],
+  "2f07dcd9aef678f8a170a177385f356fd8116ff8": [
+    "papers/relational-change-v0.25-public/source/lean/Ritmo.lean"
+  ],
+  "2f1715dc54cdb807c2a55ef1b11c7db16792e39a": [
+    "experiments/bsd-balance/prior/CommonWork.lean"
+  ],
+  "2f369856a75b03573ffdea1a88c5f5be0cf986af": [
+    "papers/horizontal-uniqueness-v0.5/lean/Abel.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Abel.lean",
+    "papers/relational-change-v0.25-public/source/lean/Abel.lean"
+  ],
+  "2f639976fd0691deb9e4e044aacddaa3207fd189": [
+    "experiments/bsd-exactness/LocalGrid.lean"
+  ],
+  "2f74d9fb6b86097391626c5511606c857279fff2": [
+    "papers/horizontal-uniqueness-v0.5/lean/Interface.lean"
+  ],
+  "2fb4b5bb738cb41425219b615bbeb8b3cb6da703": [
+    "papers/relational-change-v0.25-public/source/extension/GateControl.lean"
+  ],
+  "307e03877c98689f13d61f1c7cff2d6cf6327d62": [
+    "experiments/bsd-balance/prior/ThreeRadii.lean",
+    "papers/relational-change-v0.25-public/source/response/ThreeRadii.lean"
+  ],
+  "30fef554f4722a4de1be37871c6efeca09fa4bc0": [
+    "papers/relational-change-v0.25-public/source/exchange/clock-free-exchange/proofs/TransferExistence.lean"
+  ],
+  "310b9f4e15a9127f8182efc43e056c2283430ea2": [
+    "papers/relational-change-v0.25-public/source/lean/Extension.lean"
+  ],
+  "313d16ba76c4c0a3fdd8227f95663c1aab52b56c": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/WholeTrajectory.lean"
+  ],
+  "31456e348b3646e7ef7217d2adbc7f35924eea7f": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/FieldReference.lean"
+  ],
+  "31b125f397dc3bd54161f70e47f2af29ae9419bd": [
+    "papers/relational-change-v0.25-public/source/measures/LinearFluidInvariant.lean"
+  ],
+  "31c787798f354d4011b98207628daac256d016fa": [
+    "papers/relational-change-v0.25-public/source/lean/CanalesVII.lean"
+  ],
+  "32d01fb24f3616b773d6eb2468071fc114a6f3f4": [
+    "papers/relational-change-v0.25-public/source/planck/PhaseResolution.lean"
+  ],
+  "334d62d8ddec3f6ee3ffa2594cfc474482366763": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Variations.lean"
+  ],
+  "336361982d27d15a8da13ff017224ee8faf33fcf": [
+    "papers/pendulum-readout-v0.4/sources/lean/Involution.lean"
+  ],
+  "33b704a1d6e7085b2d479324677913b7631fb251": [
+    "experiments/bsd-balance/prior/FringeBridge.lean",
+    "papers/relational-change-v0.25-public/source/joint/FringeBridge.lean"
+  ],
+  "33e9201fc4e288187eab851cc01f8b5f0a5a1b0c": [
+    "papers/relational-change-v0.25-public/source/thermal/ThermalRadiation.lean"
+  ],
+  "34b5d6e2a7fed68d113258150a71929769bfd26a": [
+    "papers/relational-change-v0.25-public/source/lean/Obstruction.lean"
+  ],
+  "34eea7031bff8ed42f919445184ceaf3e01f6d56": [
+    "experiments/bsd-balance/prior/FluxClosure.lean",
+    "papers/relational-change-v0.25-public/source/joint/FluxClosure.lean"
+  ],
+  "3516a9c61b00b58c5eb3ef3fc066d7887148627e": [
+    "experiments/bsd-balance/Cross389.lean"
+  ],
+  "35265b6fd6dffab1aa2dc402ce4ee5fb3d90c2de": [
+    "experiments/bsd-balance/prior/SectorStress.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/SectorStress.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/SectorStress.lean"
+  ],
+  "35b65b1e5a0f89890582de5f7add6339292169f0": [
+    "papers/relational-change-v0.25-public/source/geometry/OrderTest.lean"
+  ],
+  "360b8f099f2b67b3860ece658a1e96df232a5b15": [
+    "papers/relational-change-v0.25-public/source/exchange/ExchangeAudit.lean"
+  ],
+  "37540a77ff48d350954e64b3cabdd94612b1444f": [
+    "papers/relational-change-v0.25-public/source/normalization/ModeCell.lean"
+  ],
+  "387e22b1c34f3d939a252851efbef300cfba9426": [
+    "experiments/bsd-balance/prior/Qubit.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Qubit.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Qubit.lean"
+  ],
+  "388fe12614b64a57b40544605075343ce5c76c06": [
+    "experiments/bsd-balance/prior/JointTests.lean",
+    "papers/relational-change-v0.25-public/source/joint/JointTests.lean"
+  ],
+  "38fe9ba6d77e71ff5b22672ed9da7b66181cad0b": [
+    "papers/horizontal-uniqueness-v0.5/lean/Energy.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Energy.lean",
+    "papers/relational-change-v0.25-public/source/lean/Energy.lean"
+  ],
+  "3963054a8c88ade20c284df9299bca06c6b79b29": [
+    "papers/relational-change-v0.25-public/source/extension/ReadoutProtocol.lean"
+  ],
+  "39a7ca3691c76eb74d3fc3c12294d4374221b565": [
+    "papers/relational-change-v0.25-public/source/lean/Continuity.lean"
+  ],
+  "39d53bb61ee54f833f49a273bbd12cf861e812e8": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Spacetime.lean"
+  ],
+  "3aeafc4ee6adecfc814848fc63871c50a2e8be0f": [
+    "experiments/bsd-balance/prior/CurvatureScale.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/CurvatureScale.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/CurvatureScale.lean"
+  ],
+  "3b733d1d14bc2f19eec14690ddda3df85e45c1a5": [
+    "papers/relational-change-v0.25-public/source/reciprocity/NullContact.lean"
+  ],
+  "3b78aa6dc67776be50b3462bb9f8f1162c6cfa93": [
+    "papers/relational-change-v0.25-public/source/measures/Radial.lean"
+  ],
+  "3cc4d7c072c43dea65d64bdcb9a7f19df5ca8f04": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/ThermalCounters.lean"
+  ],
+  "3d532c33486a5453b3a53133479782943c50d2e2": [
+    "experiments/bsd-balance/prior/StaticRoute.lean",
+    "papers/relational-change-v0.25-public/source/joint/StaticRoute.lean"
+  ],
+  "3d823b461bd2f68a100dc30a538a8fd50de742f2": [
+    "experiments/bsd-balance/prior/Geometry.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Geometry.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Geometry.lean"
+  ],
+  "3d87117f91a1413510cbd47e24d13c652af44a58": [
+    "experiments/bsd-independent/Central.lean"
+  ],
+  "3d954dd3eb3933f397b9efedfcc2d63e582adb80": [
+    "papers/relational-change-v0.25-public/source/reciprocity/PermutationAccount.lean"
+  ],
+  "3dee10d6f01e3f807c0fb69ff0ecbf11e7fcee9e": [
+    "papers/relational-change-v0.25-public/source/geometry/Response.lean"
+  ],
+  "3e06e6fe7ed7a90988e09482abf76d7a9d75ac35": [
+    "papers/relational-change-v0.25-public/source/lean/Modes.lean"
+  ],
+  "3eca708a7e7a9b86f6a4c3ba2a14b028fe8efc68": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Lapse.lean"
+  ],
+  "3efda8f74d668e7abde808f802091484020f9fda": [
+    "experiments/bsd-exactness/MissingIndex.lean"
+  ],
+  "3f1ebfa3ff14d11f5ea81a67a8acf991bd61cb4a": [
+    "experiments/bsd-independent/Readout.lean",
+    "experiments/bsd-exactness/prior/Readout.lean"
+  ],
+  "3fb6039f050a248a0c5a6578262b963225578c0d": [
+    "experiments/bsd-balance/prior/ClockSelection.lean",
+    "papers/relational-change-v0.25-public/source/response/ClockSelection.lean"
+  ],
+  "3fea7b0f9eedfa6ceeec8fafe42c6085c1e0de62": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/PhysicalPairs.lean"
+  ],
+  "413b5ef412b5f0e11a9b479f1e0c263d4e2c024a": [
+    "papers/horizontal-uniqueness-v0.5/lean/Audit.lean"
+  ],
+  "42039bfe1b68f0aa5389fe0cb64992ad2e33391f": [
+    "experiments/bsd-balance/prior/Conductor389.lean",
+    "experiments/bsd-pendulum/independent-lean/Conductor389.lean"
+  ],
+  "423bf6da2c29e568c40c08b1286325a003713132": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/PhotonClosure.lean"
+  ],
+  "42452e2320059b93c5c712b45d9d441a2fe94c5a": [
+    "experiments/bsd-balance/prior/HilbertMatter.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/HilbertMatter.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/HilbertMatter.lean"
+  ],
+  "427e78a98331dd1a2dce1a0079da0b9c6a2ab83f": [
+    "papers/relational-change-v0.25-public/source/lean/Envelope.lean"
+  ],
+  "437a44531cd62da495bbe7f612d807ddd69b32ad": [
+    "papers/horizontal-uniqueness-v0.5/lean/Geometry.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Geometry.lean",
+    "papers/relational-change-v0.25-public/source/lean/Geometry.lean"
+  ],
+  "4545cb04efb4116b47dac8c6d1fe9e1b8852333f": [
+    "experiments/bsd-balance/Operational389.lean"
+  ],
+  "4661010e4b54f835e05e09fad5a7d902ab8aac4d": [
+    "experiments/bsd-balance/prior/SectorQuantum.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/SectorQuantum.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/SectorQuantum.lean"
+  ],
+  "4667ab5ab4a38e3798ad89005a3881480949d008": [
+    "papers/relational-change-v0.25-public/source/normalization/PhaseSampling.lean"
+  ],
+  "469c8ec27debc3782e790ab944aeadc4594d00a7": [
+    "papers/relational-change-v0.25-public/source/lean/Excursions.lean"
+  ],
+  "46b4991e2d76b1de5ac9a2ce4eb0abe97160105e": [
+    "papers/relational-change-v0.25-public/source/lean/Uniform.lean"
+  ],
+  "47d3fe681f4d2c5596c258502c121c9322fcc460": [
+    "papers/relational-change-v0.25-public/source/planck/PlanckWindow.lean"
+  ],
+  "499bc62bb0ef4e999942ca77fd306f4d47365427": [
+    "papers/relational-change-v0.25-public/source/identities/Arithmetic.lean"
+  ],
+  "4b5f4173ef9a56284749dd27507d2c4fb0863a61": [
+    "papers/relational-change-v0.25-public/source/compatibility/JointBounds.lean"
+  ],
+  "4c29a5f420ab51c26a2e90b8bf5088954b9f09d2": [
+    "papers/relational-change-v0.25-public/source/lean/Exchange.lean"
+  ],
+  "4d578b901a76e47da4cbfd216bd3a869de50d169": [
+    "papers/relational-change-v0.25-public/source/lean/Principios/Minimalidad.lean"
+  ],
+  "4e0da7bce55220b2e025d11bb7343330380317b5": [
+    "papers/horizontal-uniqueness-v0.5/lean/Motion.lean"
+  ],
+  "4e29f18a1441f5d1c4d501449971bf7b8feeb5da": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/ExchangeSelection.lean"
+  ],
+  "4e830d41f2ef552ad148439d5f558faeb2a9c26c": [
+    "papers/pendulum-readout-v0.4/sources/lean/FiniteRecovery.lean"
+  ],
+  "4ec8f4fd9570be79dd4eb96381a1f90f355ff29f": [
+    "papers/relational-change-v0.25-public/source/lean/Toro.lean"
+  ],
+  "4f31c300df9f382ddf8523b6ad8030d45dab869e": [
+    "papers/relational-change-v0.25-public/source/lean/Principios/Algebra.lean"
+  ],
+  "500dbb1ffdd9c3f13e116f9c1148c27de92e674f": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/EntropyLink.lean"
+  ],
+  "50f9c4f4fa754decee5e35dd7f9be2ebe44523e5": [
+    "papers/relational-change-v0.25-public/source/lean/Config.lean"
+  ],
+  "524a95ddf852383bf12e02941bd8efd877732836": [
+    "papers/relational-change-v0.25-public/source/lean/Scale.lean"
+  ],
+  "53afca2d04bfbebb1b66899b8c59708e47e89b6e": [
+    "experiments/bsd-balance/prior/PhysicalSlope.lean",
+    "papers/relational-change-v0.25-public/source/normalization/PhysicalSlope.lean"
+  ],
+  "543ed703374d5fc7b2301a1f9062354631fe8c5b": [
+    "papers/relational-change-v0.25-public/source/composition/ThermalLimit.lean"
+  ],
+  "55cabf7b531f3a7b9ba957449ddb73927a690a56": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/ClockRelease.lean"
+  ],
+  "55d1eab3bc359dea0001c4cfd4189022906071e3": [
+    "papers/relational-change-v0.25-public/source/response/NecessityAudit.lean"
+  ],
+  "561cbae46a7e8a61b44b64bbb0615f336d198398": [
+    "papers/relational-change-v0.25-public/source/lean/Composition.lean"
+  ],
+  "5717c171aa4549cfea8c52f92379e3fafd6f0aeb": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Colony.lean"
+  ],
+  "57a2c5dcbf4dc87af201169f4c6467aad6113522": [
+    "papers/relational-change-v0.25-public/source/planck/Exposure.lean"
+  ],
+  "58a73fc83316ef97424907535041bcb0c14fb73c": [
+    "papers/relational-change-v0.25-public/source/lean/Transform.lean"
+  ],
+  "59213888d6a29b5c4afd7964081de72345462199": [
+    "papers/relational-change-v0.25-public/source/lean/Mezcla.lean"
+  ],
+  "597c4dc600bf37af0a40e988b0886fff0d4ef022": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Wiring.lean"
+  ],
+  "5aca437d800847cd4297fff3af176bf66daaa931": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/RadiativeBalance.lean"
+  ],
+  "5aeb55fbedd317c7e455e17407dbedcf79c80518": [
+    "papers/relational-change-v0.25-public/source/lean/Weight.lean"
+  ],
+  "5b4f3b6a31f408ccb2fa952ca717d65648917227": [
+    "papers/relational-change-v0.25-public/source/lean/Scan.lean"
+  ],
+  "5b9c12e9c1a60ba56fd0f1b349fa2a11a35276fc": [
+    "papers/relational-change-v0.25-public/source/lean/Freedom.lean"
+  ],
+  "5bc593215d2c5d6a792819b8c1ba078e2b911a25": [
+    "papers/relational-change-v0.25-public/source/reciprocity/SwitchBridge.lean"
+  ],
+  "5c509c8a52096a73134d7609c08969cea27d99bf": [
+    "papers/horizontal-uniqueness-v0.5/lean/Reconstruccion.lean"
+  ],
+  "5c80bd7fe08d6cc1db7662fe1448eb78c011156e": [
+    "papers/relational-change-v0.25-public/source/lean/OrdenVII.lean"
+  ],
+  "5c99ab2cdce9a214abcb38ca35c6e72d0200bf53": [
+    "experiments/bsd-balance/prior/GainTest.lean",
+    "papers/relational-change-v0.25-public/source/joint/GainTest.lean"
+  ],
+  "5d39dc319d8ade28d324426a8e60370cfd18a80a": [
+    "experiments/bsd-balance/prior/CoupledAnchor.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/CoupledAnchor.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/CoupledAnchor.lean"
+  ],
+  "5d7a921e8a9f50cefa1facb6aeef7337c0eb3765": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/Kinematics.lean"
+  ],
+  "5da6f8baa8b9f669302cee52b02be16fd7e2fdee": [
+    "papers/relational-change-v0.25-public/source/optical/WeightTest.lean"
+  ],
+  "5dca2bb6741efc5ff9165fa31c700b80b2b3e5ed": [
+    "experiments/bsd-balance/prior/FreePhase.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/FreePhase.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/FreePhase.lean"
+  ],
+  "5dfe9ce136c95677d28872d655e4820646004c39": [
+    "papers/relational-change-v0.25-public/source/extension/CurvatureFamily.lean"
+  ],
+  "5e1e342fd2def492fa20379c1a016de227c067b6": [
+    "experiments/bsd-balance/prior/AnchorCore.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/AnchorCore.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/AnchorCore.lean"
+  ],
+  "5e692b08072e25f38c12164c0adb9afaf9e1d021": [
+    "papers/relational-change-v0.25-public/source/lean/Contrast.lean"
+  ],
+  "5ea5da6ed3571ba2f6061e15f6c1addc641e8279": [
+    "papers/horizontal-uniqueness-v0.5/lean/Universal.lean"
+  ],
+  "5eb8a6ea3ac5a245d0d5b06a1f7ea0221fd0ec4e": [
+    "papers/relational-change-v0.25-public/source/lean/Espinor.lean"
+  ],
+  "5f25f88a835498c9d1a324281ae2f1ad50450462": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-gravity/ClockGravity.lean"
+  ],
+  "5f62421cf7153e511162fb80f7fb40ce8e01aa5b": [
+    "papers/relational-change-v0.25-public/source/lean/ClockAndPhase.lean"
+  ],
+  "5f95317cbff8e00a4d3c3409fbb324ca1bbe6835": [
+    "experiments/bsd-balance/prior/ClockSimilarity.lean",
+    "papers/relational-change-v0.25-public/source/response/ClockSimilarity.lean"
+  ],
+  "5fb00899096997b8b1c5499e7ca8cdddbc0f469b": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/StaticTides.lean"
+  ],
+  "5fca6d8a70c8bbafa4c4f6e7c125595ee8ba48bc": [
+    "papers/relational-change-v0.25-public/source/lean/PathWork.lean"
+  ],
+  "60058d7ba71ff7389693954fd12fcb3de3104da7": [
+    "papers/relational-change-v0.25-public/source/lean/SensorVII.lean"
+  ],
+  "6090ae1bfa76969d6d36da2691d845e776d24de8": [
+    "papers/relational-change-v0.25-public/source/lean/ObservableTests.lean"
+  ],
+  "611beff8fae6f4717ae4899ebf8c54c061b2e237": [
+    "papers/horizontal-uniqueness-v0.5/lean/Path.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Path.lean",
+    "papers/relational-change-v0.25-public/source/lean/Path.lean"
+  ],
+  "613ec0c488d95648435bedf5c5d1af2c979eb223": [
+    "papers/relational-change-v0.25-public/source/optical/AxiomWeights.lean"
+  ],
+  "61e37aaba9126050a9683c791ec7a6b30bcb6896": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Cross.lean"
+  ],
+  "62f320dd515192dd5856baf4510cc32552457de8": [
+    "papers/horizontal-uniqueness-v0.5/lean/Gap.lean"
+  ],
+  "6371b75796c7944dbaefb93a17d7855f818b2b45": [
+    "experiments/bsd-pendulum/independent-lean/Words.lean"
+  ],
+  "649aee047a67104f1d16957315e5958f5f1dc841": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/GlobalJoin.lean"
+  ],
+  "654b6177deb1388b82ec87a33b995479b46b4d23": [
+    "papers/horizontal-uniqueness-v0.5/lean/Radial.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Radial.lean",
+    "papers/relational-change-v0.25-public/source/lean/Radial.lean"
+  ],
+  "659026a3a78078023f07e2b7350f14d4620e5699": [
+    "papers/relational-change-v0.25-public/source/thermal/ThermalRecords.lean"
+  ],
+  "661dc54a9c8b1eb769cf23f7c7345edad28eec68": [
+    "experiments/bsd-balance/prior/Periods.lean",
+    "papers/relational-change-v0.25-public/source/joint/Periods.lean"
+  ],
+  "67501c175292c8ab3b9bf71495c91955d6eb52eb": [
+    "experiments/bsd-balance/prior/CurvedMaxwell.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/CurvedMaxwell.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/CurvedMaxwell.lean"
+  ],
+  "6799af014ce350a9528b039f8a0bccc4baaccb11": [
+    "papers/relational-change-v0.25-public/source/response/PolarizationTest.lean"
+  ],
+  "68435b04233c186b58659118a6049997450f79ea": [
+    "papers/relational-change-v0.25-public/source/reciprocity/CycleAudit.lean"
+  ],
+  "684fc9742684fcb71fe48f1687809444f9d3f077": [
+    "papers/relational-change-v0.25-public/source/lean/Classification.lean"
+  ],
+  "6878fdb587fd38a7af988eec4a55b8ab274ee1bc": [
+    "experiments/bsd-pendulum/selective-followup/Averaged.lean"
+  ],
+  "688546adadee5a49771a88430f4b59a8d037bfb6": [
+    "papers/relational-change-v0.25-public/source/lean/PlanckVII.lean"
+  ],
+  "695cc7cce949ac01867aa8f8445f0d874f95c933": [
+    "experiments/bsd-balance/prior/TrialBridge.lean",
+    "papers/relational-change-v0.25-public/source/response/TrialBridge.lean"
+  ],
+  "69994966ed9edb267451f92d8ab45886bbf50039": [
+    "papers/relational-change-v0.25-public/source/normalization/CalibratedAction.lean"
+  ],
+  "69ec84b09faa4ca14cad16205afdb9d6b213dd4d": [
+    "papers/relational-change-v0.25-public/source/lean/Ejes.lean"
+  ],
+  "6a600f4a709fec08a60df0a469caccd6149d9cab": [
+    "papers/relational-change-v0.25-public/source/lean/PhysicalTests.lean"
+  ],
+  "6aa03337f8c4356f28104c11ce39b2adce2b6cec": [
+    "papers/relational-change-v0.25-public/source/lean/Reading.lean"
+  ],
+  "6b019a8fca5197671b0afe9589fc0a56164daf6e": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/CoefficientTests.lean"
+  ],
+  "6b0847d39cd08ee3b3426c194583449e1d7afdd4": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Pool.lean"
+  ],
+  "6be9159d29a1e37d99e41b9f20bfc49ce5b1e6f7": [
+    "experiments/bsd-pendulum/selective-followup/Sensitivity.lean"
+  ],
+  "6c3b23e3e4c105412725e9b2d79f3ebf5b02e1ca": [
+    "papers/relational-change-v0.25-public/source/lean/Principios/Calculus.lean"
+  ],
+  "6c901cd89d22cf788f9b260abf14fdb2542fdc74": [
+    "experiments/bsd-exactness/Parity389.lean"
+  ],
+  "6cf9da7b93215dfc2492dd7ca0bc5afb85a900c5": [
+    "papers/relational-change-v0.25-public/source/reciprocity/RectifyingAccount.lean"
+  ],
+  "6e55397124a3437bdbc5729c70891816d6819623": [
+    "papers/relational-change-v0.25-public/source/lean/Boundary.lean"
+  ],
+  "6e5cfc777761f944e9d8d6afedab50fbb4ec46ea": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/InverseLaw.lean"
+  ],
+  "6e7c9202f0fca0880af1055ed3cbaec78a2e9679": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Conformal.lean"
+  ],
+  "6ef1a6caec78a58c4b80d91d0d8eee9d556741a5": [
+    "papers/relational-change-v0.25-public/source/lean/Site.lean"
+  ],
+  "6f7daf576e25ef68fd9395f3dc4463f8f3490452": [
+    "experiments/bsd-exactness/JointCriterion.lean"
+  ],
+  "6f91528d75f69645308db7648932066d59fe1728": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-gravity/EchoGravity.lean"
+  ],
+  "6fd3dd2cf2680373f4494e1d693418ae280d284b": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/GaugeMatter.lean"
+  ],
+  "70083b0c36555e0d97a51dbc88d3558d86240e87": [
+    "papers/horizontal-uniqueness-v0.5/lean/Prefix.lean"
+  ],
+  "70e6cf7eefecccf7d9ae884d96aa85191e497f5b": [
+    "papers/relational-change-v0.25-public/source/reciprocity/LocalResponse.lean"
+  ],
+  "713b2a620348935e106c2475b0fa8a91ec1934f8": [
+    "papers/relational-change-v0.25-public/source/lean/Marcos.lean"
+  ],
+  "715980783a88a3bcd6bb7d9be41bd19bf8f88953": [
+    "papers/pendulum-readout-v0.4/sources/lean/RawRecovery.lean"
+  ],
+  "719a3d4031afa765a3e1804b6ab4ef0096722d61": [
+    "papers/relational-change-v0.25-public/source/lean/Diagnosis.lean"
+  ],
+  "71a68f777d198bbff1fa2ccc6325b3680958f23b": [
+    "experiments/bsd-balance/prior/JointProtocol.lean",
+    "papers/relational-change-v0.25-public/source/joint/JointProtocol.lean"
+  ],
+  "71dfeb668cf8fd572a53f8bed7751a8e8048e79e": [
+    "experiments/bsd-pendulum/independent-lean/Character.lean"
+  ],
+  "720dfa524b1f4bae893144c9297390d1c8cb4582": [
+    "papers/relational-change-v0.25-public/source/extension/JointConflict.lean"
+  ],
+  "724bfd70e9edeff58921750e56011b207438754e": [
+    "papers/relational-change-v0.25-public/source/extension/CycleClosure.lean"
+  ],
+  "7343879da4a3318c7400266669ae1d73311dfbd2": [
+    "experiments/bsd-balance/prior/MaxwellXYZ.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/MaxwellXYZ.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/MaxwellXYZ.lean"
+  ],
+  "73c13cbfbc6b3af468d3312257b796aa471654bb": [
+    "papers/relational-change-v0.25-public/source/lean/Cases.lean"
+  ],
+  "73e15aa894e0bebd8e887c715a3faf95831e22f3": [
+    "papers/relational-change-v0.25-public/source/normalization/PhaseCalibration.lean"
+  ],
+  "73fca95176698a9845f8952020aaf38baf9cf9a2": [
+    "papers/relational-change-v0.25-public/source/extension/PairedScans.lean"
+  ],
+  "742d351f96f84162516426d087ea39a5f6f51262": [
+    "experiments/bsd-balance/prior/Exchange.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/Exchange.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Exchange.lean"
+  ],
+  "7452142082b923ebe85e60154becc9d15bd36bfc": [
+    "papers/relational-change-v0.25-public/source/forward/SixLaws.lean"
+  ],
+  "74a09c78d7a477a30786fb6ddc5a4cf474b1bcb5": [
+    "experiments/bsd-balance/prior/Stress.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Stress.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Stress.lean"
+  ],
+  "7515e87d5b26e4c77d34397a9b803d356d695094": [
+    "papers/relational-change-v0.25-public/source/lean/Distancias.lean"
+  ],
+  "7691013f67108f189f0eca3bb12c98a70994d71e": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/LapseInverse.lean"
+  ],
+  "76d8757c37e71729247c0007d15a8a5db6c49e9f": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/LagrangeSpace.lean"
+  ],
+  "778774e0c8eef76ce5ff57d9c820cf02e9c0c88c": [
+    "papers/relational-change-v0.25-public/source/reciprocity/AdditiveContact.lean"
+  ],
+  "7798529fe4138b78d71b9d9055de47b1c1a56c08": [
+    "experiments/bsd-independent/OperationalFreedom.lean",
+    "experiments/bsd-exactness/prior/OperationalFreedom.lean"
+  ],
+  "77ad6adbe30f9fdd18cb3891c633ba16ea67b7d0": [
+    "papers/relational-change-v0.25-public/source/lean/Conjugate.lean"
+  ],
+  "77e1c66f0df8f3572b1cf239fbad1628df23f5f9": [
+    "experiments/bsd-balance/prior/ResponseLaw.lean",
+    "papers/relational-change-v0.25-public/source/response/ResponseLaw.lean"
+  ],
+  "7813516eb2af6d075503a8730df864cf2c78b9f6": [
+    "experiments/bsd-balance/prior/PacketResponse.lean",
+    "papers/relational-change-v0.25-public/source/response/PacketResponse.lean"
+  ],
+  "7843e76952244d6bd1e74d48f590114fa9771f35": [
+    "papers/relational-change-v0.25-public/source/extension/JointResponse.lean"
+  ],
+  "785601d20afcd911113c231e3f34d76d5140aa7d": [
+    "papers/horizontal-uniqueness-v0.5/lean/Eta.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Eta.lean",
+    "papers/relational-change-v0.25-public/source/lean/Eta.lean"
+  ],
+  "7857f19f9c67e2caf2c0e01af211b8684998acf7": [
+    "experiments/bsd-balance/prior/ClockSpacing.lean",
+    "papers/relational-change-v0.25-public/source/measures/ClockSpacing.lean"
+  ],
+  "789e6d498be7763cf44d20b6abbbef2203b97ecd": [
+    "papers/relational-change-v0.25-public/source/lean/Transport.lean"
+  ],
+  "78bf49781ccf58c1600620ec70b66bb5574ce522": [
+    "papers/horizontal-uniqueness-v0.5/lean/Joint.lean"
+  ],
+  "79131d4a6c70d10ddcdf62d8b390b69931155b7c": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Accounts.lean"
+  ],
+  "793550db1246975d94667716946f093c4e7673de": [
+    "experiments/bsd-balance/prior/GravityFlow.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/GravityFlow.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/GravityFlow.lean"
+  ],
+  "7a7cd772fee871d88875b5d98c4a1c3f77e3092c": [
+    "experiments/bsd-pendulum/independent-lean/Hankel.lean"
+  ],
+  "7ae41e8ccbac96ba486a5bc50d363e25aff7eebd": [
+    "papers/horizontal-uniqueness-v0.5/lean/Integrated.lean"
+  ],
+  "7af82f3017cd336a874cc55738967419d0b6de33": [
+    "experiments/bsd-balance/prior/SharedBudget.lean"
+  ],
+  "7b0c2e0ed991ed299dd4012c7e870ffb028308ed": [
+    "papers/relational-change-v0.25-public/source/response/NetworkInteraction.lean"
+  ],
+  "7b46c8668acf513c9e045372606b88d0980e28c7": [
+    "papers/relational-change-v0.25-public/source/extension/ElectricPair.lean"
+  ],
+  "7c19b97776887f28cc716d1f274b29e48d4c5188": [
+    "papers/relational-change-v0.25-public/source/lean/Escalas.lean"
+  ],
+  "7cc0725251bd7880829712f8e04c7def36cecba3": [
+    "papers/relational-change-v0.25-public/source/lean/PuenteVII.lean"
+  ],
+  "7d259c234f1e1486724fc387bf6e6e990a1abd9b": [
+    "experiments/bsd-pendulum/independent-lean/Annihilator.lean"
+  ],
+  "7d5e4f70fa3c6c5e9cc5a7e95b8a9657b464c155": [
+    "papers/relational-change-v0.25-public/source/lean/Language.lean"
+  ],
+  "7d5e6066d52a6f553adc308f63861990a7f4069d": [
+    "papers/pendulum-readout-v0.4/sources/lean/Recovery.lean"
+  ],
+  "7d87c09196960515efd6ec36c760cc712eaefc90": [
+    "papers/relational-change-v0.25-public/source/lean/Conjunto.lean"
+  ],
+  "7dd434e59b1e1b000a4ed8c95ff46cf26a36f00c": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Routes.lean"
+  ],
+  "7e13e9780b6b7b07f80370edc506a747060e5de8": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/QuantumWork.lean"
+  ],
+  "7e7636e0f8b24888a566a5c9e536814fd9a4b6cd": [
+    "experiments/bsd-balance/prior/Stationary.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Stationary.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Stationary.lean"
+  ],
+  "7e843b365a1274f162a183250fa3d5098a675afe": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-gravity/RelationalLaw.lean"
+  ],
+  "7f103fb76248cecc743a51c22e6b2cad9ce8db21": [
+    "papers/relational-change-v0.25-public/source/lean/SingleShape.lean"
+  ],
+  "7fa7916d2709cfe8edeb77b0b8ab567c916105d6": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-gravity/TensorLaw.lean"
+  ],
+  "800790695f6f715553ae5a28be4bcc75274d8229": [
+    "experiments/bsd-balance/prior/ClockFlux.lean",
+    "papers/relational-change-v0.25-public/source/response/ClockFlux.lean"
+  ],
+  "807dec52ce91718f4697db610f33f075b516a4f7": [
+    "papers/relational-change-v0.25-public/source/lean/Readout.lean"
+  ],
+  "81eb1b8a94141d79508f3e2ba4c7eaee2e59caec": [
+    "papers/relational-change-v0.25-public/source/geometry/Modulus.lean"
+  ],
+  "822be9109f601baeb09b5b7d15a3d0ed843e035a": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/SourceLaw.lean"
+  ],
+  "82af7645aef7361ac05160bd8b1fe44a1f6ab555": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/ExchangeJoint.lean"
+  ],
+  "82bcb55ec2bd642fc836ec2a0f837863c0c68307": [
+    "papers/relational-change-v0.25-public/source/compatibility/GravityConjectures.lean"
+  ],
+  "830701b90d7871b2e4eb4fb388ca1fc31b8eb540": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Rolling.lean"
+  ],
+  "838312bd4d310cc4e4fa44bc5d2fbcd0e60afa52": [
+    "papers/relational-change-v0.25-public/source/lean/ClockGeometry.lean"
+  ],
+  "85fa34322f82fb6899c5c1ef818c5c660e519c93": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/FieldAction.lean"
+  ],
+  "8624bbc1682b2c7c2d1b558bb6a0b9a327bb8978": [
+    "papers/relational-change-v0.25-public/source/extension/OrderFamily.lean"
+  ],
+  "8628e2acec014255a14ac10b13015e76e98594c4": [
+    "papers/relational-change-v0.25-public/source/composition/RingClosure.lean"
+  ],
+  "863e7df47ed94c6237aedbb15531ca930506f592": [
+    "papers/relational-change-v0.25-public/source/lean/Clock.lean"
+  ],
+  "867e741a6014dcfbdc49df1966c84b533206a829": [
+    "papers/relational-change-v0.25-public/source/composition/SharpFeed.lean"
+  ],
+  "86a02afce0928917751b735bb4179d0de674897b": [
+    "papers/relational-change-v0.25-public/source/lean/Step.lean"
+  ],
+  "86b2eb4bf4b5bcf10faef400f69a5595a1cab28c": [
+    "experiments/bsd-independent/Separation.lean",
+    "experiments/bsd-exactness/prior/Separation.lean",
+    "experiments/bsd-balance/prior/Separation.lean"
+  ],
+  "86e18b262f9c69317d7345006f13bc414a897eab": [
+    "papers/relational-change-v0.25-public/source/extension/ClockGenerator.lean"
+  ],
+  "877403f54d1ba746d7582af2c1fbbc60875a6b54": [
+    "papers/relational-change-v0.25-public/source/joint/Degrees.lean"
+  ],
+  "87ef4dbe2cb73905d2fed56a63f7300f783bf3af": [
+    "papers/relational-change-v0.25-public/source/optical/OpticalResponse.lean"
+  ],
+  "886c9718dcd93991a00dadda0df6676e0b806282": [
+    "papers/relational-change-v0.25-public/source/response/PhysicalTrials.lean"
+  ],
+  "88b509dea964c573b2eacfce5a69530b3fd2c086": [
+    "experiments/bsd-balance/prior/FieldBridge.lean",
+    "papers/relational-change-v0.25-public/source/joint/FieldBridge.lean"
+  ],
+  "88c9a8517c82dc71276dfc606bc9fee169200e90": [
+    "papers/relational-change-v0.25-public/source/reciprocity/ThermalCycle.lean"
+  ],
+  "891f5145abc5055240563a42c3ee11a2ae142d3f": [
+    "papers/relational-change-v0.25-public/source/exchange/clock-free-exchange/proofs/CommonGain.lean"
+  ],
+  "89b5226f956cee72add883553362238e36239d90": [
+    "papers/relational-change-v0.25-public/source/lean/DimensionVII.lean"
+  ],
+  "8a065ccbf8cb83c44b48226f5761cde1a952fde0": [
+    "experiments/bsd-balance/prior/PlateSource.lean"
+  ],
+  "8c509a5356fdcf4c1433bd497c06647f874391bc": [
+    "experiments/bsd-balance/prior/Forecast.lean",
+    "papers/relational-change-v0.25-public/source/joint/Forecast.lean"
+  ],
+  "8d923acc7837e6e96f89fb5470ae3066013e2826": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/QuantumSource.lean"
+  ],
+  "8e4de3b927fa3a12c171de5e61df590588d0ac8f": [
+    "experiments/bsd-balance/prior/ThreeRoutes.lean"
+  ],
+  "8e972fd5434c47d40ec8dc624e81189c5b742f2f": [
+    "papers/relational-change-v0.25-public/source/extension/MarkedPairing.lean"
+  ],
+  "8ec9966d5424b94e9b5dcd912b3b1b774aa8629f": [
+    "experiments/bsd-balance/prior/PhaseResponse.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/PhaseResponse.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/PhaseResponse.lean"
+  ],
+  "8f9f282635dbe9fadca8efc1b2f293b3d2740939": [
+    "papers/relational-change-v0.25-public/source/lean/AxialVII.lean"
+  ],
+  "9160dc5e8bb4497222f0d0055a3c4c1c83d9c482": [
+    "papers/relational-change-v0.25-public/source/lean/SalidaVII.lean"
+  ],
+  "92878ca1a70886cb30fc4593adf4ce61dcc8d896": [
+    "papers/relational-change-v0.25-public/source/lean/Thermal.lean"
+  ],
+  "945409b77a4946b9d562de1df1b0066d8f946d55": [
+    "papers/relational-change-v0.25-public/source/gravity/Audit.lean"
+  ],
+  "9496bafc8057c7630b522a75ba963452d2774962": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Feedback.lean"
+  ],
+  "9499df79144f63d9831064342a62087b96126c96": [
+    "papers/relational-change-v0.25-public/source/lean/Synthesis.lean"
+  ],
+  "9510a6b973509363ee95fb8da9223e10d798fa81": [
+    "experiments/bsd-balance/prior/LocalFields.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/LocalFields.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/LocalFields.lean"
+  ],
+  "9551a44f5c999ae3f82e1ebd3756b3a41d59fee9": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/TransportRates.lean"
+  ],
+  "960224c1150809586f47ef7b472eb86c3cd1bd79": [
+    "experiments/bsd-balance/prior/RadialGravity.lean",
+    "papers/relational-change-v0.25-public/source/response/RadialGravity.lean"
+  ],
+  "9629bd578880b6ced690ff6b4400d91af72396e6": [
+    "papers/pendulum-readout-v0.4/sources/lean/PenduloVII.lean"
+  ],
+  "9692f210bdf0290ac8877b13fea19b5a0593b2ed": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/SparseClocks.lean"
+  ],
+  "98056a5f0b4f0f4c0ed46258e3e13edf2921d5aa": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/ExchangeRefinement.lean"
+  ],
+  "982894d5f159d8f32e865c64ddfc8ee26c40e115": [
+    "papers/relational-change-v0.25-public/source/lean/Principios/Logic.lean"
+  ],
+  "9881c4c45271034d0870fadb9737c41b44d30d76": [
+    "papers/relational-change-v0.25-public/source/lean/Contrasts.lean"
+  ],
+  "98ace98a0a949615bcb176c9abc90d21afdd7cac": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/RateBalance.lean"
+  ],
+  "98cd7a187031cdcbc8967a341eec58efb387f68a": [
+    "papers/relational-change-v0.25-public/source/composition/FiveReadings.lean"
+  ],
+  "9a01a478711c23f5e0f7c259751b11fb7a65f3c5": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Coupled.lean"
+  ],
+  "9a0c72eed13a59e6405a8bc0bf71fb0140126443": [
+    "papers/relational-change-v0.25-public/source/normalization/OccupationOrbit.lean"
+  ],
+  "9a34cec7e4accf064e7e17a932f848a3d48119b0": [
+    "experiments/bsd-exactness/Ordinary389.lean"
+  ],
+  "9bb3df1f7b29a17207783491d058e66a2b002327": [
+    "papers/relational-change-v0.25-public/source/lean/Local.lean"
+  ],
+  "9bdbba1a821d4d5f6e5c9d80773fb9315019a005": [
+    "papers/relational-change-v0.25-public/source/compatibility/ScaleDegree.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/ScaleDegree.lean"
+  ],
+  "9d157efc72a00f828372ffa8921536434464530d": [
+    "papers/relational-change-v0.25-public/source/geometry/Propagator.lean"
+  ],
+  "9d7d82af6320ec4f4e9b97b26e928320963c77a1": [
+    "experiments/bsd-independent/ArithmeticSide.lean",
+    "experiments/bsd-exactness/prior/ArithmeticSide.lean"
+  ],
+  "9dcc2f3bee28732c40b709405d7ecca2022db0a0": [
+    "papers/relational-change-v0.25-public/source/lean/Hopf.lean"
+  ],
+  "9e5a41d036598ad36b60ec731e4bb27a0e6eb324": [
+    "papers/relational-change-v0.25-public/source/lean/Interaction.lean"
+  ],
+  "9e9723cbafbc56694c9280afed0d2a18d6fb55a7": [
+    "papers/relational-change-v0.25-public/source/lean/Selection.lean"
+  ],
+  "9f9252302732ae0527e0dc9ee9939ff638cced46": [
+    "papers/relational-change-v0.25-public/source/normalization/SpinPhase.lean"
+  ],
+  "a0811f24e94ac509a70e54034957523a59872bb2": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Mechanics.lean"
+  ],
+  "a09eb4681658035bbaf84757b477da362a152138": [
+    "papers/horizontal-uniqueness-v0.5/lean/Flex.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Flex.lean",
+    "papers/relational-change-v0.25-public/source/lean/Flex.lean"
+  ],
+  "a0a4b6d87ae2fba59a8e6febacc61c4dec99104e": [
+    "experiments/bsd-balance/prior/Sectors.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Sectors.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Sectors.lean"
+  ],
+  "a0d649d698a503c4a6b94abac250113eab8c306f": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/ThreeWaves.lean"
+  ],
+  "a0d85b2cb0dc7310bc8108ce7efbe3b2270e4e57": [
+    "experiments/bsd-balance/prior/FieldCalibration.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/FieldCalibration.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/FieldCalibration.lean"
+  ],
+  "a179799e9e32dae98a61633a8e7ffcb8b6dc5c41": [
+    "papers/relational-change-v0.25-public/source/lean/Bloque.lean"
+  ],
+  "a1a302f03d4161ee2eac0d9c17f6f4f9a4a6422f": [
+    "experiments/bsd-balance/SpectralAnchor.lean"
+  ],
+  "a1cb0f7d75773c71dfc7a8e8835eca41f33d69eb": [
+    "experiments/bsd-exactness/ShaSide.lean"
+  ],
+  "a1e6715c1752411093a5868666bfec8f19f4321a": [
+    "papers/relational-change-v0.25-public/source/compatibility/EventTime.lean"
+  ],
+  "a1f97e436d7020d341f26447fb52490d3c936d39": [
+    "papers/relational-change-v0.25-public/source/measures/RadiationInvariant.lean"
+  ],
+  "a31c2b316483d6cdd6dfeceacb4084231dfee89b": [
+    "papers/relational-change-v0.25-public/source/lean/RateTest.lean"
+  ],
+  "a35b8860c5183d959a1fd2ebfc5c9e9d0d6c941c": [
+    "papers/relational-change-v0.25-public/source/forward/SixBridge.lean"
+  ],
+  "a419cbf425b5e361d9b56e82432892d0fc986ee1": [
+    "papers/relational-change-v0.25-public/source/lean/Quantum.lean"
+  ],
+  "a440baef3a47a46bffa84db1a8e612acf4d35439": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/Pairs.lean"
+  ],
+  "a4ecb20d1d3b7810b06f8a4d13a28e7bbaa44a8a": [
+    "papers/horizontal-uniqueness-v0.5/lean/Turns.lean"
+  ],
+  "a53fb730f8bae0db966072393f660ac1d4f1fd3c": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/SectorSelection.lean"
+  ],
+  "a57160798bc89b1db5d37045503af3d88067578b": [
+    "papers/relational-change-v0.25-public/source/lean/ClockGradient.lean"
+  ],
+  "a5b3be2b1cd7d9f67730ccd8423af77fd10c093c": [
+    "experiments/bsd-balance/prior/Symmetry.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/Symmetry.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Symmetry.lean"
+  ],
+  "a5d66be83e8726f81476f754d4bdd67f17e76671": [
+    "papers/relational-change-v0.25-public/source/normalization/Latitude.lean"
+  ],
+  "a77ad466518aad99fb9cd69a49658a93a6a64c47": [
+    "papers/relational-change-v0.25-public/source/lean/EscalaVII.lean"
+  ],
+  "a7b952f539265637e94c828ec401482883a74de9": [
+    "experiments/bsd-balance/prior/StaticField.lean",
+    "papers/relational-change-v0.25-public/source/joint/StaticField.lean"
+  ],
+  "a81ff1a917632c558552f4d144df468c34e07ed0": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Readout.lean"
+  ],
+  "a8c6698a438e255c190b6f4725581ad0ad8d467d": [
+    "papers/relational-change-v0.25-public/source/compatibility/CommonReadout.lean"
+  ],
+  "a9f4bbfacdb520b737d719e06e4d1dcaa4373210": [
+    "papers/relational-change-v0.25-public/source/compatibility/ScaleOrbit.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/ScaleOrbit.lean"
+  ],
+  "aa9c30d3be9cbd369fcdc796fc4911679b97c1ee": [
+    "papers/relational-change-v0.25-public/source/lean/Kernel.lean"
+  ],
+  "ab43529a9be4eddee845d70ae23b5e19c21b7336": [
+    "experiments/bsd-independent/AnalyticSide.lean"
+  ],
+  "ab7b56b1bdc85e4dd0fed4f03720c0c34941818d": [
+    "experiments/bsd-balance/prior/EinsteinFlow.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/EinsteinFlow.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/EinsteinFlow.lean"
+  ],
+  "ab9fb8141f9fdcb9125cfcbdedbfd2b51d7fadf6": [
+    "papers/relational-change-v0.25-public/source/geometry/BlochOrder.lean"
+  ],
+  "abe3c1a54bd7c412e0d2f8eda7b82b72e8548d2e": [
+    "experiments/bsd-independent/Manin389.lean"
+  ],
+  "ac161b5183a0c2a8ebed9aecc2c030b64c11b8b9": [
+    "experiments/bsd-exactness/HiddenKernel.lean"
+  ],
+  "acc4fcc3a402cea1cba000c2e941ac2d2eeed5ee": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/CommonRecord.lean"
+  ],
+  "ace75c4953c5d45b6e239e5bf1ae3dfa35b93302": [
+    "papers/relational-change-v0.25-public/source/lean/SingleLoad.lean"
+  ],
+  "ad6a233e3f8fd48dec018a9bd6b649bdb28a8367": [
+    "papers/relational-change-v0.25-public/source/lean/Determinista.lean"
+  ],
+  "ad782adb1d1c7706c6c8b3509ffc23259b568ff7": [
+    "papers/horizontal-uniqueness-v0.5/lean/Windows.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Windows.lean",
+    "papers/relational-change-v0.25-public/source/lean/Windows.lean"
+  ],
+  "af29bdfebc991271cb2091bd27161281db6e5346": [
+    "papers/relational-change-v0.25-public/source/lean/DimensionLaw.lean"
+  ],
+  "b08612960bd3c3cd4357f97717f7f8f2372fd960": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/ShareWitness.lean"
+  ],
+  "b09cc034f332ea4f23c4b1543b4dc7473a24243f": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/ClockError.lean"
+  ],
+  "b0f211145491bfca4f54bb34ca9eeb685e51bc9e": [
+    "experiments/bsd-balance/prior/QuantumScale.lean",
+    "papers/relational-change-v0.25-public/source/joint/QuantumScale.lean"
+  ],
+  "b12eef1cb2309cd86eb593d06720d6a3ac49f686": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/CommonCone.lean"
+  ],
+  "b1ccd69ed52f410110a2896b615d35df264896dd": [
+    "papers/relational-change-v0.25-public/source/exchange/clock-free-exchange/proofs/Range.lean"
+  ],
+  "b1e8d3dadacfe6501ba8afda2595013368a08b90": [
+    "experiments/bsd-balance/prior/RelEinstein.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/RelEinstein.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/RelEinstein.lean"
+  ],
+  "b259a25c2e9edc21ac0243ad43c3abab06a80457": [
+    "papers/relational-change-v0.25-public/source/lean/Realization.lean"
+  ],
+  "b34d034320106958c0bf81bde5f280146827ec82": [
+    "experiments/bsd-balance/prior/Principios/Records.lean",
+    "papers/relational-change-v0.25-public/source/lean/Principios/Records.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Principios/Records.lean"
+  ],
+  "b4705eff3720d979faa0d4fe58088b6b32bc752a": [
+    "papers/relational-change-v0.25-public/source/lean/ProbeTests.lean"
+  ],
+  "b5f1300ee49090500b8084d1c94472a384689d65": [
+    "experiments/bsd-exactness/OrderedProbe.lean"
+  ],
+  "b6fbe04ac893909b5bd4a2e5c92a80e749f656de": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/ClockRecovery.lean"
+  ],
+  "b8609eea4b439868587dde355d9a892d9ec03592": [
+    "papers/horizontal-uniqueness-v0.5/lean/Guide.lean"
+  ],
+  "b95dbfe97bd00495b48b7d65c9a2c0735df16d5d": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/FormComposition.lean"
+  ],
+  "b9c9a81dfa9624fbbf30fe2eb1de62f84a26c17c": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/GaussAnnulus.lean"
+  ],
+  "ba41b5e4f1d275ebe0f7066b10e0b47c3942368f": [
+    "papers/relational-change-v0.25-public/source/gravity/GravityContrast.lean"
+  ],
+  "ba5e8a8148cb5a760cb123616d2b07f7186d0abd": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/ThreeLive.lean"
+  ],
+  "baa67f37a7c01a230d5bf1a9a9fb10013eea8a3f": [
+    "papers/relational-change-v0.25-public/source/lean/Response.lean"
+  ],
+  "bac3af64c0847a4fa19eb0c5be4707a6e50f235f": [
+    "experiments/bsd-balance/prior/ScaleData.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/ScaleData.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/ScaleData.lean"
+  ],
+  "bc6ab03e4fca191af4ea20e17cf7e9852ffd05d9": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/StellarRates.lean"
+  ],
+  "bcc48a8e038849b85825be5d51a4326875e61138": [
+    "papers/relational-change-v0.25-public/source/lean/Protocol.lean"
+  ],
+  "bd30297ce160d6070687b463e29e3809f4456cd6": [
+    "experiments/bsd-balance/TwistBalance.lean"
+  ],
+  "be293ad79b4dd01f1e65f9f13f3f65fcea10ca08": [
+    "papers/relational-change-v0.25-public/source/lean/AccountBridge.lean"
+  ],
+  "be3b89debec07d37cc3ea604104fe8f55b5506fb": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Together.lean"
+  ],
+  "be890f0d97d715139804479cd4e463f683ba31dd": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/Reservoir.lean"
+  ],
+  "bfc41dd032758bd755940cd0b8a446fd45dbe9f4": [
+    "papers/relational-change-v0.25-public/source/gravity/MetricLocal.lean"
+  ],
+  "bfe2dd5da3b30557619e01151a282b3b8a147cf2": [
+    "papers/relational-change-v0.25-public/source/forward/DriveMap.lean"
+  ],
+  "c1549d7d1dd677b926e19b9db8dc8d1d81d50c4e": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/TidalReadout.lean"
+  ],
+  "c1c54519844690e5812b0c4ba3fadc6b08d3631e": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/UniversalGravity.lean"
+  ],
+  "c3090739d1110dcff37e1dd61ba18cb1fd671a2e": [
+    "papers/relational-change-v0.25-public/source/lean/Lazos.lean"
+  ],
+  "c30c4278dff05764ec727a94d816e1ecf67d565d": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/ThermalStress.lean"
+  ],
+  "c37d2d75a4b2b2706b66a1f5765e764c81bb3743": [
+    "experiments/bsd-balance/prior/SourceODE.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/SourceODE.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/SourceODE.lean"
+  ],
+  "c4123f67344f9db551808542376290bb13e6c4be": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/ActionInterval.lean"
+  ],
+  "c427c4258e0ec14c2c2b408057c747d1def72682": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Lapse.lean"
+  ],
+  "c491fb3ec6397e142b5b7f2646e91570e136d619": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/MaxwellStress.lean"
+  ],
+  "c50d7e6c457393a2e34f0be46cc0300524e7ec10": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/WaveLift.lean"
+  ],
+  "c54f6fd1d77da3c6ed07c0e02d66b18866bf3083": [
+    "experiments/bsd-pendulum/independent-lean/Adaptive.lean"
+  ],
+  "c593d62f02a9337b6d482f3bf48623d8347cc069": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/QuantumWitness.lean"
+  ],
+  "c63982b0138cc5eb1098cfb0c2652ff1c4aac36e": [
+    "papers/relational-change-v0.25-public/source/geometry/Surface.lean"
+  ],
+  "c6fcd331dc4bcde47e1d291730654d1df6b44b9b": [
+    "experiments/bsd-balance/prior/LocalScale.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/LocalScale.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/LocalScale.lean"
+  ],
+  "c746b2d5902b0feb3e34788a2fbce0dcc51d971f": [
+    "papers/relational-change-v0.25-public/source/joint/ShortScan.lean"
+  ],
+  "c74db26f5c6ea63cceb903a305af153c1950c886": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/MassTest.lean"
+  ],
+  "c78aaeeb2270d15c3c182b93c0d0ebef99d3a3b4": [
+    "papers/relational-change-v0.25-public/source/lean/BrazosVII.lean"
+  ],
+  "c7de189b4d09ba7fafcfd8d4ed0a60a6616f7d90": [
+    "papers/horizontal-uniqueness-v0.5/lean/Radar.lean"
+  ],
+  "c7efdb1a46660a1f530c3b5512aae56ecf886f79": [
+    "papers/relational-change-v0.25-public/source/lean/Source.lean"
+  ],
+  "c80ec77ffd6649aa565b2acf456e60570916cb36": [
+    "experiments/bsd-balance/prior/FreeCoefficients.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/FreeCoefficients.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/FreeCoefficients.lean"
+  ],
+  "c8ed9961bb59d1c598e1ce9d5901e7a83d1ac493": [
+    "experiments/bsd-independent/Modelos.lean",
+    "experiments/bsd-exactness/prior/Modelos.lean",
+    "experiments/bsd-balance/prior/Modelos.lean",
+    "papers/relational-change-v0.25-public/source/lean/Modelos.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Modelos.lean"
+  ],
+  "c97d69c4f30f92b9453ea22461a646e45008cacc": [
+    "papers/relational-change-v0.25-public/source/response/BranchTest.lean"
+  ],
+  "ca039b3dd607e8bdf2c4ce611a66f4cbbdc74d77": [
+    "experiments/bsd-balance/prior/CrossOrbit.lean",
+    "papers/relational-change-v0.25-public/source/joint/CrossOrbit.lean"
+  ],
+  "ca580c502d3b20b041901c196b8ee1a7599659a6": [
+    "experiments/bsd-exactness/ExactArea.lean"
+  ],
+  "cad244e7e2a8239182f0dc02ef02870e45fb6d7d": [
+    "papers/relational-change-v0.25-public/source/response/MathComparison.lean"
+  ],
+  "cb5e73b1cfa90996871f385ff2a106ae42abaac9": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/Universal.lean"
+  ],
+  "cb6b5eec85006c5888c8be8aeb6f5355d4592317": [
+    "papers/horizontal-uniqueness-v0.5/lean/AuditCore.lean"
+  ],
+  "cbb77dd0d2ab6b077e5fd07c2eabd629ed8cf398": [
+    "papers/relational-change-v0.25-public/source/lean/Unified.lean"
+  ],
+  "cc40a60bb7bd357e397a3b2c95bacd7bc15d6101": [
+    "papers/relational-change-v0.25-public/source/lean/Balance.lean"
+  ],
+  "cc4faaae9eee02e535694de8d6f9989b79e3b9d8": [
+    "experiments/bsd-exactness/TorsionProbes.lean"
+  ],
+  "ccf8fa7310770c7713bed78887abe88a53c5257a": [
+    "experiments/bsd-balance/prior/ScaleBalance.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/ScaleBalance.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/ScaleBalance.lean"
+  ],
+  "cd41d10125095059c6dfd55b02b99b0565fb2b88": [
+    "papers/relational-change-v0.25-public/source/lean/PlanoVII.lean"
+  ],
+  "cd74d8791c1289a5a48d89b26b1dc4a123c2f166": [
+    "papers/relational-change-v0.25-public/source/composition/CouplerComposition.lean"
+  ],
+  "cd812c6e915a2e6a9996003c6046930f70f603e8": [
+    "papers/relational-change-v0.25-public/source/compatibility/InternalScan.lean"
+  ],
+  "cda980ce2807dc0d07112a3d53e5c45bc4d8a6f4": [
+    "papers/relational-change-v0.25-public/source/lean/Enlace.lean"
+  ],
+  "cdfe56903983a0a31704f2b3103adef1589bd9f3": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Channels.lean"
+  ],
+  "ce1898cb24442bf30d02ce7c902c8f5a85e349d3": [
+    "papers/relational-change-v0.25-public/source/exchange/clock-free-exchange/proofs/LedgerBalance.lean"
+  ],
+  "ce1f4e1ecba8aedbe5a63cf4760e5c315edc2b48": [
+    "experiments/bsd-balance/prior/Multipliers.lean",
+    "experiments/bsd-pendulum/selective-followup/Multipliers.lean"
+  ],
+  "ce2e6e54eecd3245eb11ffbfc1b435d5dddc0eda": [
+    "papers/relational-change-v0.25-public/source/lean/Transporte.lean"
+  ],
+  "cea816db6fbe91d8149b3f0ce7089b5023a084a0": [
+    "papers/relational-change-v0.25-public/source/forward/SixPaths.lean"
+  ],
+  "d0183886a05a9dc5c250185b921a6453efb75019": [
+    "experiments/bsd-balance/prior/ActionCore.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/ActionCore.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/ActionCore.lean"
+  ],
+  "d0c6d4f17b4632ec4645ad14fde9e9b033d06f90": [
+    "papers/relational-change-v0.25-public/source/lean/Refinement.lean"
+  ],
+  "d1b193e00b6a7913871d35747ce5779d0115fc6a": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/ObservableAction.lean"
+  ],
+  "d2ba0afd9efe2ec756a4fdead1acdeb857db967b": [
+    "papers/relational-change-v0.25-public/source/composition/FeedComposition.lean"
+  ],
+  "d2f639aad895e0a4b42c48a831362f2e84e8de8f": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/CouplingScales.lean"
+  ],
+  "d31f7cd5550788f4276451266887d0e3e303299b": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/Unmarked.lean"
+  ],
+  "d3dfd45eb2e97e84ea4022dcd6da9bfe41f32723": [
+    "papers/relational-change-v0.25-public/source/geometry/ScaleCheck.lean"
+  ],
+  "d4d4e2c4fbe8a0731f2004964fb1442d86924e86": [
+    "papers/relational-change-v0.25-public/source/lean/EjesVII.lean"
+  ],
+  "d598b2145e292c309ea1eb3476df331a4251ecc5": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Coupled.lean"
+  ],
+  "d5bb5c807dcea79a99ffa6146ee424556e95b986": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/JointDynamics.lean"
+  ],
+  "d5c02822892cdbe0bcbdd17e3288760c8d804cbc": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/LagrangeDynamics.lean"
+  ],
+  "d6475c656e9a2bf116348e1774a1429e297e8b4b": [
+    "papers/horizontal-uniqueness-v0.5/lean/EnergyTransfer.lean"
+  ],
+  "d68fd454702b9c7a04a4b3b319b3fbafd9725c00": [
+    "experiments/bsd-balance/prior/RelSchrodinger.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/RelSchrodinger.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/RelSchrodinger.lean"
+  ],
+  "d6ad52d548808aa337e27717707dd92c7e0b1f3d": [
+    "papers/relational-change-v0.25-public/source/lean/Circle.lean"
+  ],
+  "d78f0f8865afa97fc00eb7052dc75b24dde4dfdb": [
+    "experiments/bsd-balance/prior/FieldExistence.lean"
+  ],
+  "d79788d0c3e8b45ef077d8bab4c7f38fa81cbce5": [
+    "papers/relational-change-v0.25-public/source/lean/Unification.lean"
+  ],
+  "d801e4c08fd53b646bc56f44943d2c278d582dba": [
+    "experiments/bsd-balance/prior/Localization.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Localization.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Localization.lean"
+  ],
+  "d86be52b30d922a8e08b48fb4bbdf50829012a39": [
+    "papers/relational-change-v0.25-public/source/lean/PlanosVII.lean"
+  ],
+  "d893c2a08cc269604cbf010b4f4a352738a0cf02": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/FiniteBounds.lean"
+  ],
+  "d914af9d0515b7c7a1b4b62e267ffed5f74e082f": [
+    "papers/relational-change-v0.25-public/source/exchange/energy-distribution/proofs/RouteGrouping.lean"
+  ],
+  "d9edcee8ae42e3c14c57f8ef36dab3a847726d7b": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/IntervalLink.lean"
+  ],
+  "da1f05e788c8254807fa61976803d857520a2928": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/MaxwellVariation.lean"
+  ],
+  "da75e2eec607ba3b640a2ebf140f9b597a30986c": [
+    "papers/horizontal-uniqueness-v0.5/lean/Consequences.lean"
+  ],
+  "db9e6033857c5a3b142cf907b4e0b194dc403fe2": [
+    "papers/relational-change-v0.25-public/source/lean/Higher.lean"
+  ],
+  "dd4e72c3d6dc85dfd23fd2522d95d3a0a18e74a3": [
+    "papers/relational-change-v0.25-public/source/lean/EdgeTrace.lean"
+  ],
+  "ddf17e57ae656ebfbcfda144c77b5f3154d46562": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/FeedbackTest.lean"
+  ],
+  "de178acdd42e57a0fb34903c5f22d14e90c63c1f": [
+    "papers/relational-change-v0.25-public/source/lean/Criterion.lean"
+  ],
+  "de47b5ebd27ca4d7c636eab0c31092f1d36f5d43": [
+    "experiments/bsd-balance/prior/ResponseNetwork.lean",
+    "papers/relational-change-v0.25-public/source/response/ResponseNetwork.lean"
+  ],
+  "de57e3bb15be2bf5f2ae3ecf410c7463772185e0": [
+    "papers/relational-change-v0.25-public/source/normalization/Transverse.lean"
+  ],
+  "de678120a96c14abe27a079370dc37f72f7de9e1": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/ExchangeRates.lean"
+  ],
+  "deb9bd512de8c4ba0d1730a3a4f4a5d8a062b528": [
+    "papers/relational-change-v0.25-public/source/lean/Ground.lean"
+  ],
+  "deee1b1d9f8679b7db2d08cb50e4707b087ef1c6": [
+    "papers/relational-change-v0.25-public/source/extension/CycleFamily.lean"
+  ],
+  "e0768fe7cc800d1ab5def2b8fafe379fecbfacf2": [
+    "papers/relational-change-v0.25-public/source/response/ExponentialInteraction.lean"
+  ],
+  "e0cbd49668302ccc97abe176fc9baf2457f2c9d1": [
+    "experiments/bsd-balance/prior/PlateAudit.lean"
+  ],
+  "e10de8cecab607e25251c20932c8d347730da3df": [
+    "papers/pendulum-readout-v0.4/sources/lean/LogRecovery.lean"
+  ],
+  "e13af30f209424743b874e7579b91428ff664b78": [
+    "experiments/bsd-balance/prior/InternalClock.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/InternalClock.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/InternalClock.lean"
+  ],
+  "e1794bc362173de91da10bdd48f96f23f0eed968": [
+    "papers/horizontal-uniqueness-v0.5/lean/Closure.lean",
+    "papers/pendulum-readout-v0.4/sources/lean/Closure.lean",
+    "papers/relational-change-v0.25-public/source/lean/Closure.lean"
+  ],
+  "e262bacdd0d9acb7c6977e9b0c754ea80a59c69b": [
+    "papers/horizontal-uniqueness-v0.5/lean/Stability.lean"
+  ],
+  "e2d1a1efed916e6b0b83e310bde124635b052b84": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Relational.lean"
+  ],
+  "e2f97a610f74182016718e95733b6a1136441198": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/EchoForm.lean"
+  ],
+  "e372ba8a1c17b05b9b3279b7353eeec1a3bf765d": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Experiments.lean"
+  ],
+  "e48fc925426f6a5c0d648e74aef7617d1b7b2a16": [
+    "experiments/bsd-exactness/TightMesh.lean"
+  ],
+  "e4bb53e55571f77b19e0c96d4065cb6c6c6beae6": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/FreeStationary.lean"
+  ],
+  "e4d1382a44991b47ceb05edfa2238465a21811d6": [
+    "papers/relational-change-v0.25-public/source/composition/FixedPower.lean"
+  ],
+  "e523972d455561e3d32655b5c6c8812dbb8fecf0": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/SectorClock.lean"
+  ],
+  "e54f62a09cce6eeaa8147963fb766deba86e33fd": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Spin.lean"
+  ],
+  "e6003e4fbe08ccc8c5e87196ad386c123b05c2cd": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-sources/Radiation.lean"
+  ],
+  "e6588aa13b18d37073187b87071fd871575870e9": [
+    "papers/relational-change-v0.25-public/source/lean/Rigidity.lean"
+  ],
+  "e67d861b6856d5f5dde817345c0ec1629cf906c5": [
+    "papers/relational-change-v0.25-public/source/lean/Link.lean"
+  ],
+  "e6de445b67ee9580b174af51b619a2b7e22cf8bd": [
+    "papers/relational-change-v0.25-public/source/composition/ThermalComposition.lean"
+  ],
+  "e77006eaac716d34dc2a5f8d3155302e21e8bedf": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Residuals.lean"
+  ],
+  "e82d658bd93c64655e0893b2b3b11e4eafbbb990": [
+    "papers/relational-change-v0.25-public/source/planck/ShotBudget.lean"
+  ],
+  "e86ad5bd933ce0ccac0c66bbebdd5ca43459dbd9": [
+    "papers/relational-change-v0.25-public/source/thermal/ThermalBridge.lean"
+  ],
+  "e999f0a6f5a9fd6f7a71dfbd3c515140a5df8fd3": [
+    "papers/horizontal-uniqueness-v0.5/lean/Reverse.lean"
+  ],
+  "e9e03e36fba5d800a4647888facb49eadd53a512": [
+    "papers/relational-change-v0.25-public/source/lean/Chebyshev.lean"
+  ],
+  "ea1531000aa2bebba228f1ebeff99255d410e033": [
+    "papers/relational-change-v0.25-public/source/compatibility/ClockNetwork.lean"
+  ],
+  "eac1baeb1af5229cce529f56b78ed8421f9afecd": [
+    "papers/relational-change-v0.25-public/source/response/BinaryWindow.lean"
+  ],
+  "eb05d593be2cb55cf4fa2b95ea8ecc3d53837664": [
+    "papers/relational-change-v0.25-public/source/normalization/ProjectiveWeight.lean"
+  ],
+  "eb2771c0f2d04792617b14c601ca78e0696a5953": [
+    "papers/relational-change-v0.25-public/source/lean/BlochVII.lean"
+  ],
+  "eb3e8432f1774ebfbac68e865bb73a8410e29b2e": [
+    "experiments/bsd-balance/prior/PlateLink.lean"
+  ],
+  "ebf9fe23685d2a25a5fd4643ad7872386356a1d3": [
+    "papers/relational-change-v0.25-public/source/thermal/ReciprocalHeat.lean"
+  ],
+  "ec4ecf3fef46d69ef9da69657001f9ad17898471": [
+    "papers/relational-change-v0.25-public/source/lean/Coupling.lean"
+  ],
+  "ed35c4145505173e2e0a4c5198bccabb7ba9ac17": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-action/Modes.lean"
+  ],
+  "ed6b7b2ab9f95853749060945f2e468fda1624ce": [
+    "papers/horizontal-uniqueness-v0.5/lean/Union.lean"
+  ],
+  "ede76180b335b3646699e7b7410cfdea8783f6f8": [
+    "experiments/bsd-pendulum/independent-lean/Robust.lean"
+  ],
+  "ee7ec024be86156cfc7176ba39ab71af48f8b5bd": [
+    "papers/relational-change-v0.25-public/source/composition/ReviewTests.lean"
+  ],
+  "ee87e9f025a302c50f96e5c7113d8a39e3ee6f96": [
+    "papers/relational-change-v0.25-public/source/lean/ToroVII.lean"
+  ],
+  "eed8ddb2b9cd17410dae9cb705365e2eef869f4d": [
+    "papers/relational-change-v0.25-public/source/lean/FrecuenciasVII.lean"
+  ],
+  "ef6b3617308c7816884d0d24c1d6e025df91ca7f": [
+    "experiments/bsd-balance/prior/FluxPairs.lean",
+    "papers/relational-change-v0.25-public/source/joint/FluxPairs.lean"
+  ],
+  "efb13083b9dec32ff7896c77163fa0ed9b411626": [
+    "experiments/bsd-balance/prior/NewtonClock.lean",
+    "papers/relational-change-v0.25-public/source/compatibility/NewtonClock.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/NewtonClock.lean"
+  ],
+  "efc8ed402b78dfeb72a2cd155069fcb465598960": [
+    "experiments/bsd-balance/prior/Backreaction.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/Backreaction.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Backreaction.lean"
+  ],
+  "f005d372fac01e1a268eb86c6eda1972522f4590": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/JointSelection.lean"
+  ],
+  "f10337a410d4564fbab34b0af9f96530a7696282": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/Bridge.lean"
+  ],
+  "f12f59e3a35d55621aa87ce2b742fa261b4225d6": [
+    "experiments/bsd-balance/prior/Radiation.lean",
+    "papers/relational-change-v0.25-public/source/dynamics/relational-field/Radiation.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Radiation.lean"
+  ],
+  "f2a88898688e2d020f9ece33d044c9d929c3b142": [
+    "papers/relational-change-v0.25-public/source/lean/Sphere.lean"
+  ],
+  "f3e899eb0eb7c5a1ea7afb4900ec6937f66e98d5": [
+    "papers/relational-change-v0.25-public/source/response/RelaxedMediator.lean"
+  ],
+  "f403a6d2735dfe79eabb9e8ddfa727f4ea482a32": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/Prediction.lean"
+  ],
+  "f416a21b0ac41aebc6dc599d2776bc9c239cfbf3": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/EchoTides.lean"
+  ],
+  "f43254eb426f3592b1400486b8595b1d5f9182ea": [
+    "papers/relational-change-v0.25-public/source/compatibility/Monodromy.lean"
+  ],
+  "f51cea982aaf527a82a11a94673ae7a0aab2de0a": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-clocks/SmoothEcho.lean"
+  ],
+  "f647e6063a5b06d0e6a2d6db6c1ef989e97411a6": [
+    "experiments/bsd-balance/prior/Exterior.lean",
+    "papers/relational-change-v0.25-public/source/normalization/prior/Exterior.lean",
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-covariance/Exterior.lean"
+  ],
+  "f68ae31b41edbd7d7621c92ef34617880e719e28": [
+    "papers/relational-change-v0.25-public/source/lean/Observable.lean"
+  ],
+  "f6d2fbda9a350ad1b84eab66668015d4ae9e4d57": [
+    "papers/relational-change-v0.25-public/source/dynamics/relational-backreaction/TwoStates.lean"
+  ],
+  "f7403b459053b26f8b5e670d5a3d52aeda865e4f": [
+    "experiments/bsd-balance/prior/OperationalModels.lean",
+    "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+  ],
+  "f845422132966b66acc6358d17c9bead51538a2e": [
+    "papers/relational-change-v0.25-public/source/lean/Release.lean"
+  ],
+  "f852d9eeb6def528dcfee9f3e2cc0b1666c3cab8": [
+    "papers/relational-change-v0.25-public/source/lean/CiclosVII.lean"
+  ],
+  "f859131f9182ac89690a88897c56dce33cdfa782": [
+    "experiments/bsd-balance/prior/ExchangeSpan.lean"
+  ],
+  "f90b9d492bd92299dc58c2863936947987f208e4": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/IndependentLapse.lean"
+  ],
+  "f9786e637a952662843743a542c67bddae4d4932": [
+    "experiments/bsd-pendulum/independent-lean/Gaussian.lean"
+  ],
+  "f9a10f87fe0caebe7f02486d7befa3458d0519ea": [
+    "experiments/bsd-balance/prior/CompositionLimits.lean"
+  ],
+  "f9d6cfe5acdb7aa94d8d34b528f83553421d30ec": [
+    "papers/relational-change-v0.25-public/source/lean/Dissipation.lean"
+  ],
+  "fa0d2681959ba20a4c0a924f04027132d4923b5d": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-selection/ActionObstruction.lean"
+  ],
+  "faa23ef51be12dc177cbb832e70d5e4595c67e93": [
+    "papers/horizontal-uniqueness-v0.5/lean/Transfer.lean"
+  ],
+  "fb0f172d3c3a3772310595c8dc5a4a56ed120a7f": [
+    "papers/relational-change-v0.25-public/source/optical/JointRings.lean"
+  ],
+  "fb55187e7218f301e89bcabdebe8db59bf7b2341": [
+    "papers/relational-change-v0.25-public/source/lean/Joint.lean"
+  ],
+  "fcb18929dfe2a90eab4b692c4bb3c98168bdc96e": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-compatibility/RadialAction.lean"
+  ],
+  "fcbf9457cd2582a0c4028120717eccf83a344dfd": [
+    "papers/relational-change-v0.25-public/source/compatibility/Crossings.lean"
+  ],
+  "fce55342b5b352bf80e7c2830df3481aaca589e6": [
+    "experiments/bsd-balance/prior/ClockPower.lean",
+    "papers/relational-change-v0.25-public/source/response/ClockPower.lean"
+  ],
+  "fcf6d77cc66b9e2fb99c938ba33a577131cb5035": [
+    "papers/relational-change-v0.25-public/source/reconstruction/relational-families/SharedClock.lean"
+  ],
+  "fe4e4636e1c65a3b3809a3e89bb5f6d6ab91de99": [
+    "papers/relational-change-v0.25-public/source/lean/Ejemplos.lean"
+  ],
+  "fe8ef777b19337d6f36c7e0efdd87976be116411": [
+    "papers/relational-change-v0.25-public/source/measures/StateShape.lean"
+  ],
+  "fec4f5936d82dbc51b749b9232b142245ff37250": [
+    "papers/relational-change-v0.25-public/source/lean/HopfVII.lean"
+  ],
+  "feeaae6815314def6f412dd32356d87dc1c21199": [
+    "experiments/bsd-balance/Full389.lean"
+  ],
+  "ff7126b156159023c57fc0dfa7b7ae248fb32b4f": [
+    "papers/relational-change-v0.25-public/source/dynamics/universal-closure/ObservableJoin.lean"
+  ],
+  "ff99b67d387f0a9b9df49a5e1f0dc936fde4db93": [
+    "papers/relational-change-v0.25-public/source/composition/ClippedPower.lean"
+  ],
+  "ffc64b6722b629edac4f0262d9b32886e3670c99": [
+    "papers/relational-change-v0.25-public/source/lean/Principios/Representation.lean"
+  ]
+}

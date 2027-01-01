@@ -1,0 +1,20 @@
+[
+  {
+    "display_url": "https://github.com/openai/math/pull/11",
+    "head_sha": "5fb5af031f96140e0879663415a68e2969072960",
+    "merge_commit_sha": "0364b3e06d1c3b91010358658966a9ae79491f15",
+    "base_sha": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "created_at": "2026-12-27T07:08:38Z",
+    "merged_at": "2026-12-27T07:10:01Z",
+    "changed_files": 20964
+  },
+  {
+    "display_url": "https://github.com/openai/math/pull/12",
+    "head_sha": "c2ab1aacf3956511db957253dc2a81f987ce529a",
+    "merge_commit_sha": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+    "base_sha": "0364b3e06d1c3b91010358658966a9ae79491f15",
+    "created_at": "2026-12-31T22:32:43Z",
+    "merged_at": "2026-12-31T22:34:18Z",
+    "changed_files": 94055
+  }
+]

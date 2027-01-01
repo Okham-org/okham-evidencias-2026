@@ -1,21 +1,27 @@
-# OKHAM experiments and OpenAI preprints · November–December 2026
+# What did OKHAM and OpenAI publish, and when?
 
-How early did OKHAM use a shared record ID? The first local file found so far is dated **November 10**. The November 11 and 22 versions of the search method later reproduced the output of the December 12 benchmark. This archive places the experiments alongside OpenAI’s November work on Euclidean tensor geometry and its December preprints.
+On December 31, 2026, OKHAM pushed a research supplement on the elliptic curve **389a1** to GitHub. **23 minutes and 44 seconds later**, GitHub recorded the creation of OpenAI’s next mathematics release branch. Did that update introduce a new proof for the same curve?
 
-[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](HISTORY.md#chronology) · [Download all 108 entries](docs/okham-timeline.csv) · [Explore 795 manuscripts](https://okham-org.github.io/okham-evidencias-2026/) · [Download the offline date audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
+**The formula for 389a1 was already in OpenAI’s December 27 release.** All 36 files in the curve directory stayed unchanged on December 31. Two patches distributed by MIT reproduce the six changes in the wider Birch–Swinnerton-Dyer (BSD) directory. The [side-by-side comparison](riemann-bsd/december-31/) documents the timing, the code and the limits of what either can establish.
 
-**December 21–30** · [OKHAM, Lean and the GL(n) release](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [The three BSD interruptions](riemann-bsd/chronology.md#the-work-at-each-interruption) · [Sources and the Hankel comparison](riemann-bsd/lean-timeline.md)
+[Compare the releases](riemann-bsd/december-31/) · [Download OKHAM’s Lean studies](riemann-bsd/december-31/#okham-research-and-downloads) · [See the GitHub events](riemann-bsd/december-31/results/activity.json)
+
+The wider investigation follows OKHAM’s experiments with shared record IDs, OpenAI’s tensor geometry papers, three interrupted BSD chat turns and the separate GL(n) release. It covers November 10, 2026 through January 1, 2027, in Madrid time.
+
+[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](HISTORY.md#chronology) · [117 events in CSV](docs/okham-timeline.csv) · [Offline timeline and viewers](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/okham-timeline-2027-01-01.zip) · [Original 795-manuscript audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
 
 ## Start with a question
 
 | Question | Where to look |
 |---|---|
+| Did the December 31 release change the proof for 389a1? | [The six changed files and 36 unchanged files](riemann-bsd/december-31/results/bsd-files.tsv) · [Reproduce the check](riemann-bsd/december-31/#reproduction) |
+| What happened when the BSD session stopped? | [The three interrupted turns](riemann-bsd/chronology.md#the-work-at-each-interruption) · [The 22 Lean files retrieved](riemann-bsd/chronology.md) |
 | What was already in place before November 24? | [November evidence and chronology](timeline/november/) · [Evidence guide](timeline/november/#what-the-dates-establish) |
 | Could the earlier implementations answer the later queries? | [Retrospective checks](timeline/november/#december-31--retrospective-tests) · [November 11 results](timeline/november/initial-11.csv) · [November 22 results](timeline/november/initial-22.csv) |
 | What had OKHAM recorded by 03:19:56 on December 12? | [The p-adic Schanuel timeline](timeline/schanuel/) separates working queries, proposals, file times and publication. [22 events in Madrid time and UTC](timeline/schanuel/events.csv) |
 | What matches mathematically? | [One operation in two mathematical languages](timeline/schanuel/#one-operation-in-two-mathematical-languages) shows how a shared record ID becomes a diagonal tensor. [The broader ATG comparison](HISTORY.md#mathematical-correspondences) covers the 24-cell experiments. |
 | Why does a paper show December 9, 11 and 12? | [The 12 manuscripts](HISTORY.md#december-12-release--latex-dates-and-pdf-metadata) distinguish printed dates, editions and PDF metadata. [Download the table](docs/11_december_12_latex_pdf_dates.csv) |
-| What did MIT have before the BSD chat? | [The GL(n) build, StrongBSD exports and GitHub visibility](riemann-bsd/lean-timeline.md#what-the-times-establish) · [32 events with UTC timestamps](docs/lean-events.csv) |
+| What did MIT have before the BSD chat? | [The GL(n) build, StrongBSD exports and GitHub visibility](riemann-bsd/lean-timeline.md#what-the-times-establish) · [41 events with UTC timestamps](docs/lean-events.csv) |
 | What did OKHAM verify in Lean? | [The Kernel, pendulum checks and parallel notebook work](riemann-bsd/lean-timeline.md#okham-and-lean) · [The shared Hankel system](riemann-bsd/lean-timeline.md#the-hankel-system) |
 
 ## November 10–25 at a glance
@@ -59,11 +65,13 @@ python3 -B timeline/november/verify.py
 sha256sum -c timeline/schanuel/SHA256SUMS
 python3 -B timeline/schanuel/replay.py
 python3 -B verify-e42.py
+(cd riemann-bsd && sha256sum -c SHA256SUMS)
+python3 -B riemann-bsd/december-31/activity.py
 ```
 
 The [provenance table](evidence/PROVENANCE.md) distinguishes exact copies from extracts. The [query replay](timeline/schanuel/replay.py) reconstructs the December 12 output. The [E4.2 verifier](verify-e42.py) checks December 13 medians, case counts and response fingerprints. Rerunning the historical performance benchmarks requires the private runtime.
 
 ## Browse the sources
 
-- **Manuscript and Lean history.** The [online viewer](https://okham-org.github.io/okham-evidencias-2026/#december-12-pdfs) covers [openai/math through 0364b3e](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15). Of 795 manuscripts, 774 have an identifiable cover date. Of these, 766 agree with their edition and eight differ. Dates in Lean source files cannot establish when Lean first ran. To browse offline, extract the ZIP above and open `index.html`.
+- **Manuscript and Lean history.** The [online viewer](https://okham-org.github.io/okham-evidencias-2026/#december-12-pdfs) covers [openai/math through 0364b3e](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15). Of 795 manuscripts, 774 have an identifiable cover date. Of these, 766 agree with their edition and eight differ. Dates in Lean source files cannot establish when Lean first ran. To browse offline, extract the timeline ZIP and open `index.html`.
 - **Experimental records.** [December 12](evidence/december-12/) · [December 13 E4.2](evidence/december-13-e42/) · [English X thread](timeline/okham-atg-x-thread-en.txt)

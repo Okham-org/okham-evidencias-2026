@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OKHAM timeline, manuscript dates and Lean history</title>
+<meta name="description" content="Compare OKHAM and OpenAI releases on tensor geometry and the curve 389a1 using GitHub events, Lean proofs and Zenodo records.">
+<title>What did OKHAM and OpenAI publish, and when?</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#142e39;background:#f5f6f2;font:15px/1.53 system-ui,sans-serif}
 main{width:min(1460px,94%);margin:26px auto 42px}a{color:#006966;text-underline-offset:3px}a:hover{color:#a63a10}
@@ -55,12 +56,18 @@ footer{display:flex;align-items:center;gap:10px;justify-content:flex-end;margin-
 }
 .lean-brief{margin:18px 0;padding:16px 18px;background:#eff7f5;border-left:4px solid #14665b;border-radius:4px}.lean-brief h3{margin:6px 0;font-size:1.2rem}.lean-brief p{margin:6px 0}.lean-brief .novlinks{margin-bottom:0}#novfilter{flex-wrap:wrap}</style>
 <main>
-<header><div class="k">OpenAI / math　 ·　 2026 repository history　 ·　 <a href="https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15">0364b3e</a></div>
-<h1>OKHAM timeline, manuscript dates and Lean history</h1>
-<p>Of 795 manuscripts, 774 show a single cover date. It matches the repository record in 766 cases. All eight mismatches belong to <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md#L5-L12">family 382</a>.</p>
-<small>Cover dates, PDF timestamps and Git history describe different events. Browse the data offline or follow the source links to the versions examined on GitHub.</small></header>
-<section id="okham-timeline" aria-labelledby="archive-title">
-<div class="k">OKHAM &amp; OpenAI · November 10 – December 31, 2026</div>
+<header><div class="k">Publication history · November 10, 2026 – January 1, 2027</div>
+<h1>What did OKHAM and OpenAI publish, and when?</h1>
+<p>On December 31, GitHub recorded two updates less than half an hour apart. Did the later one change the proof for the elliptic curve <strong>389a1</strong>? The timeline compares the release history with the Lean files, the earlier tensor geometry papers and OKHAM’s research records.</p>
+<small><a href="#release-comparison">Compare the two releases</a> · <a href="#archive-title">Shared indexes and tensor geometry</a> · <a href="#lean-brief">The BSD session</a> · <a href="#date-audit">Search 795 manuscripts</a> · <a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/riemann-bsd/december-31#okham-research-and-downloads">Download the Lean studies</a></small></header>
+<section id="okham-timeline" aria-label="OKHAM and OpenAI research chronology">
+<section class="lean-brief" aria-labelledby="release-comparison">
+<div class="k">December 31, 2026 – January 1, 2027 · Repository activity</div>
+<h2 id="release-comparison">What changed on December 31?</h2>
+<p>The timestamps on OKHAM’s <a href="https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/commit/33197a844e3ac3b5396402f28a14b8fa36b780a7">exactness supplement</a> and <a href="https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a">OpenAI’s update</a> are <strong>232 seconds apart</strong>. GitHub recorded the OpenAI branch creation <strong>23 min 44 s</strong> after the OKHAM push and the PR #12 merge <strong>25 min 38 s</strong> after that same push.</p>
+<p><strong>All 36 files in the 389a1 directory were unchanged.</strong> OpenAI had already included the <a href="https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P6/Three89/Exact.lean#L13-L23">389a1 formula</a> in <a href="https://github.com/openai/math/pull/11">PR #11</a> on December 27. The timestamps alone cannot establish when the proofs were written or whether either team used the other’s work.</p>
+<p class="novlinks"><a href="bsd-lean-gln-timeline.html#L34">Compare the timestamps from L34 →</a> · <a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/riemann-bsd/december-31">Read the December 31 review</a> · <a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">View the GitHub activity record</a></p>
+</section>
 <h2 id="archive-title">When did the shared index appear?</h2>
 <p>An OKHAM file dated <strong>November 10</strong> already intersects sets of record IDs. The November 11 and 22 search implementations both reproduced the December benchmark in a later test. The November 24 paper assigns a geometric cost to sharing an index. The earlier search code does not establish that law.</p>
 <div class="novsummary">
@@ -69,22 +76,23 @@ footer{display:flex;align-items:center;gap:10px;justify-content:flex-end;margin-
 <div><strong>Nov 24–25</strong><span>PDF and GitHub merge</span>The file records 22:31:06. GitHub records the merge at 01:18:48 the next day.</div>
 <div><strong>Dec 31</strong><span>Retrospective checks</span>291 initial queries and 3 complete streams matched per version.</div>
 </div>
-<p class="novlinks"><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november">Evidence and methods</a> · <a href="okham-timeline.csv" download>Download the 108 entries</a> · <a href="#december-12-pdfs">December PDF dates</a> · <a href="#tabs">Search the date audit</a></p>
+<p class="novlinks"><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november">Evidence and methods</a> · <a href="okham-timeline.csv" download>Download the 117 entries</a> · <a href="#december-12-pdfs">December PDF dates</a> · <a href="#tabs">Search the date audit</a></p>
 <section class="lean-brief" aria-labelledby="lean-brief">
-<div class="k">December 21–30 · Lean verification</div>
+<div class="k">December 21, 2026 – January 1, 2027 · Lean verification and releases</div>
 <h3 id="lean-brief">What had already been built when the BSD session began?</h3>
 <p>MIT recorded the GL(n) sources over 11 hours before the conversation. GitHub recorded public visibility about 9 hours and 26 minutes after the third warning. Follow the earlier OKHAM checks, both StrongBSD exports and the shared Hankel calculation.</p>
-<p class="novlinks"><a href="bsd-lean-gln-timeline.html">Explore 32 events in Madrid time or UTC →</a> · <a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md">Read the evidence</a> · <a href="lean-events.csv" download>Lean events CSV</a></p></section>
+<p class="novlinks"><a href="bsd-lean-gln-timeline.html">Explore 41 events in Madrid time or UTC →</a> · <a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md">Read the evidence</a> · <a href="lean-events.csv" download>Lean events CSV</a></p></section>
 <details id="nov-list" open>
-<summary>Explore all 108 events</summary>
+<summary>Explore all 117 events</summary>
 <p>Times use Madrid time (CET, UTC+1). The CSV includes UTC for timed events. November OKHAM events are summarized by date. Public events include the clock readings where available. Select a record type to open its source or the corresponding report.</p>
 <div id="novfilter" role="group" aria-label="Timeline filters">
 <button data-show="all" aria-pressed="true">All events</button>
 <button data-show="11" aria-pressed="false">November</button>
 <button data-show="12" aria-pressed="false">December</button>
+<button data-show="01" aria-pressed="false">January 2027</button>
 <button data-show="lean" aria-pressed="false">Lean &amp; BSD</button>
 <label>Find <input type="search" id="nov-search" placeholder="Search events or source IDs" aria-label="Search timeline"></label>
-<output id="nov-total" aria-live="polite">108 events</output></div>
+<output id="nov-total" aria-live="polite">117 events</output></div>
 <div class="scroll" id="nov-scroll" tabindex="0" role="region" aria-label="Timeline events">
 <table><thead><tr><th scope="col">Date · CET</th><th scope="col">Record</th><th scope="col">Observation</th></tr></thead><tbody id="nov-rows">
 <tr data-month="11"><td>Nov 10<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">OKHAM report</a><br><small>S10</small></td><td>Early code intersects kind, state and tag sets by record ID and excludes superseded entries by default.</td></tr>
@@ -195,6 +203,15 @@ footer{display:flex;align-items:center;gap:10px;justify-content:flex-end;margin-
 <tr data-month="12" data-lean="1"><td>Dec 29<br><small>07:10:22</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#github-visibility">GL(n) · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L31">L31</a></small></td><td><b>GitHub recorded public visibility.</b> The repository creation time and PublicEvent 25269611798 agree to the second. The latter records visibility. Neither field dates the original research. The public event feed rolls over.</td></tr>
 <tr data-month="12" data-lean="1"><td>Dec 30<br><small>04:47:58.654</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/lean-timeline.md#okham-and-lean">OKHAM · Lean · OKHAM report</a><br><small><a href="bsd-lean-gln-timeline.html#L32">L32</a></small></td><td><b>Memory connector test.</b> The MCP tools for Kernel inference and Lean checking were tested after the earlier native and experimental integrations.</td></tr>
 <tr data-month="12"><td>Dec 31<br><small></small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/november/">Retrospective check</a><br><small>S11 S22 FUNC BENCH DEC</small></td><td>Each November version matched the 291 initial room checks and all three December streams. The two exclusion controls left ID 1.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>22:47:32</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">OKHAM · BSD · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L33">L33</a></small></td><td><b>Foundations v0.25 and independent checks.</b> OKHAM pushed 2d38031 to main. The conductor-389 supplement separates the central vanishing argument from the arithmetic inputs needed for the regulator and the Tate–Shafarevich group.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:08:39</small></td><td><a href="https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/commit/33197a844e3ac3b5396402f28a14b8fa36b780a7">OKHAM · BSD · Git metadata</a><br><small><a href="bsd-lean-gln-timeline.html#L34">L34</a></small></td><td><b>OKHAM exactness supplement.</b> Commit 33197a8 records criteria for exact equality and for triviality of the Tate–Shafarevich group. The two universal conditions remain open by this route. The next row gives the server time.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:08:40</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">OKHAM · BSD · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L35">L35</a></small></td><td><b>OKHAM pushed 33197a8 to main.</b> GitHub recorded this push one second after the commit timestamp. It is the reference event for the branch and merge intervals below.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:12:31</small></td><td><a href="https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a">OpenAI · math · Git metadata</a><br><small><a href="bsd-lean-gln-timeline.html#L36">L36</a></small></td><td><b>OpenAI source commit for the December 31 update.</b> The timestamp on c2ab1aa is 232 seconds after the timestamp on 33197a8. These fields date commits. They cannot establish when either team wrote the proofs or first ran Lean.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:32:24</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">OpenAI · math · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L37">L37</a></small></td><td><b>OpenAI created the update branch.</b> GitHub recorded branch_creation for codex/update-12-31 at c2ab1aa, 23 min 44 s after the OKHAM push at L35.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:32:43</small></td><td><a href="https://github.com/openai/math/pull/12">OpenAI · math · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L38">L38</a></small></td><td><b>OpenAI opened PR #12.</b> The pull request for the December 31 manuscripts and Lean formalizations opened 19 seconds after the branch event.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:34:18</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">OpenAI · math · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L39">L39</a></small></td><td><b>OpenAI merged PR #12 into main.</b> GitHub recorded the merge at a2bbc6f, 25 min 38 s after L35. The exact formula for 389a1 was already in PR #11, which merged on December 27.</td></tr>
+<tr data-month="12" data-lean="1"><td>Dec 31<br><small>23:43:02</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">OKHAM · Lean · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L40">L40</a></small></td><td><b>Gravitational estimates and Lean checks.</b> OKHAM pushed a7a1aac to main with three gravitational estimates, an exchange criterion and reproducible checks. The supplement includes two synthetic trials.</td></tr>
+<tr data-month="01" data-lean="1"><td>Jan 1, 2027<br><small>00:27:57</small></td><td><a href="https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json">OKHAM · BSD · GitHub</a><br><small><a href="bsd-lean-gln-timeline.html#L41">L41</a></small></td><td><b>Weighted balance and the 389a1 scale.</b> OKHAM pushed 5a8e8e3 to main. The supplement gives two scales consistent with the tested constraints. This push fell on January 1 in Madrid and December 31 in UTC.</td></tr>
 </tbody></table>
 <p id="nov-empty" hidden>No matching events. Clear the search or change the month.</p>
 </div>
@@ -249,6 +266,9 @@ footer{display:flex;align-items:center;gap:10px;justify-content:flex-end;margin-
 <p><strong>The mathematical overlap.</strong> All tests must accept the same record. A diagonal tensor expresses this condition exactly. OpenAI already described the shared index in its November release. These records establish neither access nor a direction of influence.</p>
 <p><a href="https://github.com/Okham-org/okham-evidencias-2026/tree/main/timeline/schanuel">Full timeline, mathematical derivation, sources and replay</a> · <a href="https://github.com/openai/math/pull/6">November release</a> · <a href="https://github.com/openai/math/pull/8">December release</a></p>
 </details>
+<h2 id="date-audit">Manuscript dates and Lean history through <a href="https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15">0364b3e</a></h2>
+<p>Of 795 manuscripts, 774 show a single cover date. It matches the repository record in 766 cases. All eight mismatches belong to <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md#L5-L12">family 382</a>.</p>
+<small>Cover dates, PDF timestamps and Git history describe different events. Browse the data offline or follow the source links to the versions examined on GitHub.</small>
 <nav id="tabs" aria-label="Data views"></nav>
 <div id="desc"></div>
 <div id="bar"><select id="sel" aria-label="Filter records"></select><input id="find" type="search" placeholder="Search by title, date, PR or file…" aria-label="Search"><span id="count" aria-live="polite"></span><button id="exp">Export CSV</button></div>

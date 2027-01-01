@@ -1,13 +1,16 @@
 # The OKHAM pendulum, the Riemann hypothesis and BSD
 
-**Research record · 21–30 December 2026 · OKHAM**
+**Research record · 21 December 2026 – 1 January 2027 · OKHAM**
 
 What did the OKHAM calculation establish for the elliptic curve 389a1? What Lean source was available at the time? The first question concerns a mathematical proof. The second can be answered from the record of the session.
 
-On 28 December the session received **22 complete Lean files** from OpenAI, including a general calibration lemma. Three turns later that evening ended with an `invalid_prompt` warning. The session record contains no evidence that a Lean run was blocked. A subsequent comparison located OpenAI’s explicit theorem for 389a1. The independent OKHAM calculation bounded the discrepancy from equality by $4\cdot10^{-72}$. A proof of exact equality by that independent route remains open.
+On 28 December the session received **22 complete Lean files** from OpenAI, including a general calibration lemma. Three turns later that evening ended with an `invalid_prompt` warning. The session record contains no evidence that a Lean run was blocked. A subsequent comparison located OpenAI’s explicit theorem for 389a1. The v0.3 OKHAM calculation bounded the discrepancy from equality by $4\cdot10^{-72}$. A proof of exact equality by that independent route remains open.
+
+The [December 31 review](december-31/) compares the GitHub push times and the actual changes in the BSD source. It includes a later numerical bound under stated inputs, the exactness criteria, the remaining obstruction and the Lean files.
 
 | Read | What it establishes |
 |---|---|
+| [The December 31 release](december-31/) · [Research ZIPs](december-31/#okham-research-and-downloads) | What OKHAM published before and after the update, which files changed and how the comparison was tested. |
 | [Lean and the GL(n) release](lean-timeline.md) · [Interactive timeline](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) | The timing of the Kernel checks, MIT builds, BSD interruptions and GitHub release, plus the exact scope of the shared Hankel calculation. |
 | [Chronology and 22-file inventory](chronology.md) | The three interruptions, what was being attempted at each one, what survived and how to identify each retrieved Lean file. |
 | [The real regulator of 389a1](conductor-389.md) | How the two height formulas agree, what the interval proves and how the joint calculation at 971 and 1553 tests the mixed term. |

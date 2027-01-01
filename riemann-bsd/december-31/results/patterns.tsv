@@ -1,0 +1,104 @@
+arithmetic signatures	experiments/bsd-independent/Separation.lean
+combined bound names	experiments/bsd-exactness/ExactArea.lean
+mesh factors	experiments/bsd-exactness/ExactArea.lean
+geometric tail	experiments/bsd-exactness/ExactArea.lean
+combined bound names	experiments/bsd-exactness/JointCriterion.lean
+Sha and Selmer thresholds	experiments/bsd-exactness/JointCriterion.lean
+combined bound names	experiments/bsd-exactness/LocalGrid.lean
+combined bound names	experiments/bsd-exactness/MissingIndex.lean
+mesh factors	experiments/bsd-exactness/MissingIndex.lean
+combined bound names	experiments/bsd-exactness/Ordinary389.lean
+combined bound names	experiments/bsd-exactness/Parity389.lean
+combined bound names	experiments/bsd-exactness/TightMesh.lean
+mesh factors	experiments/bsd-exactness/TightMesh.lean
+arithmetic signatures	experiments/bsd-exactness/prior/Separation.lean
+combined bound names	experiments/bsd-balance/Full389.lean
+arithmetic signatures	experiments/bsd-balance/Full389.lean
+arithmetic signatures	experiments/bsd-balance/prior/Mellin389.lean
+arithmetic signatures	experiments/bsd-balance/prior/Separation.lean
+arithmetic signatures	experiments/bsd-pendulum/independent-lean/Mellin389.lean
+distinctive shift	papers/horizontal-uniqueness-v0.5/lean/Energy.lean
+distinctive shift	papers/horizontal-uniqueness-v0.5/lean/EnergyTransfer.lean
+distinctive shift	papers/horizontal-uniqueness-v0.5/lean/Step.lean
+distinctive shift	papers/horizontal-uniqueness-v0.5/lean/Union.lean
+distinctive shift	papers/pendulum-readout-v0.4/sources/lean/Energy.lean
+distinctive shift	papers/pendulum-readout-v0.4/sources/lean/Involution.lean
+distinctive shift	papers/pendulum-readout-v0.4/sources/lean/RawRecovery.lean
+distinctive shift	papers/pendulum-readout-v0.4/sources/lean/Step.lean
+distinctive shift	papers/relational-change-v0.25-public/source/lean/Energy.lean
+distinctive shift	papers/relational-change-v0.25-public/source/lean/PuenteVII.lean
+Sha and Selmer thresholds	CONTENTS.md
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/HarmonicTransfer/CylinderEvolutionReplay.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/HarmonicTransfer/FoldingLayer/Geo/Rack/Walk.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/HarmonicTransfer/Meridian/Long/Local.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/HarmonicTransfer/SeedStep.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/HarmonicTransfer/Vehicle.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/PressureFeedback/VacuumFrame.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Tariff.lean
+combined bound names	lean/OAI/MathematicalPhysics/NavierStokes/VorticityPreparation/LocalizedVorticity/Quad/Proof.lean
+combined bound names	lean/OAI/MathematicalPhysics/NewtonianGravity/LegBasic.lean
+combined bound names	lean/OAI/MathematicalPhysics/NewtonianGravity/One/Match/Gauge/SelectGauge.lean
+combined bound names	lean/OAI/MathematicalPhysics/NewtonianGravity/Pair/Plane.lean
+combined bound names	lean/OAI/MathematicalPhysics/NewtonianGravity/Two/J/Connect.lean
+combined bound names	lean/OAI/MathematicalPhysics/NewtonianGravity/Two/J/Global/Invariants.lean
+combined bound names	lean/OAI/MathematicalPhysics/NewtonianGravity/Two/J/Global/Shape.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/Joint/Cut/Integrate.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/Joint/Insert/Generic.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/Optics/Split/Cert.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/Settling.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/E/Elastic/Taylor/Geometry.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/E/Elastic/Taylor/Machine.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/E/Elastic/Taylor/Paint.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/E/Elastic/Taylor/Price.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/E/Elastic/Taylor/Test.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/E/Elastic/Taylor/Transaction.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/Tail/Cloud/RiseBeacon.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Ell/Kernel/Vanish.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/J/Cabin/SysNeutralEngine.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/J/Recovery/Panorama.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Relay/Lens/Shot/Definitions.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Relay/Pole/Epoch/Coast.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/T/Det/Flat/Flute.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/T/Det/Flat/Pearl.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/T/Glide/Nav/Cruise.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/T/Radii/Cell/Joint.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Screen/ExteriorEllPilot.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Wave/Lab/Weigh/WBaseDetuneBill.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Constraint/Solver.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Far/UpCompactAscend.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Generic/Waves/Mix/Parade.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Merger/Worker.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Rig/Profile/Lab/Ideal.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/Stabilization/Branching/Generic/Waves/Mix/Parade.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/CalcSphereArea.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/First/Cycle/Drive/DriveAPI.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/Lens/Radar/Inner.lean
+combined bound names	lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/Tiles/Broadcast.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/ArithmeticIntersections/Measurements/Joint.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/ArithmeticIntersections/Measurements/PairProof.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/ArithmeticIntersections/Meters/Gala/Pit.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/ArithmeticIntersections/RowGeometry/Flag/Area.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/ArithmeticShtukas/Lite/Radio.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/BlochKato/Sheets/Cuts.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/BlochKato/TP/CMP/Cello/Ward.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/BlochKato/TP/CMP/Local.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/BlochKato/TP/Gait/Rim.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/EN/Spin/WireMove.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/FRep/ModelComparison.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/FundamentalCurve/Entangle/Polish.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/FundamentalCurve/Toric/BS/BSCallCompare.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/Jensen/Rebased.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/LatticeModifications/Iris/Advance.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/LieArea.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/WD/FssCriterionClosure.lean
+combined bound names	lean/OAI/NumberTheory/Langlands/WeightMonodromy/Restr/Packet/Chamber/Imprint/Good/Bend.lean
+Sha and Selmer thresholds	overview.tex
+combined bound names	preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/build/main.tex
+combined bound names	preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.tex
+Sha and Selmer thresholds	preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.tex
+Sha and Selmer thresholds	preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.tex
+combined bound names	preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.tex
+Sha and Selmer thresholds	preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.tex
+Sha and Selmer thresholds	preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/paper.tex
+combined bound names	preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/build/main.tex
+Scanned 93541 external paths

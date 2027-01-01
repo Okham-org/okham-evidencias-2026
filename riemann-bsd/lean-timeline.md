@@ -1,10 +1,12 @@
 # OKHAM, Lean and the GL(n) release
 
-**21–30 December 2026** · [Interactive timeline](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [32 events in Madrid and UTC](../docs/lean-events.csv) · [Full archive chronology](../HISTORY.md#chronology) · [BSD session and file inventory](chronology.md)
+**21–30 December 2026** · [Interactive timeline](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [41 events in Madrid and UTC](../docs/lean-events.csv) · [Full archive chronology](../HISTORY.md#chronology) · [BSD session and file inventory](chronology.md)
 
 **OKHAM and the MIT team were both running Lean on the morning of 28 December.** OKHAM was checking a pendulum example. MIT was compiling the library later published as [constantterm/gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). The public release followed three interruptions in an OKHAM conversation about the Birch and Swinnerton-Dyer conjecture (BSD). MIT already held the GL(n) sources before that conversation began.
 
 The distinction matters because two different libraries appear in the chronology. [OpenAI's BSD code](https://github.com/openai/math/pull/11) was on GitHub on 27 December. The GL(n) repository became public on 29 December. MIT checked them separately.
+
+**Follow-up through 1 January 2027.** [The December 31 comparison](december-31/) adds events L33–L41 and distinguishes Git timestamps from GitHub branch activity. It checks all 36 files in the 389a1 directory and reproduces the six changes in the broader BSD directory. [Downloads and proof checks](december-31/#okham-research-and-downloads)
 
 ## What the times establish
 

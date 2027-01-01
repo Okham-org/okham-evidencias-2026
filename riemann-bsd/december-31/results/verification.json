@@ -1,0 +1,47 @@
+[
+  {
+    "package": "BSD_389_Independent_Checks.zip",
+    "sha256": "7dc682c40baeeda18da358506ea6d41bd56748556a09d5ac0cbde90e4a59937d",
+    "transcript": "verification.txt",
+    "transcript_sha256": "facf83b81cbf9cc41cd59e6d200e87739d84223464ca5ffd1e29c8e113f3c998",
+    "rerun_sha256": "facf83b81cbf9cc41cd59e6d200e87739d84223464ca5ffd1e29c8e113f3c998",
+    "lean": "Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)",
+    "result": "PASS 9 modules, 58 new theorems and 14 operational prerequisites."
+  },
+  {
+    "package": "BSD_389_Exactness_and_Sha.zip",
+    "sha256": "2b3d7907f7a47931065eb8036993d432457c08b73bada9a9c73738924f0bee95",
+    "transcript": "bsd-exactness/verification.txt",
+    "transcript_sha256": "e5d3d50d2f7d20e48f6d0591c9bbc29bb50f9ef45c2da30973c8521d5a53f2e8",
+    "rerun_sha256": "e5d3d50d2f7d20e48f6d0591c9bbc29bb50f9ef45c2da30973c8521d5a53f2e8",
+    "lean": "Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)",
+    "result": "PASS 16 modules, 86 new theorems and 52 prior declarations."
+  },
+  {
+    "package": "BSD_389_Weighted_Balance.zip",
+    "sha256": "d74cd81d1266561f61a62dd1d16f0efed1886fd0e238a187688be9a8e8c122d2",
+    "transcript": "bsd-balance/verification.txt",
+    "transcript_sha256": "0219fa6ccc1a8eab4d9648627098b06622e06e4418a3b1da3e3ffa52cb71defd",
+    "rerun_sha256": "0219fa6ccc1a8eab4d9648627098b06622e06e4418a3b1da3e3ffa52cb71defd",
+    "lean": "Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)",
+    "result": "PASS 99 modules, 63 new theorems."
+  },
+  {
+    "package": "Hankel-and-389a1-public.zip",
+    "sha256": "4ea3c4c7ded86f21eb82171c4339fdd20522bb6a8f14fad0399cbd032fd631b0",
+    "transcript": "verification.txt",
+    "transcript_sha256": "cc900ca7a5749fc843e7d7b16c6ab9226ef56f5b58fdb1f3ca3ab86cb8112924",
+    "rerun_sha256": "cc900ca7a5749fc843e7d7b16c6ab9226ef56f5b58fdb1f3ca3ab86cb8112924",
+    "lean": "Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)",
+    "result": "Lean checks passed for 13 modules and 92 axiom reports"
+  },
+  {
+    "package": "389a1-multipliers-selective-amplitudes.zip",
+    "sha256": "565199aa46e38b16bf3524384e28f28e5a10435c536d85aa7dc02fab2adbb372",
+    "transcript": "bsd-pendulum/selective-followup/verification.txt",
+    "transcript_sha256": "47685bc6282594f100686128953b15e7b29ea4e78c2ccb3789f49980d428a637",
+    "rerun_sha256": "47685bc6282594f100686128953b15e7b29ea4e78c2ccb3789f49980d428a637",
+    "lean": "Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)",
+    "result": "Lean checks passed for 3 modules and 21 axiom reports"
+  }
+]

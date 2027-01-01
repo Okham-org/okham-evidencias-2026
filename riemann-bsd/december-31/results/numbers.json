@@ -1,0 +1,24 @@
+{
+  "base": "0364b3e06d1c3b91010358658966a9ae79491f15",
+  "head": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "status": {
+    "M": 71,
+    "A": 93984
+  },
+  "local_paths": 721,
+  "local_distinct": 563,
+  "exact_windows": 58274,
+  "masked_windows": 58189,
+  "changed": {
+    "exact_files": 0,
+    "exact_block": 0,
+    "masked_block": 219,
+    "paths": 93541,
+    "lean_files": 93330,
+    "lean_source_bytes": 802433584
+  },
+  "marker_files": {
+    "389a1": 1,
+    "shift_residual": 2
+  }
+}

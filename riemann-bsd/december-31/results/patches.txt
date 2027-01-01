@@ -1,0 +1,14 @@
+BSD patched and merged trees
+fc5726722596dc23aa85614df8d88c059028de2a
+fc5726722596dc23aa85614df8d88c059028de2a
+Three89 original and merged trees
+da24497127438c49fb8768aac5f62ecd46d0cacb
+da24497127438c49fb8768aac5f62ecd46d0cacb
+36
+ .../BirchSwinnertonDyer/BSD/Modular/QuadTwo.lean             | 12 ++++++++----
+ .../BirchSwinnertonDyer/BSD/Modular/TameImpl/TameImpl.lean   |  8 ++++++--
+ .../BirchSwinnertonDyer/BSD/P2/Realization/Charter.lean      | 11 +++++++++++
+ .../BSD/P2/Realization/Contract/ContractAccess.lean          |  8 ++++----
+ .../BirchSwinnertonDyer/BSD/P2/Realization/Relations.lean    |  2 +-
+ .../BirchSwinnertonDyer/BSD/P2/Realization/SupportReal.lean  |  2 +-
+ 6 files changed, 31 insertions(+), 12 deletions(-)

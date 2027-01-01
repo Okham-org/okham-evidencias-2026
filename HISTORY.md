@@ -1,8 +1,10 @@
-# OKHAM experiments and OpenAI publications
+# OKHAM and OpenAI publication chronology
+
+[December 31 comparison](riemann-bsd/december-31/) · [GitHub event times](riemann-bsd/december-31/results/activity.json) · [OKHAM research downloads](riemann-bsd/december-31/#okham-research-and-downloads)
 
 The chronology begins with an indexed lookup on November 10, 2026. On December 12, OKHAM tested how overlapping views of a 24-cell could share one value per point. This archive compares these operations with OpenAI's November Euclidean tensor paper and December *Arithmetic Tensor Geometry* (ATG) preprint. [English X thread](timeline/okham-atg-x-thread-en.txt) · [Full chronology](#chronology)
 
-[Archive home](README.md) · [Lean and BSD](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [November evidence](timeline/november/) · [All 108 entries](docs/okham-timeline.csv) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
+[Archive home](README.md) · [Lean and BSD](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html) · [November evidence](timeline/november/) · [All 117 entries](docs/okham-timeline.csv) · [P-adic Schanuel timeline and replay](timeline/schanuel/) · [Mathematical correspondences](#mathematical-correspondences) · [Original files](evidence/PROVENANCE.md)
 
 ## From the November code to the December tests
 
@@ -224,3 +226,19 @@ MIT had the GL(n) sources before the BSD session. GitHub recorded public visibil
 ### December 31 · Replaying the November code
 
 The [snapshot runner](timeline/november/run_snapshot.py) used the December fixture and two historical search implementations. The [November 11](timeline/november/initial-11.csv) and [November 22](timeline/november/initial-22.csv) tables each contain 291 synthetic observations. Both versions matched the three streams of 7,261 pages and the two exclusion controls. The 18 comparisons per version reuse the same nine Python/Go pairs. [Public verification and limitations](timeline/november/#reproduction)
+
+### December 31 to January 1 · OKHAM’s 389a1 supplements and OpenAI’s update
+
+The Git timestamps are 3 min 52 s apart. The recorded OKHAM push preceded OpenAI’s branch creation by 23 min 44 s and its merge by 25 min 38 s. The [complete comparison](riemann-bsd/december-31/) checks the contents against the December 27 release. [View these events](https://okham-org.github.io/okham-evidencias-2026/bsd-lean-gln-timeline.html#L33) · [Verify the intervals](riemann-bsd/december-31/activity.py)
+
+| Madrid | Event and source | Evidence | Observation |
+|---|---|---|---|
+| Dec 31 · 22:47:32 | [L33 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json) | GitHub | **Foundations v0.25 and independent checks.** OKHAM pushed 2d38031 to main. The conductor-389 supplement separates the central vanishing argument from the arithmetic inputs needed for the regulator and the Tate–Shafarevich group. |
+| Dec 31 · 23:08:39 | [L34 · OKHAM · BSD](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/commit/33197a844e3ac3b5396402f28a14b8fa36b780a7) | Git metadata | **OKHAM exactness supplement.** Commit 33197a8 records criteria for exact equality and for triviality of the Tate–Shafarevich group. The two universal conditions remain open by this route. The next row gives the server time. |
+| Dec 31 · 23:08:40 | [L35 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json) | GitHub | **OKHAM pushed 33197a8 to main.** GitHub recorded this push one second after the commit timestamp. It is the reference event for the branch and merge intervals below. |
+| Dec 31 · 23:12:31 | [L36 · OpenAI · math](https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a) | Git metadata | **OpenAI source commit for the December 31 update.** The timestamp on c2ab1aa is 232 seconds after the timestamp on 33197a8. These fields date commits. They cannot establish when either team wrote the proofs or first ran Lean. |
+| Dec 31 · 23:32:24 | [L37 · OpenAI · math](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json) | GitHub | **OpenAI created the update branch.** GitHub recorded branch_creation for codex/update-12-31 at c2ab1aa, 23 min 44 s after the OKHAM push at L35. |
+| Dec 31 · 23:32:43 | [L38 · OpenAI · math](https://github.com/openai/math/pull/12) | GitHub | **OpenAI opened PR #12.** The pull request for the December 31 manuscripts and Lean formalizations opened 19 seconds after the branch event. |
+| Dec 31 · 23:34:18 | [L39 · OpenAI · math](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json) | GitHub | **OpenAI merged PR #12 into main.** GitHub recorded the merge at a2bbc6f, 25 min 38 s after L35. The exact formula for 389a1 was already in PR #11, which merged on December 27. |
+| Dec 31 · 23:43:02 | [L40 · OKHAM · Lean](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json) | GitHub | **Gravitational estimates and Lean checks.** OKHAM pushed a7a1aac to main with three gravitational estimates, an exchange criterion and reproducible checks. The supplement includes two synthetic trials. |
+| Jan 1, 2027 · 00:27:57 | [L41 · OKHAM · BSD](https://github.com/Okham-org/okham-evidencias-2026/blob/main/riemann-bsd/december-31/results/activity.json) | GitHub | **Weighted balance and the 389a1 scale.** OKHAM pushed 5a8e8e3 to main. The supplement gives two scales consistent with the tested constraints. This push fell on January 1 in Madrid and December 31 in UTC. |
