@@ -8,7 +8,7 @@ On December 31, 2026, OKHAM pushed a research supplement on the elliptic curve *
 
 The wider investigation follows OKHAM’s experiments with shared record IDs, OpenAI’s tensor geometry papers, three interrupted BSD chat turns and the separate GL(n) release. It covers November 10, 2026 through January 1, 2027, in Madrid time.
 
-[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](HISTORY.md#chronology) · [117 events in CSV](docs/okham-timeline.csv) · [Offline timeline and viewers](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/okham-timeline-2027-01-01.zip) · [Original 795-manuscript audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
+[Explore the timeline](https://okham-org.github.io/okham-evidencias-2026/#okham-timeline) · [Read the chronology](https://github.com/Okham-org/okham-evidencias-2026/blob/main/HISTORY.md) · [117 events in CSV](docs/okham-timeline.csv) · [Offline timeline and viewers](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/okham-timeline-2027-01-01.zip) · [Original 795-manuscript audit](https://github.com/Okham-org/okham-evidencias-2026/raw/refs/heads/main/docs/openai-math-dates-0364b3e.zip)
 
 ## Start with a question
 
