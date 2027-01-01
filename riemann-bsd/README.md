@@ -44,6 +44,24 @@ In the [pendulum sources](papers/OKHAM_Horizontal_Uniqueness_v0.5_Sources.zip), 
 
 The [standard and pairs theorem in `constantterm/gln`](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L132-L137) includes Mathlib’s `_root_.RiemannHypothesis`. Given a proof of that proposition, the reverse direction of `Moment.explicit_iff` yields the universal moment law. This is a logical implication between statements. The projects use different Lean versions, and this review did not compile a combined development.
 
+## Möbius correlations and the pendulum
+
+**[A Geometric and Arithmetic Framework for Möbius Correlations and the Riemann Hypothesis](papers/OKHAM_Mobius_Correlations_v0.7_Draft.pdf)**
+
+Alejandro Teixeira Muñoz · Draft 0.7 · 1 January 2027 · 35 pages · Not peer reviewed
+
+[Read the paper](papers/OKHAM_Mobius_Correlations_v0.7_Draft.pdf) · [Download the TeX, figures, Lean and Python checks](papers/OKHAM_Mobius_Correlations_v0.7_Draft_Sources.zip) · [Check file hashes](SHA256SUMS) · [Earlier v0.6 deposit](https://doi.org/10.5281/zenodo.25695067)
+
+How much cancellation survives when each prime above three is weighted by $p/(p+1)$? Page 18 compares the cumulative energies of the unweighted Möbius sum $D$ and its weighted counterpart $C$ at every cutoff $X>0$.
+
+$$
+\frac{16}{25} I_D(X) \le J_C(X) \le \frac{9}{4} I_D(X).
+$$
+
+Pages 20–21 connect this comparison to the [pendulum criterion](papers/OKHAM_Horizontal_Uniqueness_v0.5.pdf). A closure with real part $\sigma$ yields a cumulative lower bound with exponent $|1-2\sigma|$. On the critical line the argument recovers logarithmic growth from below. The global subpower upper bound remains open.
+
+The Lean extension checks the quantitative lower bound conditional on finite Mellin inversion, the alternating tail identity and the lower energy comparison. Sections 9 and 10 describe the numerical tests and proof boundaries. The archive includes a reproduction guide. This draft is a later research contribution and is separate from the historical comparison.
+
 ## Original OKHAM publications
 
 The following versioned deposits by **Alejandro Teixeira Muñoz** are reproduced unchanged. The English notes in this folder were prepared later. Each archive retains its original source files, language, acknowledgements and licence terms.
