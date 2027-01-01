@@ -1,6 +1,6 @@
 # OKHAM and OpenAI publication chronology
 
-[December 31 comparison](riemann-bsd/december-31/) · [GitHub event times](riemann-bsd/december-31/results/activity.json) · [OKHAM research downloads](riemann-bsd/december-31/#okham-research-and-downloads)
+[Mathematical audit](riemann-bsd/mathematical-audit/) · [December 31 comparison](riemann-bsd/december-31/) · [GitHub event times](riemann-bsd/december-31/results/activity.json) · [OKHAM research downloads](riemann-bsd/december-31/#okham-research-and-downloads)
 
 The chronology begins with an indexed lookup on November 10, 2026. On December 12, OKHAM tested how overlapping views of a 24-cell could share one value per point. This archive compares these operations with OpenAI's November Euclidean tensor paper and December *Arithmetic Tensor Geometry* (ATG) preprint. [English X thread](timeline/okham-atg-x-thread-en.txt) · [Full chronology](#chronology)
 
@@ -56,6 +56,8 @@ OKHAM moved from rules over records to rules over coordinates, regions, and neig
 OpenAI's November 24 paper used diagonal tensors to model shared indices and assigned a cost based on their geometric placement. ATG extends the analysis to arithmetic approximation. OKHAM measured the time required to read and update overlapping views. [November paper, §1](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=1) · [December paper, Theorem 1.1](https://mathcommunity.github.io/oai-math-revised/papers/Arithmetic-tensor-geometry-December-11-2026/paper.pdf#page=3)
 
 ## Mathematical correspondences
+
+The [January 1 audit](riemann-bsd/mathematical-audit/) separates the dates of the public supplement, the OpenAI release and the first located local statement of the common filter identity. It checks the regulator, Hankel operators and curvature profiles in Lean. It also gives [two arrangements with the same shared-view counts](riemann-bsd/mathematical-audit/#shared-views-and-tensor-rank) but different minimum cut ranks. That calculation applies a new assumption to the December measurements.
 
 | Correspondence | What matches exactly | How much does it tell us? |
 |---|---|---|

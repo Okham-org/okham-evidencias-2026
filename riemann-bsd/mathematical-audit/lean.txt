@@ -1,0 +1,128 @@
+PASS RHS 0364b3e06d1c3b91010358658966a9ae79491f15 a*c-(a+c-w)^2/4
+PASS RHS a2bbc6fd79ca59f967fa6599169d1e688ca75185 a*c-(a+c-w)^2/4
+CHECK local suma papers/relational-change-v0.25-public/source/lean/PlanoVII.lean 57 59 8f687508fcf823006d197c4c2d938f1dda77c48da8227189e123554076f7ac2f
+CHECK external e_add lean/OAI/ArithmeticGeometry/Langlands/Pack/Phase.lean 34 35 53b45d3e4afdf87e5d8d5814da1a5b3e995602500721075c69e2f50a5b1eb47b
+CHECK local advance papers/pendulum-readout-v0.4/sources/lean/PenduloVII.lean 59 60 bf02f01d60bf5b991e50289078fcd963d6c271cfc113405e85ceaf6eebec2394
+CHECK external antip_erg lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Wave/Pr/Mist/FreqTip.lean 73 74 74f57d09bb794fe953c5dd0d033f52575707d95ec7d772993c3c17d926a11d8e
+CHECK local phase_add experiments/bsd-balance/prior/FringeBridge.lean 31 33 108225788b9c688f8e58ffeb8346253277ae701ec574854f952c812f80e73941
+CHECK external ex_add lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/Ep/Incident/Modulate.lean 47 49 e9fe51536441009591a451d9998c5453653e51cf685e9bb3bd9824bcb9e45145
+CHECK local line papers/relational-change-v0.25-public/source/reconstruction/relational-sources/LagrangeDynamics.lean 28 31 967034adf0b1fa7d57859459a39ae6418840934e3ae0230086d2c25dd4aaa9ca
+CHECK external d_line lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/Pulse/Edge/Characteristics.lean 62 64 0c75ebbd2de0a10913acb35a263d3bca636aeefd829e1027dd9e71f6d10c5024
+CHECK local Trial.hh experiments/bsd-balance/prior/JointProtocol.lean 64 64 51c97b4ec901b666046f8bf4976f50a85df25d90e4601cc2f09f4a6dc7d2972e
+CHECK external factor_pos lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Rig/Spaces/W/Transform.lean 1014 1015 49d4bebeae5907d590532f91ec1e72025d155c1cb6910a7a59acead86ae32335
+CHECK external ex lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/Fifth/Canon/Polar.lean 5a62b8dffd0cb16eb4ebb21044b5af55651cd8bf80718a4131be4e8984dca3b3
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+6de13bcc83757d29247f0e5f373a02eec6caa99f4ed2cffc61e5ecbb9d4561f6  Track.lean
+eb2057109b07adec4501860eaa3358c2469d279463ce30ba9dc73202234b66bf  Determinant.lean
+bb01a99eea85430b97328976d3d09d14e5d18c12dcecb1b5e9e18ab2c8f17806  Sample.lean
+88e6d60dccb3abb339ac945ee782f710c0abee491d0632c4618adca1ff229a99  Hankel.lean
+'OKHAM.Hankel.order_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.order_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.estimate_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.mass_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.fit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.cross_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.estimate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OKHAM.Hankel.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+0ccc9d8c10c49c8859d3407989d24a622799c27207e606e950ab2b9b9306d26c  Shanks.lean
+'Forensic.normalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.fitted_is_shanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.eq10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.after8' depends on axioms: [propext, Classical.choice, Quot.sound]
+a47c559b69de5adc675e248054c351a539f62d3a7c86c57ccf82545a893070a5  MathComparison.lean
+3998672245ba7b2f8fc65099b6d4efe6422963273e5518cdb5e94f83a8e546b4  Principios/Records.lean
+4cce55ed1b3c6a7972ae225a12a16262153c07c46fcd50b3b87a2369f6df1bfa  Principios/Representation.lean
+3733eeacf06d8764615a54023e5efb260e7f39fa889dc3c27deaf1f312407d78  Language.lean
+'AgentLanguage.exactMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.stableMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.signatureClosed' depends on axioms: [Quot.sound]
+'AgentLanguage.signatureMinimal' depends on axioms: [Classical.choice, Quot.sound]
+'AgentLanguage.sameMomentInsufficient' does not depend on any axioms
+0bedc3dcc4592620dc093260381a9f1aa094415151fe2fb89a97abacee9155c5  Composition.lean
+'RelationalComposition.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalComposition.Realizes.run' does not depend on any axioms
+'RelationalComposition.Realizes.observe' does not depend on any axioms
+'RelationalComposition.Realizes.trans' does not depend on any axioms
+'RelationalComposition.Realizes.feedback' does not depend on any axioms
+'RelationalComposition.Realizes.link' does not depend on any axioms
+'RelationalComposition.Realizes.cascade' does not depend on any axioms
+'RelationalComposition.Realizes.link_observe' does not depend on any axioms
+'RelationalComposition.Hidden.locals' does not depend on any axioms
+'RelationalComposition.Hidden.no_next_reader' does not depend on any axioms
+'RelationalComposition.Hidden.no_realization' does not depend on any axioms
+ca687930debe4d182c68336cb7015f1400d8bea8097e86132da61a332d403ccf  Modelos.lean
+72391e079b07bab4b52047fe6d82e9f9d4b36039d6fb9add50be224ede5381bd  Universal.lean
+9f118e3f652a84d4e62466f01ec0b54875413d6b86677a5cf872b48c0a8747fe  BinaryExample.lean
+78da3ea42d3594c4b21a01dbf3e7dbd0868f7fb9ece51a4fb8b68c6aa27bbb47  OrderTest.lean
+'OrderTest.twoLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.coherentRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.genusTwo' depends on axioms: [propext]
+'OrderTest.threeTraces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.halfTurns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.orderLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.gravTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.ricciPrediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.darkPort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.projectedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.projectedScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.projectionTomography' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.projectionCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.sameAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.velocityControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.signedReadout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.matchedControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTest.positivePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ce3f5262a1e74a8fec7837dee41e09f0e6fa1e717ac5f31ea1bbf996014942d4  OrderLimit.lean
+'OrderLimit.signedY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.signedReadout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+3018f0b335447e6869383dd55d159782384754695334c6f7c0318804e6b98229  LinearFluidInvariant.lean
+'LinearFluidInvariant.fixedShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearFluidInvariant.identifyRadiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+68b52b9c22c599bc97e6062d7e9acbf7084056ac827bbc0cc53de2efc42eb1ae  Curvature.lean
+'CurvatureComparison.radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureComparison.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureComparison.above_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureComparison.inverse_fourth_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureComparison.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+fcaa6fa596f9bd0776b9cc5877546233fa5e3b67ba2e5d0c7156f9ab7447b2c7  Comparison.lean
+'Sample.phase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sample.e_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sample.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sample.suma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.phases_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.phases_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.lines_specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.circle_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.extend_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.arbitrary_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.from_openai_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.old_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.six_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.one_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.two_filters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.from_openai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.from_okham' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.not_a_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.same_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.transport_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.enclosure_stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.weaker_bound_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.need_tidal_bit' does not depend on any axioms
+'Forensic.branching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.detector_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forensic.no_finite_detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.six_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.six_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderLimit.einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearFluidInvariant.identifyRadiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Lean

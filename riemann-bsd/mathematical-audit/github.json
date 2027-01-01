@@ -1,0 +1,219 @@
+{
+  "PR1": {
+    "number": 1,
+    "title": "Update manuscripts and Lean formalizations",
+    "commits": 1,
+    "created_at": "2026-10-08T05:18:38Z",
+    "merged_at": "2026-10-08T05:20:01Z",
+    "base_sha": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+    "head_sha": "301488868beec11bfd897168433b0a64f5258559",
+    "merge_commit_sha": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+    "changed_files": 1185,
+    "display_url": "https://github.com/openai/math/pull/1"
+  },
+  "PR11": {
+    "number": 11,
+    "title": "Add December 25 mathematics manuscripts and Lean formalizations",
+    "commits": 1,
+    "created_at": "2026-12-27T07:08:38Z",
+    "merged_at": "2026-12-27T07:10:01Z",
+    "base_sha": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "head_sha": "5fb5af031f96140e0879663415a68e2969072960",
+    "merge_commit_sha": "0364b3e06d1c3b91010358658966a9ae79491f15",
+    "changed_files": 20964,
+    "display_url": "https://github.com/openai/math/pull/11"
+  },
+  "PR12": {
+    "number": 12,
+    "title": "Add December 31 mathematics manuscripts and Lean formalizations",
+    "commits": 1,
+    "created_at": "2026-12-31T22:32:43Z",
+    "merged_at": "2026-12-31T22:34:18Z",
+    "base_sha": "0364b3e06d1c3b91010358658966a9ae79491f15",
+    "head_sha": "c2ab1aacf3956511db957253dc2a81f987ce529a",
+    "merge_commit_sha": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+    "changed_files": 94055,
+    "display_url": "https://github.com/openai/math/pull/12"
+  },
+  "control_fechas": [
+    {
+      "q": "\"Add December 31\" author-date:2026-12-31T22:12:31Z",
+      "hits": [
+        "c2ab1aacf3956511db957253dc2a81f987ce529a"
+      ],
+      "error": false
+    },
+    {
+      "q": "\"Add December 31\" author-date:2026-12-31T22:12:32Z",
+      "hits": [],
+      "error": false
+    },
+    {
+      "q": "\"Add December 31\" author-date:2026-12-31T22:34:17Z",
+      "hits": [
+        "a2bbc6fd79ca59f967fa6599169d1e688ca75185"
+      ],
+      "error": false
+    },
+    {
+      "q": "\"Add December 31\" committer-date:2026-12-31T22:12:31Z",
+      "hits": [
+        "c2ab1aacf3956511db957253dc2a81f987ce529a"
+      ],
+      "error": false
+    },
+    {
+      "q": "\"Add December 31\" committer-date:2026-12-31T22:12:32Z",
+      "hits": [],
+      "error": false
+    },
+    {
+      "q": "\"Add December 31\" committer-date:2026-12-31T22:34:17Z",
+      "hits": [
+        "a2bbc6fd79ca59f967fa6599169d1e688ca75185"
+      ],
+      "error": false
+    }
+  ],
+  "comprobaciones_blob": {
+    "lean/ComparatorChallenges/NewtonianHaltingProbability.lean": [
+      "2cd9fe804996523ea31b6474200fccea65b83864",
+      "2cd9fe804996523ea31b6474200fccea65b83864"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Four/NewtonianHaltingProbability.lean": [
+      "32a4e38ead1b40976180f2f65aa4c019749a3800",
+      "32a4e38ead1b40976180f2f65aa4c019749a3800"
+    ],
+    "lean/ComparatorChallenges/ThreeBodySymplecticApproximation.lean": [
+      "8a9a3ac39b1c71c5c91f8ae6fd7d560d67523a00",
+      "8a9a3ac39b1c71c5c91f8ae6fd7d560d67523a00"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Two/ThreeBodySymplecticApproximation.lean": [
+      "a51ecb21102ee7df179d7d700a47f4c700194d7f",
+      "a51ecb21102ee7df179d7d700a47f4c700194d7f"
+    ],
+    "lean/ComparatorChallenges/NewtonianEscapeThreshold.lean": [
+      "ea22d8fa4cf6378db86db7b84354a2af51c0516e",
+      "ea22d8fa4cf6378db86db7b84354a2af51c0516e"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/One/NewtonianEscapeThreshold.lean": [
+      "f7067eaf0467cba099205f925ebb8a4d9b6f94fc",
+      "f7067eaf0467cba099205f925ebb8a4d9b6f94fc"
+    ],
+    "lean/ComparatorChallenges/NewtonianSemiclassicalEscape.lean": [
+      "2c2b3b04ca418ac8c9b3465d1a261eb384b5ff6d",
+      "2c2b3b04ca418ac8c9b3465d1a261eb384b5ff6d"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Five/NewtonianSemiclassicalEscape.lean": [
+      "f1959d47eda792fbe86e9d8311d395e75336967f",
+      "f1959d47eda792fbe86e9d8311d395e75336967f"
+    ],
+    "lean/ComparatorChallenges/NewtonianEntanglement.lean": [
+      "1a744bc509a1252904a02a0a437079d4799e4aad",
+      "1a744bc509a1252904a02a0a437079d4799e4aad"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Five/NewtonianEntanglement.lean": [
+      "f151709b65d336cc349e6efc57fbc94e22346555",
+      "f151709b65d336cc349e6efc57fbc94e22346555"
+    ],
+    "lean/ComparatorChallenges/CauchyHorizonBranching.lean": [
+      "c5357eb0f6688287ca70750e47fc1ae6c28ac2ba",
+      "c5357eb0f6688287ca70750e47fc1ae6c28ac2ba"
+    ],
+    "lean/OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CauchyHorizonBranching.lean": [
+      "2eccc8c60198ef2e89782022d14076a1290ba991",
+      "2eccc8c60198ef2e89782022d14076a1290ba991"
+    ],
+    "lean/ComparatorChallenges/HeckeRiemannHypothesis.lean": [
+      "83f60404db90b678fbaf47789b2ca7094b4ea834",
+      "83f60404db90b678fbaf47789b2ca7094b4ea834"
+    ],
+    "lean/OAI/NumberTheory/Langlands/Challenges/HeckeRiemannHypothesis.lean": [
+      "8c5418f04aa79f78506b74b588a0d98652031fc5",
+      "8c5418f04aa79f78506b74b588a0d98652031fc5"
+    ],
+    "lean/ComparatorChallenges/StableNakedSingularities.lean": [
+      "4ba54635d2a2867c2a645f8d994924dd7bc3b5c2",
+      "4ba54635d2a2867c2a645f8d994924dd7bc3b5c2"
+    ],
+    "lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/StableNakedSingularities.lean": [
+      "0230372d39e38978ef6e7af3c7a586d8c634b7b5",
+      "0230372d39e38978ef6e7af3c7a586d8c634b7b5"
+    ],
+    "lean/ComparatorChallenges/VacuumWaveFocusing.lean": [
+      "885c847a4abd1bcd99aed36f5f2b97a84d786e9f",
+      "885c847a4abd1bcd99aed36f5f2b97a84d786e9f"
+    ],
+    "lean/OAI/MathematicalPhysics/VacuumCollapse/LightFocusing/VacuumWaveFocusing.lean": [
+      "2646e2eb75dd94a885d0fb5321bd17d7d26988de",
+      "2646e2eb75dd94a885d0fb5321bd17d7d26988de"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Three/Prony/Result.lean": [
+      "2ceefef6f35832b55b854a5ba09f2612fdb8d529",
+      "2ceefef6f35832b55b854a5ba09f2612fdb8d529"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Three/TerminalSpec.lean": [
+      "ace3f905eb1d7bc606f5b5ba4098002dd33be04f",
+      "ace3f905eb1d7bc606f5b5ba4098002dd33be04f"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Three/Encounter.lean": [
+      "f69f4363098fb7f778ed40fa40d4214a001a2121",
+      "f69f4363098fb7f778ed40fa40d4214a001a2121"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Three/CI/Main.lean": [
+      "81c643b8ad1957d5708f67026bdaef583e489946",
+      "81c643b8ad1957d5708f67026bdaef583e489946"
+    ],
+    "lean/ComparatorChallenges/NavierStokesStableBlowup.lean": [
+      "a2e607f2ab9a2daaab8e2f84e5f5dd36a7e5f3b9",
+      "a2e607f2ab9a2daaab8e2f84e5f5dd36a7e5f3b9"
+    ],
+    "lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/StableFirstSingularities.lean": [
+      "9fa903b408bcf1909df1696a5c670b3f60b93860",
+      "9fa903b408bcf1909df1696a5c670b3f60b93860"
+    ],
+    "lean/OAI/MathematicalPhysics/NewtonianGravity/Three.lean": [
+      "4e67cfdd0d3073c927a58477772ff6a757ef78ab",
+      "4e67cfdd0d3073c927a58477772ff6a757ef78ab"
+    ],
+    "lean/OAI/NumberTheory/Langlands/WeightMonodromy/HighDigits/Hankel/Track.lean": [
+      "a9f47b60d722166d6761fd9990e2c9987e8017e2",
+      "a9f47b60d722166d6761fd9990e2c9987e8017e2"
+    ]
+  },
+  "pdfs": [
+    [
+      "preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf",
+      "8a7e1702cefbc4a675e62feaa81500787ac26c26"
+    ],
+    [
+      "preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/paper.pdf",
+      "0bcee4f3908f110d844b6c17ff8de4721fa6f9fe"
+    ],
+    [
+      "preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "78f99c6cb2170b45d5bf1b0c99f89adf73696500"
+    ],
+    [
+      "preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.pdf",
+      "4794abd3c43de98a79d6a02ee30ca55ca0e99cfa"
+    ],
+    [
+      "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+      "d9ef9d649a5fec87f681891d7f16fa565eb86e7d"
+    ],
+    [
+      "preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf",
+      "ecc7e01d51295e644a51bd6369d472b036bb136e"
+    ],
+    [
+      "preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/paper.pdf",
+      "b20c1233c3a7d11776c76b4f565b62a886969596"
+    ],
+    [
+      "preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+      "602969ae1fc20919b8a46788d9366ab268df81ed"
+    ]
+  ],
+  "retrieved_utc": "2027-01-01T12:11:14Z"
+}

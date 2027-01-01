@@ -1,0 +1,580 @@
+{
+  "base": "0364b3e06d1c3b91010358658966a9ae79491f15",
+  "head": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "local_paths": 721,
+  "distinct_local": 563,
+  "local_values": 117,
+  "before": 256818,
+  "paths": 350086,
+  "size": 3255546248,
+  "added_or_modified": 93330,
+  "nonascii": [
+    "lean/OAI/Analysis/MatrixSigning/Arithmetic/Kappa₁.lean"
+  ],
+  "equal_files": [],
+  "matched_pairs": 43,
+  "changed_pairs": 39,
+  "candidates": [
+    {
+      "external": "lean/OAI/Geometry/CubicTorus/Profiles/AtanPoly.lean",
+      "changed": false,
+      "local": [
+        "papers/relational-change-v0.25-public/source/compatibility/ClockSpectra.lean"
+      ],
+      "values": [
+        "33/100",
+        "9/25",
+        "49/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/Geometry/CubicTorus/Profiles/SectionExtentBounds.lean",
+      "changed": false,
+      "local": [
+        "papers/relational-change-v0.25-public/source/compatibility/ClockSpectra.lean"
+      ],
+      "values": [
+        "33/100",
+        "9/25",
+        "49/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/Activation/Palisade/Guard.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Climate.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Front.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Radio.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Report.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Spark.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Tariff.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/AmbientField/Text.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/CabinSolver.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/Calendar.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/Capstan.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/Clip.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "3/100",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/ExchangeMoments/Aperture.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/ExchangeMoments/Matting.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/ExchangeMoments/Shelf.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/Feedback.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/PhysicalCascade/Coverage.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/PhysicalCascade/Feeds.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/PhysicalCascade/Stages.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/StableCascade/Realizes.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/VorticityPreparation/LayerGeneration/Purify/Glass.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/NavierStokes/VorticityPreparation/LocalizedVorticity/Bridge/Statement.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/Campaign/Erase/Gates.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "4/25"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/D/F/LayoutGateway.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Relay/Arch/Core.lean",
+      "changed": true,
+      "local": [
+        "papers/relational-change-v0.25-public/source/response/PhysicalTrials.lean"
+      ],
+      "values": [
+        "1/1000",
+        "81/100",
+        "999/1000"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Relay/Bridge/Board.lean",
+      "changed": true,
+      "local": [
+        "papers/relational-change-v0.25-public/source/compatibility/ClockSpectra.lean"
+      ],
+      "values": [
+        "21/50",
+        "49/100",
+        "127/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Relay/Bridge/Leading.lean",
+      "changed": true,
+      "local": [
+        "papers/relational-change-v0.25-public/source/compatibility/ClockSpectra.lean"
+      ],
+      "values": [
+        "21/50",
+        "49/100",
+        "127/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Ext/Relay/Wall/Springs/Moorings.lean",
+      "changed": true,
+      "local": [
+        "papers/relational-change-v0.25-public/source/compatibility/ClockSpectra.lean"
+      ],
+      "values": [
+        "33/100",
+        "9/25",
+        "49/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Soft/Energy.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "4/25"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Attach/Roll/Binding/BindingProof.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Attach/Roll/Splice.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Ha/PanelProof.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/PRS/House/Brick/Oven/Splice.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "3/100",
+        "13/100",
+        "4/25"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Rig/Adj/Patch.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "4/25",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/Stabilization/Branching/Rig/Adj/Patch.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "13/100",
+        "4/25",
+        "9/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/Lens/Plant.lean",
+      "changed": true,
+      "local": [
+        "papers/relational-change-v0.25-public/source/response/PhysicalTrials.lean"
+      ],
+      "values": [
+        "1/1000",
+        "81/100",
+        "999/1000"
+      ]
+    },
+    {
+      "external": "lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P6/Three89/Dup/HeightNumeric.lean",
+      "changed": false,
+      "local": [
+        "papers/relational-change-v0.25-public/source/response/MathComparison.lean"
+      ],
+      "values": [
+        "81/250",
+        "9/25",
+        "117/250",
+        "13/25",
+        "677/1000",
+        "37/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P6/Three89/Heights.lean",
+      "changed": false,
+      "local": [
+        "papers/relational-change-v0.25-public/source/response/MathComparison.lean"
+      ],
+      "values": [
+        "81/250",
+        "9/25",
+        "117/250",
+        "13/25",
+        "677/1000",
+        "37/50"
+      ]
+    },
+    {
+      "external": "lean/OAI/NumberTheory/Langlands/BlochKato/TP/Studio/Rudder/Templates.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/NumberTheory/Langlands/BlochKato/TP/Studio/RudderPalette.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "3/100",
+        "13/100"
+      ]
+    },
+    {
+      "external": "lean/OAI/NumberTheory/Langlands/LatticeModifications/Collapse/Defect/Sum.lean",
+      "changed": true,
+      "local": [
+        "experiments/bsd-balance/prior/OperationalModels.lean",
+        "papers/relational-change-v0.25-public/source/response/OperationalModels.lean"
+      ],
+      "values": [
+        "1/50",
+        "4/25",
+        "9/50"
+      ]
+    }
+  ]
+}

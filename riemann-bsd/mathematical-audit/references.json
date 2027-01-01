@@ -1,0 +1,42 @@
+{
+  "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "paths": 364968,
+  "distinct_objects": 362239,
+  "pdf": 900,
+  "xz": 4,
+  "embedded_numbers": {
+    "25757383": 1,
+    "25228539": 2,
+    "25727719": 3,
+    "25695067": 1,
+    "25726753": 1
+  },
+  "paths_by_term": {
+    "okham": [],
+    "teixeira": [
+      "preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/build/references.bib",
+      "preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/build/sections/history-fragment.tex",
+      "preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/paper.pdf",
+      "preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.pdf",
+      "preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.tex",
+      "preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/build/main.tex",
+      "preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf"
+    ],
+    "gaussian reconstruction": [
+      "lean/OAI/Probability/Subsphere/Geometry/Affine.lean"
+    ],
+    "horizontal uniqueness": [
+      "lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P4/Fax/Network.lean"
+    ],
+    "operational unification of gravity": [],
+    "on the relational foundations of physical reality": [],
+    "25695067": [],
+    "25726753": [],
+    "25727719": [],
+    "25757383": [],
+    "25228539": [
+      "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+      "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex"
+    ]
+  }
+}

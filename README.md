@@ -4,6 +4,8 @@ On December 31, 2026, OKHAM pushed a research supplement on the elliptic curve *
 
 **The formula for 389a1 was already in OpenAI’s December 27 release.** All 36 files in the curve directory stayed unchanged on December 31. Two patches distributed by MIT reproduce the six changes in the wider Birch–Swinnerton-Dyer (BSD) directory. The [side-by-side comparison](riemann-bsd/december-31/) documents the timing, the code and the limits of what either can establish.
 
+**Which deductions coincide?** The [mathematical audit](riemann-bsd/mathematical-audit/) translates the fixed-filter identity in both directions in Lean. It also checks a shared curvature scaling law and shows where the two physical models disagree. The review found no evidence that identifies a distinctive OKHAM result incorporated into the OpenAI release.
+
 [Compare the releases](riemann-bsd/december-31/) · [Download OKHAM’s Lean studies](riemann-bsd/december-31/#okham-research-and-downloads) · [See the GitHub events](riemann-bsd/december-31/results/activity.json)
 
 The wider investigation follows OKHAM’s experiments with shared record IDs, OpenAI’s tensor geometry papers, three interrupted BSD chat turns and the separate GL(n) release. It covers November 10, 2026 through January 1, 2027, in Madrid time.
@@ -14,6 +16,7 @@ The wider investigation follows OKHAM’s experiments with shared record IDs, Op
 
 | Question | Where to look |
 |---|---|
+| Can someone repeat the mathematical comparison? | [31 Lean checks](riemann-bsd/mathematical-audit/lean.txt) · [43 dated observations](riemann-bsd/mathematical-audit/events.tsv) · [Source checks and reproduction guide](riemann-bsd/mathematical-audit/REPRODUCE.md) |
 | Did the December 31 release change the proof for 389a1? | [The six changed files and 36 unchanged files](riemann-bsd/december-31/results/bsd-files.tsv) · [Reproduce the check](riemann-bsd/december-31/#reproduction) |
 | What happened when the BSD session stopped? | [The three interrupted turns](riemann-bsd/chronology.md#the-work-at-each-interruption) · [The 22 Lean files retrieved](riemann-bsd/chronology.md) |
 | What was already in place before November 24? | [November evidence and chronology](timeline/november/) · [Evidence guide](timeline/november/#what-the-dates-establish) |
@@ -66,6 +69,7 @@ sha256sum -c timeline/schanuel/SHA256SUMS
 python3 -B timeline/schanuel/replay.py
 python3 -B verify-e42.py
 (cd riemann-bsd && sha256sum -c SHA256SUMS)
+(cd riemann-bsd/mathematical-audit && sha256sum -c SHA256SUMS && python3 -B controls.py)
 python3 -B riemann-bsd/december-31/activity.py
 ```
 
